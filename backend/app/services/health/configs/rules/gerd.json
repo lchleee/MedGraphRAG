@@ -1,0 +1,100 @@
+{
+  "diseaseId": "gerd",
+  "version": "0.1.0-demo",
+  "status": "demo",
+  "statusLabel": "演示规则（未经临床验证）",
+  "updatedAt": "2026-12-10",
+  "notice": "本规则文件为课程演示用途：6 条目 × 0–3 分（0–18 分），分界值 8 参考公开资料中 GerdQ 的判定思路，但条目与计分为本项目自撰，不可与 GerdQ 结果互相换算。",
+  "sources": [
+    {
+      "name": "GERD Symptoms Protocol（NIH CDE Repository）",
+      "url": "https://cde.nlm.nih.gov/formView?formId=562a8a76cee96e7c1db7ec17",
+      "note": "仅参考六条目结构与 0–18 分、≥8 分的分界"
+    },
+    {
+      "name": "MedlinePlus 健康主题：Gastroesophageal Reflux Disease",
+      "url": "https://medlineplus.gov/gerd.html",
+      "note": "症状维度参考"
+    }
+  ],
+  "exclusions": [
+    {
+      "code": "GERD-EX-AGE",
+      "description": "演示版问卷仅覆盖 18 岁及以上人群",
+      "expression": { "question": "gerd_age", "op": "eq", "value": "lt18" },
+      "advice": "本演示版问卷只适用于 18 岁及以上人群。儿童青少年的反流症状请咨询儿科医生。"
+    }
+  ],
+  "redFlags": [],
+  "maxScore": 18,
+  "scoring": [
+    {
+      "code": "GERD-S1",
+      "description": "烧心频率（近 7 天）",
+      "points": "answer",
+      "expression": { "question": "gerd_heartburn", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "GERD-S2",
+      "description": "反酸频率（近 7 天）",
+      "points": "answer",
+      "expression": { "question": "gerd_regurg", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "GERD-S3",
+      "description": "上腹部疼痛或不适频率（近 7 天）",
+      "points": "answer",
+      "expression": { "question": "gerd_pain", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "GERD-S4",
+      "description": "恶心频率（近 7 天）",
+      "points": "answer",
+      "expression": { "question": "gerd_nausea", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "GERD-S5",
+      "description": "夜间因反流症状醒来频率（近 7 天）",
+      "points": "answer",
+      "expression": { "question": "gerd_sleep", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "GERD-S6",
+      "description": "自行服用抗酸/抑酸药频率（近 7 天，可见性问题）",
+      "points": "answer",
+      "expression": { "question": "gerd_med", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    }
+  ],
+  "levels": [
+    {
+      "level": "low",
+      "label": "低",
+      "min": 0,
+      "max": 7,
+      "summary": "目前填写的反流症状较轻。",
+      "advice": "可通过调整生活方式观察：避免过饱、睡前 2–3 小时不进食、减少高脂与辛辣食物、抬高床头。症状加重或出现警示信号时就医。"
+    },
+    {
+      "level": "moderate",
+      "label": "中",
+      "min": 8,
+      "max": 11,
+      "summary": "反流症状达到需要就医评估的程度。",
+      "advice": "建议到消化内科门诊评估，由医生判断是否需要抑酸治疗或胃镜检查；不要自行长期服用抑酸药。"
+    },
+    {
+      "level": "high",
+      "label": "高",
+      "min": 12,
+      "max": 18,
+      "summary": "反流症状较明显且频繁，建议尽快就医评估。",
+      "advice": "建议近期（1–2 周内）到消化内科就诊，必要时行胃镜检查；如出现吞咽困难、呕血、黑便或体重下降，请尽快就医。"
+    }
+  ]
+}

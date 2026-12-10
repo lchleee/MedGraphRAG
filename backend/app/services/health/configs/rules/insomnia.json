@@ -1,0 +1,127 @@
+{
+  "diseaseId": "insomnia",
+  "version": "0.1.0-demo",
+  "status": "demo",
+  "statusLabel": "演示规则（未经临床验证）",
+  "updatedAt": "2026-12-10",
+  "notice": "本规则文件为课程演示用途：总分为 7 条目 × 0–4 分（0–28 分），分档思路参考公开指南中 ISI 的四档划分，但条目与计分为本项目自撰，分值不可与 ISI 分数直接比较。",
+  "sources": [
+    {
+      "name": "Insomnia Severity Index（美国退伍军人事务部临床指南附录）",
+      "url": "https://www.healthquality.va.gov/guidelines/CD/insomnia/TrifectaInsomniaSeverityIndexFillable910162020.pdf",
+      "note": "仅参考七条目结构与 0–28 分的四档划分"
+    },
+    {
+      "name": "MedlinePlus 健康主题：Insomnia",
+      "url": "https://medlineplus.gov/insomnia.html",
+      "note": "症状维度参考（现有文本库未收录该主题片段）"
+    }
+  ],
+  "exclusions": [
+    {
+      "code": "INS-EX-AGE",
+      "description": "演示版问卷仅覆盖 18 岁及以上人群",
+      "expression": { "question": "ins_age", "op": "eq", "value": "lt18" },
+      "advice": "本演示版问卷只适用于 18 岁及以上人群。儿童青少年的失眠问题请咨询儿科或睡眠专科。"
+    },
+    {
+      "code": "INS-EX-APNEA",
+      "description": "疑似睡眠呼吸暂停需要专科评估",
+      "expression": { "question": "ins_apnea", "op": "eq", "value": "yes" },
+      "advice": "打鼾伴呼吸暂停、夜间憋醒或白天不可抑制地嗜睡，需要先排查睡眠呼吸暂停，建议到睡眠专科就诊。"
+    },
+    {
+      "code": "INS-EX-PREGNANCY",
+      "description": "妊娠期或哺乳期的失眠需要产科/专科评估",
+      "expression": { "question": "ins_pregnant", "op": "eq", "value": "yes" },
+      "advice": "妊娠期或哺乳期出现失眠，请咨询产科医生，不要自行使用助眠药物。"
+    }
+  ],
+  "redFlags": [],
+  "maxScore": 28,
+  "scoring": [
+    {
+      "code": "INS-S1",
+      "description": "入睡困难（每周天数计分）",
+      "points": "answer",
+      "expression": { "question": "ins_onset", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "INS-S2",
+      "description": "夜间醒来或早醒（每周天数计分）",
+      "points": "answer",
+      "expression": { "question": "ins_maintain", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "INS-S3",
+      "description": "对睡眠状况不满意程度",
+      "points": "answer",
+      "expression": { "question": "ins_satisfaction", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "INS-S4",
+      "description": "睡眠问题对日间功能的影响",
+      "points": "answer",
+      "expression": { "question": "ins_interference", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "INS-S5",
+      "description": "对睡眠问题的担忧程度",
+      "points": "answer",
+      "expression": { "question": "ins_worry", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "INS-S6",
+      "description": "日间烦躁、情绪低落或注意力不集中",
+      "points": "answer",
+      "expression": { "question": "ins_daytime_mood", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    },
+    {
+      "code": "INS-S7",
+      "description": "他人注意到睡眠问题（可见性问题，未回答时不计分）",
+      "points": "answer",
+      "expression": { "question": "ins_notice", "op": "gte", "value": 1 },
+      "source": "演示规则"
+    }
+  ],
+  "levels": [
+    {
+      "level": "low",
+      "label": "低",
+      "min": 0,
+      "max": 7,
+      "summary": "目前填写的睡眠问题程度较轻。",
+      "advice": "保持规律作息、固定起床时间，睡前 1 小时减少屏幕使用；若持续 3 个月以上或影响白天状态，建议就医。"
+    },
+    {
+      "level": "moderate",
+      "label": "中",
+      "min": 8,
+      "max": 14,
+      "summary": "存在一定程度的失眠症状，建议关注并考虑就医评估。",
+      "advice": "建议先进行睡眠卫生调整（规律作息、限制卧床时间、避免午后咖啡因），2–4 周无改善请到睡眠专科或神经内科就诊。"
+    },
+    {
+      "level": "high",
+      "label": "较高",
+      "min": 15,
+      "max": 21,
+      "summary": "失眠症状较明显，已影响到日间功能，建议尽快就医。",
+      "advice": "建议近期到睡眠专科或精神心理科就诊，评估是否需要认知行为治疗（CBT-I）；不要自行使用安眠药物。"
+    },
+    {
+      "level": "very_high",
+      "label": "高",
+      "min": 22,
+      "max": 28,
+      "summary": "失眠症状严重，日间功能受影响明显，建议尽快就医。",
+      "advice": "建议尽快就诊（睡眠专科/精神心理科），由医生评估失眠原因与共病的情绪问题；不要自行加量或长期使用安眠药。"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "0.1.0",
+  "updatedAt": "2026-12-10",
+  "title": "MedGraphRAG 健康风险评估项目配置",
+  "disclaimer": "本模块仅用于健康风险筛查与医学知识学习，不是医学诊断，也不能替代医生面诊。筛查结果只表示「是否建议进一步就医评估」，不代表患有或没有某种疾病。",
+  "licensePolicy": "本项目的问卷一律为演示版：题目为自撰条目，不使用任何受版权或需授权量表（如 ID Migraine™、ISI、GerdQ）的原文题目与原始计分表。相关量表仅作为结构参考，已在 instrument 字段中注明版权状态与核验情况。",
+  "projects": [
+    {
+      "id": "migraine",
+      "name": "偏头痛相关症状筛查",
+      "shortName": "偏头痛",
+      "summary": "围绕头痛的发作特点、伴随症状与功能受限程度，筛查偏头痛相关症状是否建议进一步就医评估。",
+      "status": "demo",
+      "statusLabel": "演示版问卷（未使用受版权量表原文）",
+      "icon": "Aim",
+      "estimatedMinutes": 5,
+      "questionnaireVersion": "0.1.0-demo",
+      "ruleVersion": "0.1.0-demo",
+      "updatedAt": "2026-12-10",
+      "graph": {
+        "diseaseId": "DIS-008",
+        "diseaseName": "偏头痛",
+        "anchorSymptomIds": ["SYM-018", "SYM-023", "SYM-024", "SYM-019"],
+        "note": "图谱中偏头痛的关联症状为头痛、恶心、呕吐、畏光，与本项目问卷维度一致。"
+      },
+      "instrument": {
+        "kind": "demo_questionnaire",
+        "name": "偏头痛相关症状筛查（演示问卷）",
+        "licenseStatus": "demo_no_license",
+        "licenseNote": "ID Migraine™ 为商标工具，公开资料显示其使用需获得授权/可能涉及费用；本项目未复制其题目原文，题目为自撰条目。",
+        "basedOn": "ID Migraine™ 三条目结构（恶心、畏光、活动受限，≥2 条目阳性提示偏头痛可能性较高）",
+        "basedOnSource": {
+          "name": "ID Migraine 筛查工具公开说明（Amgen Science of Migraine）",
+          "url": "https://www.scienceofmigraine.com/-/media/Themes/Amgen/ScienceOfMigraine/ScienceOfMigraine/documents/migraine-diagnosis-id-migraine-screening-tool.pdf"
+        },
+        "verification": "结构来源已核验；量表原文与官方计分未使用，阈值仅作演示用途，未经医学人员复核。"
+      },
+      "audience": {
+        "applicable": [
+          "近 3 个月内出现反复发作的头痛，且发作次数 ≥2 次",
+          "年龄 18–65 岁（本演示版仅覆盖成人）",
+          "能够自行描述头痛的持续时间、伴随症状与对日常生活的影响"
+        ],
+        "notApplicable": [
+          "突然出现的、一生中最剧烈的头痛（雷击样头痛）",
+          "头痛伴发热、颈项强直、意识改变、抽搐",
+          "新出现的肢体无力、麻木、言语不清、视物成双",
+          "头部外伤后出现的头痛",
+          "妊娠期或产后新发头痛",
+          "18 岁以下或 65 岁以上"
+        ]
+      },
+      "notApplicableNote": "存在以上任一情况时，不适合使用本问卷自我筛查，应尽快就医（必要时急诊）。",
+      "flow": [
+        "填写基本信息与症状描述，由系统辅助整理为结构化症状",
+        "逐题回答偏头痛相关症状问卷（演示版）",
+        "规则引擎独立计算筛查结果并检查危险信号",
+        "结合知识图谱与医学文本证据生成解释报告"
+      ],
+      "notes": [
+        "本问卷只筛查「是否需要进一步就医评估」，不能区分偏头痛类型，也不能排除其他头痛原因。",
+        "头痛的严重程度与疾病严重程度不总是相关，请如实填写。",
+        "若正在服用止痛药且每月使用超过 10 天，请在症状描述中说明。"
+      ],
+      "redFlags": [
+        "突然发生的最剧烈头痛（雷击样头痛）",
+        "头痛伴发热、颈项强直或皮疹",
+        "新发肢体无力、言语不清、视物成双或意识改变",
+        "头部外伤后头痛进行性加重",
+        "50 岁以后首次出现的头痛"
+      ],
+      "sources": [
+        {
+          "name": "MedlinePlus 健康主题：Migraine",
+          "url": "https://medlineplus.gov/migraine.html",
+          "note": "项目知识库文本片段来源（CH-0029～CH-0032）"
+        },
+        {
+          "name": "默沙东诊疗手册（家庭版）：头痛",
+          "url": "https://www.msdmanuals.cn/home",
+          "note": "危险信号（警示征象）参考"
+        }
+      ]
+    },
+    {
+      "id": "insomnia",
+      "name": "失眠症状及严重程度评估",
+      "shortName": "失眠",
+      "summary": "评估近一个月的入睡困难、睡眠维持困难、早醒及其对日间功能的影响程度，并筛查需要就医的情况。",
+      "status": "demo",
+      "statusLabel": "演示版问卷（未使用受版权量表原文）",
+      "icon": "MoonNight",
+      "estimatedMinutes": 5,
+      "questionnaireVersion": "0.1.0-demo",
+      "ruleVersion": "0.1.0-demo",
+      "updatedAt": "2026-12-10",
+      "graph": {
+        "diseaseId": null,
+        "diseaseName": null,
+        "anchorSymptomIds": ["SYM-070", "SYM-042", "SYM-069", "SYM-072", "SYM-073"],
+        "note": "现有知识图谱没有「失眠」疾病节点，只有症状节点 SYM-070（失眠）。图谱证据因此来自「症状反查」：抑郁症、广泛性焦虑障碍、甲状腺功能亢进症均与失眠存在 HAS_SYMPTOM 关联，这只表示文献层面的相关性，不能作为患病证据。文本库也没有以失眠为主题的片段，报告会明确标注该缺口。"
+      },
+      "instrument": {
+        "kind": "demo_questionnaire",
+        "name": "失眠症状与影响评估（演示问卷）",
+        "licenseStatus": "demo_no_license",
+        "licenseNote": "ISI（Insomnia Severity Index）版权属 Charles M. Morin，公开资料显示使用需获得授权；本项目未复制其题目原文，题目为自撰条目，计分区间仅作框架占位。",
+        "basedOn": "ISI 七条目结构与 0–28 分四档分级（0–7 无临床意义的失眠、8–14 亚临床失眠、15–21 中度、22–28 重度）",
+        "basedOnSource": {
+          "name": "Insomnia Severity Index（美国退伍军人事务部临床指南附录）",
+          "url": "https://www.healthquality.va.gov/guidelines/CD/insomnia/TrifectaInsomniaSeverityIndexFillable910162020.pdf"
+        },
+        "verification": "分级阈值来自公开指南文件，已核验；但本问卷不是 ISI 本身，分值不可与 ISI 分数直接比较，结果仅作演示。"
+      },
+      "audience": {
+        "applicable": [
+          "近 1 个月内每周 ≥3 个晚上存在入睡困难、睡眠维持困难或早醒",
+          "睡眠问题已影响到白天的工作、学习或情绪",
+          "年龄 18 岁以上（本演示版仅覆盖成人）"
+        ],
+        "notApplicable": [
+          "轮班工作或跨时区旅行导致的作息改变（需专门的睡眠节律评估）",
+          "打鼾伴呼吸暂停、夜间憋醒、白天不可抑制的嗜睡（需排查睡眠呼吸暂停）",
+          "夜间腿部不适、必须活动才能缓解（需排查不宁腿综合征）",
+          "突然出现的严重情绪问题、自杀念头",
+          "妊娠期或哺乳期需要使用助眠药物",
+          "正在服用安眠药并希望调整剂量"
+        ]
+      },
+      "notApplicableNote": "存在以上情况时，本问卷不能给出可靠结果，建议直接咨询医生或睡眠专科。",
+      "flow": [
+        "填写基本信息与症状描述，由系统辅助整理为结构化症状",
+        "逐题回答失眠症状与影响问卷（演示版）",
+        "规则引擎独立计算严重程度分级并检查危险信号",
+        "结合知识图谱与医学文本证据生成解释报告"
+      ],
+      "notes": [
+        "本评估衡量的是主观睡眠感受，不能替代多导睡眠监测等检查。",
+        "短期失眠常与压力事件相关，持续 3 个月以上属于慢性失眠，建议就医。",
+        "请勿根据本结果自行购买或调整安眠药物。"
+      ],
+      "redFlags": [
+        "连续多日几乎完全无法入睡，并伴明显烦躁、言行紊乱或意识不清",
+        "失眠同时出现自杀念头、严重抑郁或幻觉",
+        "夜间呼吸暂停、憋醒，或白天不可抑制地睡着",
+        "失眠伴发热、剧烈疼痛、心悸胸闷等其他急性症状"
+      ],
+      "sources": [
+        {
+          "name": "MedlinePlus 健康主题：Insomnia",
+          "url": "https://medlineplus.gov/insomnia.html",
+          "note": "现有文本库未收录该主题片段，本链接仅作就医参考，不作为本系统检索证据"
+        },
+        {
+          "name": "默沙东诊疗手册（家庭版）：失眠",
+          "url": "https://www.msdmanuals.cn/home",
+          "note": "危险信号参考"
+        }
+      ]
+    },
+    {
+      "id": "gerd",
+      "name": "胃食管反流相关症状筛查",
+      "shortName": "胃食管反流",
+      "summary": "围绕烧心、反酸及其发生频率与夜间影响，筛查胃食管反流相关症状是否建议进一步就医评估。",
+      "status": "demo",
+      "statusLabel": "演示版问卷（未使用受版权量表原文）",
+      "icon": "Food",
+      "estimatedMinutes": 4,
+      "questionnaireVersion": "0.1.0-demo",
+      "ruleVersion": "0.1.0-demo",
+      "updatedAt": "2026-12-10",
+      "graph": {
+        "diseaseId": "DIS-021",
+        "diseaseName": "胃食管反流病",
+        "anchorSymptomIds": ["SYM-025", "SYM-027", "SYM-015", "SYM-003", "SYM-028"],
+        "note": "图谱中胃食管反流病的关联症状为反酸、烧心、胸痛、咳嗽、咽部异物感，与本项目问卷维度一致。"
+      },
+      "instrument": {
+        "kind": "demo_questionnaire",
+        "name": "胃食管反流相关症状筛查（演示问卷）",
+        "licenseStatus": "demo_no_license",
+        "licenseNote": "GerdQ 为需授权的量表工具；本项目未复制其题目原文，题目为自撰条目，0–18 分与 ≥8 分的分界仅作演示框架。",
+        "basedOn": "GerdQ 六条目结构与 0–18 分、≥8 分提示胃食管反流病可能性较高的判定思路",
+        "basedOnSource": {
+          "name": "GERD Symptoms Protocol（NIH CDE Repository）",
+          "url": "https://cde.nlm.nih.gov/formView?formId=562a8a76cee96e7c1db7ec17"
+        },
+        "verification": "结构与分界值来源已核验；题目与计分为自撰演示版，未经医学人员复核。"
+      },
+      "audience": {
+        "applicable": [
+          "近 4 周内出现烧心或反酸，且每周至少 1 次",
+          "年龄 18 岁以上（本演示版仅覆盖成人）"
+        ],
+        "notApplicable": [
+          "进行性加重的吞咽困难，或进食后食物反流至口中",
+          "呕血、黑便、不明原因的体重下降",
+          "胸痛为压榨样、持续不缓解，或放射至左肩、下颌、背部（需先排除心脏急症）",
+          "妊娠期",
+          "长期服用非甾体抗炎药、抗凝药并出现消化道症状"
+        ]
+      },
+      "notApplicableNote": "存在以上情况时，请尽快就医，不要依赖本问卷判断。",
+      "flow": [
+        "填写基本信息与症状描述，由系统辅助整理为结构化症状",
+        "逐题回答胃食管反流相关症状问卷（演示版）",
+        "规则引擎独立计算筛查结果并检查危险信号",
+        "结合知识图谱与医学文本证据生成解释报告"
+      ],
+      "notes": [
+        "反流症状也可由饮食、体位、肥胖、妊娠等因素引起，本问卷不能确定病因。",
+        "胸痛首先需要排除心脏原因，尤其是中老年人或有心血管危险因素者。",
+        "本系统不推荐处方药，也不给出个体化用药剂量。"
+      ],
+      "redFlags": [
+        "呕血或黑便",
+        "进行性吞咽困难或吞咽疼痛",
+        "不明原因的体重下降、贫血",
+        "持续胸痛伴出汗、气短、恶心（先按心脏急症处理）",
+        "长期反流症状突然加重或性质改变"
+      ],
+      "sources": [
+        {
+          "name": "MedlinePlus 健康主题：Gastroesophageal Reflux Disease",
+          "url": "https://medlineplus.gov/gerd.html",
+          "note": "项目知识库文本片段来源（CH-0081～CH-0084）"
+        },
+        {
+          "name": "默沙东诊疗手册（家庭版）：胃食管反流病",
+          "url": "https://www.msdmanuals.cn/home",
+          "note": "危险信号与适用人群参考"
+        }
+      ]
+    }
+  ]
+}

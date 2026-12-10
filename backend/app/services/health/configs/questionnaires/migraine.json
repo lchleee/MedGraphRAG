@@ -1,0 +1,164 @@
+{
+  "diseaseId": "migraine",
+  "version": "0.1.0-demo",
+  "status": "demo",
+  "title": "偏头痛相关症状筛查问卷（演示版）",
+  "intro": "以下问题用于了解头痛的发作特点与伴随症状。问卷为演示版：题目为自撰条目，不是 ID Migraine™ 或其他已验证量表的原文，结果只用于判断是否需要进一步就医评估。",
+  "estimatedMinutes": 5,
+  "instrument": {
+    "name": "偏头痛相关症状筛查（演示问卷）",
+    "licenseStatus": "demo_no_license",
+    "note": "结构参考 ID Migraine™ 的三条目思路（恶心、畏光、活动受限），但题目、选项与计分为本项目自撰，不可与 ID Migraine 结果互相换算。"
+  },
+  "questions": [
+    {
+      "id": "mig_age",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "你的年龄段是？",
+      "options": [
+        { "value": "18-64", "label": "18–64 岁" },
+        { "value": "lt18", "label": "18 岁以下" },
+        { "value": "gt65", "label": "65 岁以上" }
+      ]
+    },
+    {
+      "id": "mig_trauma",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "这次头痛是在头部外伤之后出现的吗？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "mig_sudden",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否出现过突然发生（约 1 分钟内达到高峰）、一生中最剧烈的头痛？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "mig_neuro",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "头痛时是否出现新发的肢体无力、言语不清、视物成双或意识改变？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "mig_fever",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "头痛时是否伴有发热或颈部僵硬？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "mig_pregnant",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否处于妊娠期或产后 6 周内？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "mig_freq",
+      "type": "single",
+      "required": true,
+      "title": "近 3 个月内，平均每月头痛发作几次？",
+      "options": [
+        { "value": "none", "label": "没有发作" },
+        { "value": "1-2", "label": "1–2 次" },
+        { "value": "3-4", "label": "3–4 次" },
+        { "value": "5plus", "label": "5 次及以上" }
+      ]
+    },
+    {
+      "id": "mig_duration",
+      "type": "single",
+      "required": true,
+      "title": "不服用止痛药时，单次头痛通常持续多久？",
+      "showIf": { "question": "mig_freq", "op": "ne", "value": "none" },
+      "options": [
+        { "value": "lt4h", "label": "不到 4 小时" },
+        { "value": "4to72h", "label": "4–72 小时" },
+        { "value": "gt72h", "label": "超过 72 小时" }
+      ]
+    },
+    {
+      "id": "mig_nausea",
+      "type": "single",
+      "required": true,
+      "title": "头痛时是否恶心或想吐？",
+      "options": [
+        { "value": "never", "label": "从不" },
+        { "value": "sometimes", "label": "有时" },
+        { "value": "often", "label": "经常" }
+      ]
+    },
+    {
+      "id": "mig_light",
+      "type": "single",
+      "required": true,
+      "title": "头痛时是否怕光（光线比平时更刺眼难受）？",
+      "options": [
+        { "value": "never", "label": "从不" },
+        { "value": "sometimes", "label": "有时" },
+        { "value": "often", "label": "经常" }
+      ]
+    },
+    {
+      "id": "mig_disability",
+      "type": "single",
+      "required": true,
+      "title": "头痛是否影响工作、学习或日常活动？",
+      "options": [
+        { "value": "never", "label": "从不" },
+        { "value": "sometimes", "label": "有时" },
+        { "value": "often", "label": "经常" }
+      ]
+    },
+    {
+      "id": "mig_aura",
+      "type": "single",
+      "required": true,
+      "title": "头痛前是否出现闪光、锯齿状暗点等视觉异常？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "mig_triggers",
+      "type": "multi",
+      "required": false,
+      "title": "你注意到哪些可能的诱因？（可多选，可不选）",
+      "showIf": { "question": "mig_freq", "op": "ne", "value": "none" },
+      "options": [
+        { "value": "sleep", "label": "睡眠不足或熬夜" },
+        { "value": "stress", "label": "精神压力" },
+        { "value": "menstrual", "label": "月经期" },
+        { "value": "food", "label": "特定食物或饮酒" },
+        { "value": "weather", "label": "天气或气压变化" },
+        { "value": "unknown", "label": "没有明确诱因" }
+      ]
+    }
+  ]
+}

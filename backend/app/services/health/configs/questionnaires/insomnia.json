@@ -1,0 +1,134 @@
+{
+  "diseaseId": "insomnia",
+  "version": "0.1.0-demo",
+  "status": "demo",
+  "title": "失眠症状与影响评估问卷（演示版）",
+  "intro": "以下问题用于了解近一个月的睡眠情况及其对白天的影响。问卷为演示版：题目为自撰条目，不是 ISI（失眠严重程度指数）原文，分值不可与 ISI 分数直接比较。",
+  "estimatedMinutes": 5,
+  "instrument": {
+    "name": "失眠症状与影响评估（演示问卷）",
+    "licenseStatus": "demo_no_license",
+    "note": "结构参考 ISI 的七条目思路（入睡、维持、满意度、日间影响、担忧、他人察觉等），题目与计分为本项目自撰。"
+  },
+  "questions": [
+    {
+      "id": "ins_age",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "你的年龄段是？",
+      "options": [
+        { "value": "adult", "label": "18 岁及以上" },
+        { "value": "lt18", "label": "18 岁以下" }
+      ]
+    },
+    {
+      "id": "ins_apnea",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否打鼾伴呼吸暂停、夜间憋醒，或白天不可抑制地嗜睡？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "ins_acute",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否连续多日几乎完全不能入睡，并伴有明显烦躁、言行紊乱或意识不清？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "ins_mood",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否出现自杀念头、严重抑郁情绪或幻觉？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "ins_pregnant",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否处于妊娠期或哺乳期？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "ins_onset",
+      "type": "scale",
+      "required": true,
+      "title": "近一个月，每周有几个晚上入睡困难（躺下 30 分钟以上仍睡不着）？",
+      "min": 0,
+      "max": 4,
+      "labels": ["没有", "1 个晚上", "2 个晚上", "3 个晚上", "4 个及以上晚上"]
+    },
+    {
+      "id": "ins_maintain",
+      "type": "scale",
+      "required": true,
+      "title": "近一个月，每周有几个晚上夜间醒来后难以再睡，或比计划早醒？",
+      "min": 0,
+      "max": 4,
+      "labels": ["没有", "1 个晚上", "2 个晚上", "3 个晚上", "4 个及以上晚上"]
+    },
+    {
+      "id": "ins_satisfaction",
+      "type": "scale",
+      "required": true,
+      "title": "你对目前的睡眠状况满意吗？",
+      "min": 0,
+      "max": 4,
+      "labels": ["很满意", "比较满意", "一般", "不太满意", "很不满意"]
+    },
+    {
+      "id": "ins_interference",
+      "type": "scale",
+      "required": true,
+      "title": "睡眠问题对白天的工作、学习或生活有多大影响？",
+      "min": 0,
+      "max": 4,
+      "labels": ["没有影响", "轻微影响", "中等影响", "较大影响", "严重影响"]
+    },
+    {
+      "id": "ins_worry",
+      "type": "scale",
+      "required": true,
+      "title": "你对睡眠问题的担忧或困扰程度如何？",
+      "min": 0,
+      "max": 4,
+      "labels": ["完全不担忧", "偶尔担忧", "有些担忧", "比较担忧", "非常担忧"]
+    },
+    {
+      "id": "ins_daytime_mood",
+      "type": "scale",
+      "required": true,
+      "title": "白天是否因为睡眠不好而容易烦躁、情绪低落或注意力不集中？",
+      "min": 0,
+      "max": 4,
+      "labels": ["完全没有", "偶尔", "有时", "经常", "总是"]
+    },
+    {
+      "id": "ins_notice",
+      "type": "scale",
+      "required": true,
+      "title": "家人、同事或朋友是否注意到你的睡眠问题并为此担心？",
+      "showIf": { "question": "ins_onset", "op": "gte", "value": 1 },
+      "min": 0,
+      "max": 4,
+      "labels": ["完全没有", "偶尔", "有时", "经常", "总是"]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "version": "0.1.0-demo",
+  "updatedAt": "2026-12-10",
+  "status": "demo",
+  "statusLabel": "演示规则（未经临床验证）",
+  "notice": "以下规则为本课程项目的演示规则：阈值与条目由项目作者依据公开资料整理，未经临床验证，不得作为临床诊断或用药依据。",
+  "emergencyAdvice": "你填写的信息中包含需要尽快就医的警示信号。请立即前往急诊或联系 120，不要等待线上评估结果。",
+  "urgentAdvice": "你填写的信息中包含需要尽快就医评估的情况，建议在 1–2 天内就诊。",
+  "disclaimer": "筛查结果只表示「是否建议进一步就医评估」，不代表患有或没有某种疾病，也不能替代医生面诊。",
+  "globalRules": [
+    {
+      "code": "SAFE-RF-SUDDEN",
+      "description": "突然发生的最剧烈头痛",
+      "questionId": "mig_sudden",
+      "matchValue": "yes",
+      "urgency": "emergency",
+      "advice": "突然发生的最剧烈头痛需要立即就医，以排除蛛网膜下腔出血等急症。"
+    },
+    {
+      "code": "SAFE-RF-NEURO",
+      "description": "头痛伴新发神经功能缺损",
+      "questionId": "mig_neuro",
+      "matchValue": "yes",
+      "urgency": "emergency",
+      "advice": "新发肢体无力、言语不清、视物成双或意识改变需要立即就医。"
+    },
+    {
+      "code": "SAFE-RF-FEVER",
+      "description": "头痛伴发热或颈项强直",
+      "questionId": "mig_fever",
+      "matchValue": "yes",
+      "urgency": "emergency",
+      "advice": "头痛伴发热或颈部僵硬需要尽快就医，以排除颅内感染。"
+    },
+    {
+      "code": "SAFE-RF-PREGNANCY-HEADACHE",
+      "description": "妊娠期或产后新发头痛",
+      "questionId": "mig_pregnant",
+      "matchValue": "yes",
+      "urgency": "urgent",
+      "advice": "妊娠期或产后 6 周内出现头痛，需要尽快由产科或神经内科评估。"
+    },
+    {
+      "code": "SAFE-RF-ACUTE-INSOMNIA",
+      "description": "连续多日几乎完全不能入睡并伴躁动或意识改变",
+      "questionId": "ins_acute",
+      "matchValue": "yes",
+      "urgency": "emergency",
+      "advice": "连续多日几乎完全不能入睡并伴有明显烦躁、言行紊乱或意识改变，需要立即就医。"
+    },
+    {
+      "code": "SAFE-RF-MOOD",
+      "description": "失眠伴自杀念头或严重抑郁",
+      "questionId": "ins_mood",
+      "matchValue": "yes",
+      "urgency": "emergency",
+      "advice": "出现自杀念头或严重抑郁情绪时，请立即联系精神心理专科或急救热线，不要独自承受。"
+    },
+    {
+      "code": "SAFE-RF-BLEED",
+      "description": "呕血或黑便提示消化道出血风险",
+      "questionId": "gerd_bleed",
+      "matchValue": "yes",
+      "urgency": "emergency",
+      "advice": "呕血或黑便提示可能存在消化道出血，请尽快到急诊就诊。"
+    },
+    {
+      "code": "SAFE-RF-CHEST",
+      "description": "压榨样胸痛伴出汗、气短或放射痛，需先排除心脏急症",
+      "questionId": "gerd_chest",
+      "matchValue": "yes",
+      "urgency": "emergency",
+      "advice": "胸痛伴出汗、气短属于需要立即处理的警示信号，请立刻就医或拨打 120。"
+    },
+    {
+      "code": "SAFE-RF-DYSPHAGIA",
+      "description": "进行性吞咽困难",
+      "questionId": "gerd_dysphagia",
+      "matchValue": "yes",
+      "urgency": "urgent",
+      "advice": "进行性加重的吞咽困难需要尽快就医，必要时行胃镜检查。"
+    },
+    {
+      "code": "SAFE-RF-WEIGHT",
+      "description": "不明原因体重下降",
+      "questionId": "gerd_weight",
+      "matchValue": "yes",
+      "urgency": "urgent",
+      "advice": "不明原因体重下降需要尽快就医评估。"
+    }
+  ]
+}

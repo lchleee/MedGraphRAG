@@ -1,0 +1,125 @@
+{
+  "diseaseId": "gerd",
+  "version": "0.1.0-demo",
+  "status": "demo",
+  "title": "胃食管反流相关症状筛查问卷（演示版）",
+  "intro": "以下问题用于了解近一周烧心、反酸等症状的频率与影响。问卷为演示版：题目为自撰条目，不是 GerdQ 原文，0–18 分与 8 分的分界仅作演示框架，不可与 GerdQ 结果互相换算。",
+  "estimatedMinutes": 4,
+  "instrument": {
+    "name": "胃食管反流相关症状筛查（演示问卷）",
+    "licenseStatus": "demo_no_license",
+    "note": "结构参考 GerdQ 的六条目与 0–18 分判定思路，题目与计分为本项目自撰。"
+  },
+  "questions": [
+    {
+      "id": "gerd_age",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "你的年龄段是？",
+      "options": [
+        { "value": "adult", "label": "18 岁及以上" },
+        { "value": "lt18", "label": "18 岁以下" }
+      ]
+    },
+    {
+      "id": "gerd_bleed",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否出现呕血或黑便（柏油样大便）？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "gerd_dysphagia",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否出现进行性加重的吞咽困难，或吞咽时疼痛？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "gerd_weight",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "近半年是否有不明原因的体重明显下降？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "gerd_chest",
+      "type": "single",
+      "safety": true,
+      "required": true,
+      "title": "是否出现压榨样胸痛，伴出汗、气短，或放射至左肩、下颌？",
+      "options": [
+        { "value": "yes", "label": "是" },
+        { "value": "no", "label": "否" }
+      ]
+    },
+    {
+      "id": "gerd_heartburn",
+      "type": "scale",
+      "required": true,
+      "title": "近 7 天内，有几天出现烧心（胸骨后灼烧感）？",
+      "min": 0,
+      "max": 3,
+      "labels": ["0 天", "1 天", "2–3 天", "4–7 天"]
+    },
+    {
+      "id": "gerd_regurg",
+      "type": "scale",
+      "required": true,
+      "title": "近 7 天内，有几天出现反酸（胃内容物上涌到咽喉或口中）？",
+      "min": 0,
+      "max": 3,
+      "labels": ["0 天", "1 天", "2–3 天", "4–7 天"]
+    },
+    {
+      "id": "gerd_pain",
+      "type": "scale",
+      "required": true,
+      "title": "近 7 天内，有几天出现上腹部疼痛或不适？",
+      "min": 0,
+      "max": 3,
+      "labels": ["0 天", "1 天", "2–3 天", "4–7 天"]
+    },
+    {
+      "id": "gerd_nausea",
+      "type": "scale",
+      "required": true,
+      "title": "近 7 天内，有几天出现恶心？",
+      "min": 0,
+      "max": 3,
+      "labels": ["0 天", "1 天", "2–3 天", "4–7 天"]
+    },
+    {
+      "id": "gerd_sleep",
+      "type": "scale",
+      "required": true,
+      "title": "近 7 天内，有几天因为反酸或烧心在夜间醒来？",
+      "min": 0,
+      "max": 3,
+      "labels": ["0 天", "1 天", "2–3 天", "4–7 天"]
+    },
+    {
+      "id": "gerd_med",
+      "type": "scale",
+      "required": true,
+      "title": "近 7 天内，有几天需要自行服用抗酸药或抑酸药来缓解症状？",
+      "showIf": { "question": "gerd_heartburn", "op": "gte", "value": 1 },
+      "min": 0,
+      "max": 3,
+      "labels": ["0 天", "1 天", "2–3 天", "4–7 天"]
+    }
+  ]
+}

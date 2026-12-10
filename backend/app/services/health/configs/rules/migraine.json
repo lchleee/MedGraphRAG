@@ -1,0 +1,134 @@
+{
+  "diseaseId": "migraine",
+  "version": "0.1.0-demo",
+  "status": "demo",
+  "statusLabel": "演示规则（未经临床验证）",
+  "updatedAt": "2026-12-10",
+  "notice": "本规则文件为课程演示用途：阈值依据公开资料的常见做法设定，未经临床验证，不得作为诊断依据。",
+  "sources": [
+    {
+      "name": "MedlinePlus 健康主题：Migraine",
+      "url": "https://medlineplus.gov/migraine.html",
+      "note": "症状维度参考"
+    },
+    {
+      "name": "ID Migraine 筛查工具公开说明",
+      "url": "https://www.scienceofmigraine.com/-/media/Themes/Amgen/ScienceOfMigraine/ScienceOfMigraine/documents/migraine-diagnosis-id-migraine-screening-tool.pdf",
+      "note": "仅参考三条目结构，未使用原文题目与计分"
+    }
+  ],
+  "exclusions": [
+    {
+      "code": "MIG-EX-AGE",
+      "description": "演示版问卷仅覆盖 18–64 岁人群",
+      "expression": { "question": "mig_age", "op": "in", "value": ["lt18", "gt65"] },
+      "advice": "本演示版问卷只适用于 18–64 岁人群。18 岁以下或 65 岁以上的头痛问题请直接咨询医生。"
+    },
+    {
+      "code": "MIG-EX-TRAUMA",
+      "description": "头部外伤后出现的头痛需要专科评估",
+      "expression": { "question": "mig_trauma", "op": "eq", "value": "yes" },
+      "advice": "头部外伤后出现的头痛不适合用本问卷自查，请尽快就医评估。"
+    }
+  ],
+  "redFlags": [],
+  "maxScore": 12,
+  "scoring": [
+    {
+      "code": "MIG-S1",
+      "description": "近 3 个月每月发作 3 次及以上",
+      "points": 3,
+      "expression": { "question": "mig_freq", "op": "in", "value": ["3-4", "5plus"] },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S2",
+      "description": "近 3 个月每月发作 1–2 次",
+      "points": 1,
+      "expression": { "question": "mig_freq", "op": "eq", "value": "1-2" },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S3",
+      "description": "单次头痛持续 4–72 小时（偏头痛常见特征）",
+      "points": 2,
+      "expression": { "question": "mig_duration", "op": "eq", "value": "4to72h" },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S4",
+      "description": "头痛时经常恶心或想吐",
+      "points": 2,
+      "expression": { "question": "mig_nausea", "op": "eq", "value": "often" },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S5",
+      "description": "头痛时有时恶心或想吐",
+      "points": 1,
+      "expression": { "question": "mig_nausea", "op": "eq", "value": "sometimes" },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S6",
+      "description": "头痛时经常怕光",
+      "points": 2,
+      "expression": { "question": "mig_light", "op": "eq", "value": "often" },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S7",
+      "description": "头痛时有时怕光",
+      "points": 1,
+      "expression": { "question": "mig_light", "op": "eq", "value": "sometimes" },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S8",
+      "description": "头痛经常影响工作、学习或日常活动",
+      "points": 2,
+      "expression": { "question": "mig_disability", "op": "eq", "value": "often" },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S9",
+      "description": "头痛有时影响工作、学习或日常活动",
+      "points": 1,
+      "expression": { "question": "mig_disability", "op": "eq", "value": "sometimes" },
+      "source": "演示规则"
+    },
+    {
+      "code": "MIG-S10",
+      "description": "头痛前出现视觉先兆",
+      "points": 1,
+      "expression": { "question": "mig_aura", "op": "eq", "value": "yes" },
+      "source": "演示规则"
+    }
+  ],
+  "levels": [
+    {
+      "level": "low",
+      "label": "低",
+      "min": 0,
+      "max": 3,
+      "summary": "目前填写的信息中，偏头痛相关特征较少。",
+      "advice": "可以继续观察头痛的发作规律（频率、持续时间、诱因）。若发作变频繁或影响生活，建议就诊神经内科。"
+    },
+    {
+      "level": "moderate",
+      "label": "中",
+      "min": 4,
+      "max": 7,
+      "summary": "填写的信息中存在若干偏头痛相关特征，建议进一步就医评估。",
+      "advice": "建议挂神经内科门诊，向医生说明头痛频率、持续时间、伴随症状与用药情况；就诊前可记录 2–4 周的头痛日记。"
+    },
+    {
+      "level": "high",
+      "label": "高",
+      "min": 8,
+      "max": 12,
+      "summary": "填写的信息中偏头痛相关特征较明显，建议尽快就医评估。",
+      "advice": "建议近期（1–2 周内）到神经内科就诊，由医生判断是否需要进一步检查；不要自行长期服用止痛药。"
+    }
+  ]
+}
