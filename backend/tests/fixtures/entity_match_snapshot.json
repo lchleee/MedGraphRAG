@@ -1,0 +1,573 @@
+{
+  "source": "qa_service._match_entities（抽取 entity_matcher 之前的基线）",
+  "test_set_questions": [
+    {
+      "text": "高血压是一种什么疾病？",
+      "matched": [
+        {
+          "alias": "高血压",
+          "entity_id": "DIS-001",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "2型糖尿病是怎么回事？",
+      "matched": [
+        {
+          "alias": "2型糖尿病",
+          "entity_id": "DIS-002",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "冠心病是怎么形成的？",
+      "matched": [
+        {
+          "alias": "冠心病",
+          "entity_id": "DIS-003",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "心房颤动有什么危害？",
+      "matched": [
+        {
+          "alias": "心房颤动",
+          "entity_id": "DIS-005",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "脑卒中是什么病？",
+      "matched": [
+        {
+          "alias": "脑卒中",
+          "entity_id": "DIS-007",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "支气管哮喘是一种什么疾病？",
+      "matched": [
+        {
+          "alias": "支气管哮喘",
+          "entity_id": "DIS-015",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "胃食管反流病是什么？",
+      "matched": [
+        {
+          "alias": "胃食管反流病",
+          "entity_id": "DIS-021",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "甲状腺功能亢进症是怎么引起的？",
+      "matched": [
+        {
+          "alias": "甲状腺功能亢进症",
+          "entity_id": "DIS-026",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "痛风是什么原因引起的？",
+      "matched": [
+        {
+          "alias": "痛风",
+          "entity_id": "DIS-028",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "高血压有哪些常见症状？",
+      "matched": [
+        {
+          "alias": "高血压",
+          "entity_id": "DIS-001",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "糖尿病会出现哪些不舒服的表现？",
+      "matched": [
+        {
+          "alias": "糖尿病",
+          "entity_id": "DIS-002",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "心衰一般有什么症状？",
+      "matched": [
+        {
+          "alias": "心衰",
+          "entity_id": "DIS-004",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "中风发作时会有什么表现？",
+      "matched": [
+        {
+          "alias": "中风",
+          "entity_id": "DIS-007",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "甲亢的人通常有哪些症状？",
+      "matched": [
+        {
+          "alias": "甲亢",
+          "entity_id": "DIS-026",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "慢阻肺有哪些症状？",
+      "matched": [
+        {
+          "alias": "慢阻肺",
+          "entity_id": "DIS-016",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "肺结核患者会有哪些表现？",
+      "matched": [
+        {
+          "alias": "肺结核",
+          "entity_id": "DIS-017",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "缺铁性贫血有什么症状？",
+      "matched": [
+        {
+          "alias": "缺铁性贫血",
+          "entity_id": "DIS-034",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "广泛性焦虑障碍有哪些表现？",
+      "matched": [
+        {
+          "alias": "广泛性焦虑障碍",
+          "entity_id": "DIS-040",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "二甲双胍是治疗什么的？",
+      "matched": [
+        {
+          "alias": "二甲双胍",
+          "entity_id": "DRG-036",
+          "entity_type": "Drug"
+        }
+      ]
+    },
+    {
+      "text": "阿司匹林可以用于哪些疾病？",
+      "matched": [
+        {
+          "alias": "阿司匹林",
+          "entity_id": "DRG-003",
+          "entity_type": "Drug"
+        }
+      ]
+    },
+    {
+      "text": "硝苯地平用于治疗什么病？",
+      "matched": [
+        {
+          "alias": "硝苯地平",
+          "entity_id": "DRG-014",
+          "entity_type": "Drug"
+        }
+      ]
+    },
+    {
+      "text": "美托洛尔可以用于哪些疾病？",
+      "matched": [
+        {
+          "alias": "美托洛尔",
+          "entity_id": "DRG-017",
+          "entity_type": "Drug"
+        }
+      ]
+    },
+    {
+      "text": "哮喘常用哪些药物？",
+      "matched": [
+        {
+          "alias": "哮喘",
+          "entity_id": "DIS-015",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "痛风可以用哪些药？",
+      "matched": [
+        {
+          "alias": "痛风",
+          "entity_id": "DIS-028",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "奥美拉唑一般用于哪些疾病？",
+      "matched": [
+        {
+          "alias": "奥美拉唑",
+          "entity_id": "DRG-026",
+          "entity_type": "Drug"
+        }
+      ]
+    },
+    {
+      "text": "左氧氟沙星可以治疗哪些疾病？",
+      "matched": [
+        {
+          "alias": "左氧氟沙星",
+          "entity_id": "DRG-006",
+          "entity_type": "Drug"
+        }
+      ]
+    },
+    {
+      "text": "甲亢的常用药物有哪些？",
+      "matched": [
+        {
+          "alias": "甲亢",
+          "entity_id": "DIS-026",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "高血压需要做哪些检查？",
+      "matched": [
+        {
+          "alias": "高血压",
+          "entity_id": "DIS-001",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "糖尿病要查哪些项目？",
+      "matched": [
+        {
+          "alias": "糖尿病",
+          "entity_id": "DIS-002",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "冠心病通常做哪些检查？",
+      "matched": [
+        {
+          "alias": "冠心病",
+          "entity_id": "DIS-003",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "脑卒中需要做什么检查？",
+      "matched": [
+        {
+          "alias": "脑卒中",
+          "entity_id": "DIS-007",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "慢阻肺需要做哪些检查？",
+      "matched": [
+        {
+          "alias": "慢阻肺",
+          "entity_id": "DIS-016",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "甲减需要做什么检查？",
+      "matched": [
+        {
+          "alias": "甲减",
+          "entity_id": "DIS-027",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "尿路感染要查哪些项目？",
+      "matched": [
+        {
+          "alias": "尿路感染",
+          "entity_id": "DIS-032",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "类风湿关节炎要做哪些检查？",
+      "matched": [
+        {
+          "alias": "类风湿关节炎",
+          "entity_id": "DIS-029",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "肺功能检查可以用来查哪些疾病？",
+      "matched": [
+        {
+          "alias": "肺功能检查",
+          "entity_id": "EXM-036",
+          "entity_type": "Examination"
+        }
+      ]
+    },
+    {
+      "text": "高血压和糖尿病共同的并发症有哪些？",
+      "matched": [
+        {
+          "alias": "高血压",
+          "entity_id": "DIS-001",
+          "entity_type": "Disease"
+        },
+        {
+          "alias": "糖尿病",
+          "entity_id": "DIS-002",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "冠心病的常用药物里，哪种也常用于高血压？",
+      "matched": [
+        {
+          "alias": "高血压",
+          "entity_id": "DIS-001",
+          "entity_type": "Disease"
+        },
+        {
+          "alias": "冠心病",
+          "entity_id": "DIS-003",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "哪些疾病可能导致脑卒中？",
+      "matched": [
+        {
+          "alias": "脑卒中",
+          "entity_id": "DIS-007",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "支气管哮喘可能发展为哪种疾病？",
+      "matched": [
+        {
+          "alias": "支气管哮喘",
+          "entity_id": "DIS-015",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "长期高血压可能引起哪些心脏方面的问题？",
+      "matched": [
+        {
+          "alias": "高血压",
+          "entity_id": "DIS-001",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "消化性溃疡可能引起什么并发症？",
+      "matched": [
+        {
+          "alias": "消化性溃疡",
+          "entity_id": "DIS-020",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "哮喘和慢阻肺都会用到的药物是哪种？",
+      "matched": [
+        {
+          "alias": "慢阻肺",
+          "entity_id": "DIS-016",
+          "entity_type": "Disease"
+        },
+        {
+          "alias": "哮喘",
+          "entity_id": "DIS-015",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "房颤患者为什么要警惕脑卒中？",
+      "matched": [
+        {
+          "alias": "脑卒中",
+          "entity_id": "DIS-007",
+          "entity_type": "Disease"
+        },
+        {
+          "alias": "房颤",
+          "entity_id": "DIS-005",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "痛风可能引起哪种并发症？",
+      "matched": [
+        {
+          "alias": "痛风",
+          "entity_id": "DIS-028",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "量子纠缠是什么？",
+      "matched": []
+    },
+    {
+      "text": "阿司匹林的半衰期是多少小时？",
+      "matched": [
+        {
+          "alias": "阿司匹林",
+          "entity_id": "DRG-003",
+          "entity_type": "Drug"
+        }
+      ]
+    },
+    {
+      "text": "高血压患者应该吃多少毫克的硝苯地平？",
+      "matched": [
+        {
+          "alias": "硝苯地平",
+          "entity_id": "DRG-014",
+          "entity_type": "Drug"
+        },
+        {
+          "alias": "高血压",
+          "entity_id": "DIS-001",
+          "entity_type": "Disease"
+        }
+      ]
+    },
+    {
+      "text": "如何诊断系统性红斑狼疮？",
+      "matched": []
+    },
+    {
+      "text": "儿童自闭症的最佳干预年龄是几岁？",
+      "matched": []
+    }
+  ],
+  "extra_sentences": [
+    {
+      "text": "我最近经常头痛，疼的时候还想吐，看到光就难受",
+      "matched": [
+        {
+          "alias": "头痛",
+          "entity_id": "SYM-018",
+          "entity_type": "Symptom"
+        }
+      ]
+    },
+    {
+      "text": "晚上躺下两个小时都睡不着，白天没精神",
+      "matched": []
+    },
+    {
+      "text": "吃完饭老是反酸烧心，嗓子眼像有东西堵着",
+      "matched": [
+        {
+          "alias": "反酸",
+          "entity_id": "SYM-025",
+          "entity_type": "Symptom"
+        },
+        {
+          "alias": "烧心",
+          "entity_id": "SYM-027",
+          "entity_type": "Symptom"
+        }
+      ]
+    },
+    {
+      "text": "头痛伴有畏光、恶心，持续四到七十二小时",
+      "matched": [
+        {
+          "alias": "头痛",
+          "entity_id": "SYM-018",
+          "entity_type": "Symptom"
+        },
+        {
+          "alias": "畏光",
+          "entity_id": "SYM-019",
+          "entity_type": "Symptom"
+        },
+        {
+          "alias": "恶心",
+          "entity_id": "SYM-023",
+          "entity_type": "Symptom"
+        }
+      ]
+    },
+    {
+      "text": "已经失眠三个月了，情绪也很低落",
+      "matched": [
+        {
+          "alias": "失眠",
+          "entity_id": "SYM-070",
+          "entity_type": "Symptom"
+        }
+      ]
+    }
+  ]
+}
