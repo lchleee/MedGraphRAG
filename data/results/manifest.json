@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-12-09T14:36:24",
+  "finished_at": "2026-12-09T14:42:21",
+  "elapsed_seconds": 356.4,
+  "test_set": "data\\test\\test_set.json",
+  "test_set_sha256": "052cd11d5738f60cb5535b53662ca4002e0f1d79b27bfe03cf9159e1752de2e1",
+  "test_set_version": "v1.0",
+  "question_count": 50,
+  "methods": [
+    "llm",
+    "rag",
+    "graphrag"
+  ],
+  "calls": 150,
+  "failed_calls": 0,
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com/v1",
+  "temperature": 0.2,
+  "max_tokens": 1024,
+  "retrieval": {
+    "rag_top_k": 5,
+    "graph_top_k": 4,
+    "score_threshold": 0.675
+  },
+  "raw_output": "data\\results\\raw_outputs.jsonl"
+}

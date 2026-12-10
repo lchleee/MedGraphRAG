@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-09T15:26:20",
+  "test_set": {
+    "file": "data/test/test_set.json",
+    "version": "v1.0",
+    "sha256": "052cd11d5738f60cb5535b53662ca4002e0f1d79b27bfe03cf9159e1752de2e1",
+    "questions": 50
+  },
+  "experiment": {
+    "model": "deepseek-chat",
+    "temperature": 0.2,
+    "max_tokens": 1024,
+    "started_at": "2026-12-09T14:36:24",
+    "finished_at": "2026-12-09T14:42:21",
+    "elapsed_seconds": 356.4,
+    "calls": 150,
+    "failed_calls": 0,
+    "retrieval": {
+      "rag_top_k": 5,
+      "graph_top_k": 4,
+      "score_threshold": 0.675
+    }
+  },
+  "scoring": {
+    "rules": "data/test/evaluation_rules.md",
+    "sampledQuestionIds": [
+      "Q05",
+      "Q10",
+      "Q15",
+      "Q20",
+      "Q25",
+      "Q30",
+      "Q35",
+      "Q40",
+      "Q45",
+      "Q50"
+    ],
+    "sources": [
+      "AI初评 + 作者通览复核"
+    ]
+  },
+  "metrics": [
+    {
+      "method": "llm",
+      "label": "LLM 直答（对照）",
+      "accuracy": 0.9,
+      "hallucinationRate": 1.0,
+      "faithfulness": null,
+      "citationAccuracy": null,
+      "refusalRate": 0.2,
+      "avgLatencyMs": 3481,
+      "counts": {
+        "inScope": 45,
+        "outOfScope": 5,
+        "sampled": 10,
+        "faithfulnessScored": 0,
+        "citationScored": 0
+      }
+    },
+    {
+      "method": "rag",
+      "label": "普通 RAG",
+      "accuracy": 0.7333,
+      "hallucinationRate": 0.0,
+      "faithfulness": 1.0,
+      "citationAccuracy": 1.0,
+      "refusalRate": 1.0,
+      "avgLatencyMs": 1821,
+      "counts": {
+        "inScope": 45,
+        "outOfScope": 5,
+        "sampled": 10,
+        "faithfulnessScored": 7,
+        "citationScored": 9
+      }
+    },
+    {
+      "method": "graphrag",
+      "label": "GraphRAG 联合检索",
+      "accuracy": 0.9889,
+      "hallucinationRate": 0.0,
+      "faithfulness": 1.0,
+      "citationAccuracy": 0.9444,
+      "refusalRate": 1.0,
+      "avgLatencyMs": 1824,
+      "counts": {
+        "inScope": 45,
+        "outOfScope": 5,
+        "sampled": 10,
+        "faithfulnessScored": 9,
+        "citationScored": 9
+      }
+    }
+  ]
+}

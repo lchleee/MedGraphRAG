@@ -1,0 +1,1442 @@
+[
+  {
+    "document_id": "DIS-001",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hypertension",
+    "source_url": "https://medlineplus.gov/hypertension.html",
+    "chunk_id": "CH-0001",
+    "title": "高血压：疾病概述",
+    "content": "高血压（Hypertension）：以体循环动脉血压持续升高为主要表现的心血管疾病，长期控制不佳可损害心、脑、肾等靶器官。"
+  },
+  {
+    "document_id": "DIS-001",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hypertension",
+    "source_url": "https://medlineplus.gov/hypertension.html",
+    "chunk_id": "CH-0002",
+    "title": "高血压：常见症状",
+    "content": "高血压较常出现的症状包括：头痛、头晕、耳鸣、心悸、视力模糊。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-001",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hypertension",
+    "source_url": "https://medlineplus.gov/hypertension.html",
+    "chunk_id": "CH-0003",
+    "title": "高血压：相关检查",
+    "content": "高血压常用的辅助检查包括：血压测量、动态血压监测、心电图、肾功能检查、血脂检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-001",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hypertension",
+    "source_url": "https://medlineplus.gov/hypertension.html",
+    "chunk_id": "CH-0004",
+    "title": "高血压：治疗与注意事项",
+    "content": "高血压的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：硝苯地平、氨氯地平、缬沙坦、美托洛尔。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-002",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Type 2 Diabetes Mellitus",
+    "source_url": "https://medlineplus.gov/diabetestype2.html",
+    "chunk_id": "CH-0005",
+    "title": "2型糖尿病：疾病概述",
+    "content": "2型糖尿病（Type 2 Diabetes Mellitus）：以胰岛素抵抗和相对胰岛素分泌不足为特征的慢性代谢性疾病，需要长期血糖管理。"
+  },
+  {
+    "document_id": "DIS-002",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Type 2 Diabetes Mellitus",
+    "source_url": "https://medlineplus.gov/diabetestype2.html",
+    "chunk_id": "CH-0006",
+    "title": "2型糖尿病：常见症状",
+    "content": "2型糖尿病较常出现的症状包括：多饮、多尿、多食、体重下降、乏力、皮肤瘙痒、视力模糊。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-002",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Type 2 Diabetes Mellitus",
+    "source_url": "https://medlineplus.gov/diabetestype2.html",
+    "chunk_id": "CH-0007",
+    "title": "2型糖尿病：相关检查",
+    "content": "2型糖尿病常用的辅助检查包括：空腹血糖、糖化血红蛋白、口服葡萄糖耐量试验、尿常规。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-002",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Type 2 Diabetes Mellitus",
+    "source_url": "https://medlineplus.gov/diabetestype2.html",
+    "chunk_id": "CH-0008",
+    "title": "2型糖尿病：治疗与注意事项",
+    "content": "2型糖尿病的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：二甲双胍、格列美脲、胰岛素。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-003",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Coronary Artery Disease",
+    "source_url": "https://medlineplus.gov/coronaryarterydisease.html",
+    "chunk_id": "CH-0009",
+    "title": "冠心病：疾病概述",
+    "content": "冠心病（Coronary Artery Disease）：冠状动脉粥样硬化使管腔狭窄或阻塞，导致心肌缺血、缺氧或坏死的心脏病。"
+  },
+  {
+    "document_id": "DIS-003",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Coronary Artery Disease",
+    "source_url": "https://medlineplus.gov/coronaryarterydisease.html",
+    "chunk_id": "CH-0010",
+    "title": "冠心病：常见症状",
+    "content": "冠心病较常出现的症状包括：胸痛、胸闷、心悸、呼吸困难、乏力。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-003",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Coronary Artery Disease",
+    "source_url": "https://medlineplus.gov/coronaryarterydisease.html",
+    "chunk_id": "CH-0011",
+    "title": "冠心病：相关检查",
+    "content": "冠心病常用的辅助检查包括：心电图、动态心电图、心脏彩超、血脂检查、冠状动脉CT血管成像。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-003",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Coronary Artery Disease",
+    "source_url": "https://medlineplus.gov/coronaryarterydisease.html",
+    "chunk_id": "CH-0012",
+    "title": "冠心病：治疗与注意事项",
+    "content": "冠心病的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：阿司匹林、氯吡格雷、阿托伐他汀、硝酸甘油、美托洛尔。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-004",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Heart Failure",
+    "source_url": "https://medlineplus.gov/heartfailure.html",
+    "chunk_id": "CH-0013",
+    "title": "心力衰竭：疾病概述",
+    "content": "心力衰竭（Heart Failure）：心脏泵血功能下降、不能满足机体代谢需要的临床综合征。"
+  },
+  {
+    "document_id": "DIS-004",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Heart Failure",
+    "source_url": "https://medlineplus.gov/heartfailure.html",
+    "chunk_id": "CH-0014",
+    "title": "心力衰竭：常见症状",
+    "content": "心力衰竭较常出现的症状包括：呼吸困难、乏力、水肿、心悸、夜尿增多、食欲不振。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-004",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Heart Failure",
+    "source_url": "https://medlineplus.gov/heartfailure.html",
+    "chunk_id": "CH-0015",
+    "title": "心力衰竭：相关检查",
+    "content": "心力衰竭常用的辅助检查包括：心脏彩超、心电图、脑钠肽检测、胸部X线检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-004",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Heart Failure",
+    "source_url": "https://medlineplus.gov/heartfailure.html",
+    "chunk_id": "CH-0016",
+    "title": "心力衰竭：治疗与注意事项",
+    "content": "心力衰竭的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：呋塞米、螺内酯、美托洛尔。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-005",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Atrial Fibrillation",
+    "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+    "chunk_id": "CH-0017",
+    "title": "心房颤动：疾病概述",
+    "content": "心房颤动（Atrial Fibrillation）：心房电活动紊乱引起的不规则心律失常，可显著增加脑卒中风险。"
+  },
+  {
+    "document_id": "DIS-005",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Atrial Fibrillation",
+    "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+    "chunk_id": "CH-0018",
+    "title": "心房颤动：常见症状",
+    "content": "心房颤动较常出现的症状包括：心悸、胸闷、乏力、头晕、呼吸困难。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-005",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Atrial Fibrillation",
+    "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+    "chunk_id": "CH-0019",
+    "title": "心房颤动：相关检查",
+    "content": "心房颤动常用的辅助检查包括：心电图、动态心电图、心脏彩超、甲状腺功能检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-005",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Atrial Fibrillation",
+    "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+    "chunk_id": "CH-0020",
+    "title": "心房颤动：治疗与注意事项",
+    "content": "心房颤动的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：华法林、利伐沙班、美托洛尔、胺碘酮。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-006",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：高脂血症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0021",
+    "title": "高脂血症：疾病概述",
+    "content": "高脂血症（Hyperlipidemia）：血液中胆固醇或甘油三酯水平升高的脂质代谢异常，多无明显症状，是动脉粥样硬化的重要危险因素。"
+  },
+  {
+    "document_id": "DIS-006",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：高脂血症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0022",
+    "title": "高脂血症：常见症状",
+    "content": "高脂血症较常出现的症状包括：头晕、乏力。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-006",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：高脂血症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0023",
+    "title": "高脂血症：相关检查",
+    "content": "高脂血症常用的辅助检查包括：血脂检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-006",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：高脂血症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0024",
+    "title": "高脂血症：治疗与注意事项",
+    "content": "高脂血症的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：阿托伐他汀。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-007",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Stroke",
+    "source_url": "https://medlineplus.gov/stroke.html",
+    "chunk_id": "CH-0025",
+    "title": "脑卒中：疾病概述",
+    "content": "脑卒中（Stroke）：脑部血管突然阻塞或破裂导致脑组织损伤的急性脑血管疾病，需紧急救治。"
+  },
+  {
+    "document_id": "DIS-007",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Stroke",
+    "source_url": "https://medlineplus.gov/stroke.html",
+    "chunk_id": "CH-0026",
+    "title": "脑卒中：常见症状",
+    "content": "脑卒中较常出现的症状包括：口角歪斜、言语不清、肢体麻木、意识障碍、头痛、呕吐。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-007",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Stroke",
+    "source_url": "https://medlineplus.gov/stroke.html",
+    "chunk_id": "CH-0027",
+    "title": "脑卒中：相关检查",
+    "content": "脑卒中常用的辅助检查包括：头颅CT检查、头颅MRI检查、颈动脉超声。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-007",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Stroke",
+    "source_url": "https://medlineplus.gov/stroke.html",
+    "chunk_id": "CH-0028",
+    "title": "脑卒中：治疗与注意事项",
+    "content": "脑卒中的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：阿司匹林、氯吡格雷。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-008",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Migraine",
+    "source_url": "https://medlineplus.gov/migraine.html",
+    "chunk_id": "CH-0029",
+    "title": "偏头痛：疾病概述",
+    "content": "偏头痛（Migraine）：以反复发作的单侧搏动性头痛为特点的原发性头痛，常伴恶心、呕吐与畏光。"
+  },
+  {
+    "document_id": "DIS-008",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Migraine",
+    "source_url": "https://medlineplus.gov/migraine.html",
+    "chunk_id": "CH-0030",
+    "title": "偏头痛：常见症状",
+    "content": "偏头痛较常出现的症状包括：头痛、恶心、呕吐、畏光。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-008",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Migraine",
+    "source_url": "https://medlineplus.gov/migraine.html",
+    "chunk_id": "CH-0031",
+    "title": "偏头痛：相关检查",
+    "content": "偏头痛常用的辅助检查包括：头颅MRI检查、头颅CT检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-008",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Migraine",
+    "source_url": "https://medlineplus.gov/migraine.html",
+    "chunk_id": "CH-0032",
+    "title": "偏头痛：治疗与注意事项",
+    "content": "偏头痛的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：布洛芬、对乙酰氨基酚。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-009",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Epilepsy",
+    "source_url": "https://medlineplus.gov/epilepsy.html",
+    "chunk_id": "CH-0033",
+    "title": "癫痫：疾病概述",
+    "content": "癫痫（Epilepsy）：大脑神经元异常放电导致的慢性脑部疾病，以反复出现的癫痫发作为特征。"
+  },
+  {
+    "document_id": "DIS-009",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Epilepsy",
+    "source_url": "https://medlineplus.gov/epilepsy.html",
+    "chunk_id": "CH-0034",
+    "title": "癫痫：常见症状",
+    "content": "癫痫较常出现的症状包括：抽搐、意识障碍、肢体麻木。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-009",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Epilepsy",
+    "source_url": "https://medlineplus.gov/epilepsy.html",
+    "chunk_id": "CH-0035",
+    "title": "癫痫：相关检查",
+    "content": "癫痫常用的辅助检查包括：脑电图、头颅MRI检查、头颅CT检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-009",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Epilepsy",
+    "source_url": "https://medlineplus.gov/epilepsy.html",
+    "chunk_id": "CH-0036",
+    "title": "癫痫：治疗与注意事项",
+    "content": "癫痫的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：卡马西平、丙戊酸钠。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-010",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Parkinson Disease",
+    "source_url": "https://medlineplus.gov/parkinsonsdisease.html",
+    "chunk_id": "CH-0037",
+    "title": "帕金森病：疾病概述",
+    "content": "帕金森病（Parkinson Disease）：以静止性震颤、肌强直、运动迟缓为主要表现的神经系统退行性疾病。"
+  },
+  {
+    "document_id": "DIS-010",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Parkinson Disease",
+    "source_url": "https://medlineplus.gov/parkinsonsdisease.html",
+    "chunk_id": "CH-0038",
+    "title": "帕金森病：常见症状",
+    "content": "帕金森病较常出现的症状包括：震颤、肌肉僵直、运动迟缓、便秘。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-010",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Parkinson Disease",
+    "source_url": "https://medlineplus.gov/parkinsonsdisease.html",
+    "chunk_id": "CH-0039",
+    "title": "帕金森病：相关检查",
+    "content": "帕金森病常用的辅助检查包括：头颅MRI检查、神经心理评估。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-010",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Parkinson Disease",
+    "source_url": "https://medlineplus.gov/parkinsonsdisease.html",
+    "chunk_id": "CH-0040",
+    "title": "帕金森病：治疗与注意事项",
+    "content": "帕金森病的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：左旋多巴。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-011",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Alzheimer Disease",
+    "source_url": "https://medlineplus.gov/alzheimersdisease.html",
+    "chunk_id": "CH-0041",
+    "title": "阿尔茨海默病：疾病概述",
+    "content": "阿尔茨海默病（Alzheimer Disease）：以进行性认知功能下降为特征的最常见的痴呆类型。"
+  },
+  {
+    "document_id": "DIS-011",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Alzheimer Disease",
+    "source_url": "https://medlineplus.gov/alzheimersdisease.html",
+    "chunk_id": "CH-0042",
+    "title": "阿尔茨海默病：常见症状",
+    "content": "阿尔茨海默病较常出现的症状包括：记忆力减退、定向障碍、注意力不集中、情绪低落。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-011",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Alzheimer Disease",
+    "source_url": "https://medlineplus.gov/alzheimersdisease.html",
+    "chunk_id": "CH-0043",
+    "title": "阿尔茨海默病：相关检查",
+    "content": "阿尔茨海默病常用的辅助检查包括：头颅MRI检查、神经心理评估。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-011",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Alzheimer Disease",
+    "source_url": "https://medlineplus.gov/alzheimersdisease.html",
+    "chunk_id": "CH-0044",
+    "title": "阿尔茨海默病：治疗与注意事项",
+    "content": "阿尔茨海默病的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：多奈哌齐。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-012",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：急性上呼吸道感染",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0045",
+    "title": "急性上呼吸道感染：疾病概述",
+    "content": "急性上呼吸道感染（Acute Upper Respiratory Tract Infection）：鼻、咽、喉部急性炎症的总称，多由病毒引起，俗称感冒，具有自限性。"
+  },
+  {
+    "document_id": "DIS-012",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：急性上呼吸道感染",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0046",
+    "title": "急性上呼吸道感染：常见症状",
+    "content": "急性上呼吸道感染较常出现的症状包括：发热、咳嗽、咽痛、鼻塞、流涕、打喷嚏、乏力、肌肉酸痛。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-012",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：急性上呼吸道感染",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0047",
+    "title": "急性上呼吸道感染：相关检查",
+    "content": "急性上呼吸道感染常用的辅助检查包括：血常规。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-012",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：急性上呼吸道感染",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0048",
+    "title": "急性上呼吸道感染：治疗与注意事项",
+    "content": "急性上呼吸道感染的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：对乙酰氨基酚、布洛芬。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-013",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Influenza",
+    "source_url": "https://medlineplus.gov/influenza.html",
+    "chunk_id": "CH-0049",
+    "title": "流行性感冒：疾病概述",
+    "content": "流行性感冒（Influenza）：流感病毒引起的急性呼吸道传染病，全身中毒症状较普通感冒明显。"
+  },
+  {
+    "document_id": "DIS-013",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Influenza",
+    "source_url": "https://medlineplus.gov/influenza.html",
+    "chunk_id": "CH-0050",
+    "title": "流行性感冒：常见症状",
+    "content": "流行性感冒较常出现的症状包括：发热、头痛、肌肉酸痛、乏力、咳嗽、咽痛。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-013",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Influenza",
+    "source_url": "https://medlineplus.gov/influenza.html",
+    "chunk_id": "CH-0051",
+    "title": "流行性感冒：相关检查",
+    "content": "流行性感冒常用的辅助检查包括：血常规。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-013",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Influenza",
+    "source_url": "https://medlineplus.gov/influenza.html",
+    "chunk_id": "CH-0052",
+    "title": "流行性感冒：治疗与注意事项",
+    "content": "流行性感冒的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：奥司他韦、对乙酰氨基酚。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-014",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Pneumonia",
+    "source_url": "https://medlineplus.gov/pneumonia.html",
+    "chunk_id": "CH-0053",
+    "title": "肺炎：疾病概述",
+    "content": "肺炎（Pneumonia）：细菌、病毒等病原体引起的肺部感染性疾病。"
+  },
+  {
+    "document_id": "DIS-014",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Pneumonia",
+    "source_url": "https://medlineplus.gov/pneumonia.html",
+    "chunk_id": "CH-0054",
+    "title": "肺炎：常见症状",
+    "content": "肺炎较常出现的症状包括：发热、咳嗽、咳痰、胸痛、呼吸困难、乏力。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-014",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Pneumonia",
+    "source_url": "https://medlineplus.gov/pneumonia.html",
+    "chunk_id": "CH-0055",
+    "title": "肺炎：相关检查",
+    "content": "肺炎常用的辅助检查包括：血常规、胸部X线检查、胸部CT检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-014",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Pneumonia",
+    "source_url": "https://medlineplus.gov/pneumonia.html",
+    "chunk_id": "CH-0056",
+    "title": "肺炎：治疗与注意事项",
+    "content": "肺炎的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：阿莫西林、阿奇霉素、左氧氟沙星、氨溴索。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-015",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Bronchial Asthma",
+    "source_url": "https://medlineplus.gov/asthma.html",
+    "chunk_id": "CH-0057",
+    "title": "支气管哮喘：疾病概述",
+    "content": "支气管哮喘（Bronchial Asthma）：气道慢性炎症导致的可逆性气流受限疾病，表现为反复发作的喘息、气促。"
+  },
+  {
+    "document_id": "DIS-015",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Bronchial Asthma",
+    "source_url": "https://medlineplus.gov/asthma.html",
+    "chunk_id": "CH-0058",
+    "title": "支气管哮喘：常见症状",
+    "content": "支气管哮喘较常出现的症状包括：喘息、呼吸困难、胸闷、咳嗽。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-015",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Bronchial Asthma",
+    "source_url": "https://medlineplus.gov/asthma.html",
+    "chunk_id": "CH-0059",
+    "title": "支气管哮喘：相关检查",
+    "content": "支气管哮喘常用的辅助检查包括：肺功能检查、过敏原检测、胸部X线检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-015",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Bronchial Asthma",
+    "source_url": "https://medlineplus.gov/asthma.html",
+    "chunk_id": "CH-0060",
+    "title": "支气管哮喘：治疗与注意事项",
+    "content": "支气管哮喘的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：沙丁胺醇、布地奈德、孟鲁司特。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-016",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Chronic Obstructive Pulmonary Disease",
+    "source_url": "https://medlineplus.gov/copd.html",
+    "chunk_id": "CH-0061",
+    "title": "慢性阻塞性肺疾病：疾病概述",
+    "content": "慢性阻塞性肺疾病（Chronic Obstructive Pulmonary Disease）：以持续性气道阻塞和气流受限为特征的慢性呼吸系统疾病，多与吸烟密切相关。"
+  },
+  {
+    "document_id": "DIS-016",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Chronic Obstructive Pulmonary Disease",
+    "source_url": "https://medlineplus.gov/copd.html",
+    "chunk_id": "CH-0062",
+    "title": "慢性阻塞性肺疾病：常见症状",
+    "content": "慢性阻塞性肺疾病较常出现的症状包括：咳嗽、咳痰、呼吸困难、喘息、胸闷。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-016",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Chronic Obstructive Pulmonary Disease",
+    "source_url": "https://medlineplus.gov/copd.html",
+    "chunk_id": "CH-0063",
+    "title": "慢性阻塞性肺疾病：相关检查",
+    "content": "慢性阻塞性肺疾病常用的辅助检查包括：肺功能检查、胸部CT检查、血气分析、血常规。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-016",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Chronic Obstructive Pulmonary Disease",
+    "source_url": "https://medlineplus.gov/copd.html",
+    "chunk_id": "CH-0064",
+    "title": "慢性阻塞性肺疾病：治疗与注意事项",
+    "content": "慢性阻塞性肺疾病的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：沙丁胺醇、氨茶碱、氨溴索。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-017",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Pulmonary Tuberculosis",
+    "source_url": "https://medlineplus.gov/tuberculosis.html",
+    "chunk_id": "CH-0065",
+    "title": "肺结核：疾病概述",
+    "content": "肺结核（Pulmonary Tuberculosis）：结核分枝杆菌引起的肺部慢性传染病，需规范抗结核治疗。"
+  },
+  {
+    "document_id": "DIS-017",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Pulmonary Tuberculosis",
+    "source_url": "https://medlineplus.gov/tuberculosis.html",
+    "chunk_id": "CH-0066",
+    "title": "肺结核：常见症状",
+    "content": "肺结核较常出现的症状包括：咳嗽、咳痰、咯血、发热、盗汗、体重下降、乏力。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-017",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Pulmonary Tuberculosis",
+    "source_url": "https://medlineplus.gov/tuberculosis.html",
+    "chunk_id": "CH-0067",
+    "title": "肺结核：相关检查",
+    "content": "肺结核常用的辅助检查包括：胸部X线检查、胸部CT检查、痰抗酸杆菌检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-017",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Pulmonary Tuberculosis",
+    "source_url": "https://medlineplus.gov/tuberculosis.html",
+    "chunk_id": "CH-0068",
+    "title": "肺结核：治疗与注意事项",
+    "content": "肺结核的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：异烟肼、利福平、吡嗪酰胺、乙胺丁醇。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-018",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：过敏性鼻炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0069",
+    "title": "过敏性鼻炎：疾病概述",
+    "content": "过敏性鼻炎（Allergic Rhinitis）：接触过敏原后鼻黏膜发生的变态反应性炎症，表现为阵发性喷嚏与清水样鼻涕。"
+  },
+  {
+    "document_id": "DIS-018",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：过敏性鼻炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0070",
+    "title": "过敏性鼻炎：常见症状",
+    "content": "过敏性鼻炎较常出现的症状包括：打喷嚏、流涕、鼻塞、鼻痒、嗅觉减退。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-018",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：过敏性鼻炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0071",
+    "title": "过敏性鼻炎：相关检查",
+    "content": "过敏性鼻炎常用的辅助检查包括：过敏原检测。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-018",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：过敏性鼻炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0072",
+    "title": "过敏性鼻炎：治疗与注意事项",
+    "content": "过敏性鼻炎的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：氯雷他定、西替利嗪、布地奈德。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-019",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：慢性胃炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0073",
+    "title": "慢性胃炎：疾病概述",
+    "content": "慢性胃炎（Chronic Gastritis）：幽门螺杆菌感染、不良饮食等因素引起的胃黏膜慢性炎症。"
+  },
+  {
+    "document_id": "DIS-019",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：慢性胃炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0074",
+    "title": "慢性胃炎：常见症状",
+    "content": "慢性胃炎较常出现的症状包括：上腹痛、腹胀、恶心、嗳气、食欲不振、反酸。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-019",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：慢性胃炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0075",
+    "title": "慢性胃炎：相关检查",
+    "content": "慢性胃炎常用的辅助检查包括：胃镜检查、幽门螺杆菌检测。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-019",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：慢性胃炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0076",
+    "title": "慢性胃炎：治疗与注意事项",
+    "content": "慢性胃炎的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：奥美拉唑、铝碳酸镁、多潘立酮。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-020",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Peptic Ulcer",
+    "source_url": "https://medlineplus.gov/pepticulcer.html",
+    "chunk_id": "CH-0077",
+    "title": "消化性溃疡：疾病概述",
+    "content": "消化性溃疡（Peptic Ulcer）：与胃酸、胃蛋白酶的消化作用相关，发生于胃和十二指肠的溃疡性疾病。"
+  },
+  {
+    "document_id": "DIS-020",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Peptic Ulcer",
+    "source_url": "https://medlineplus.gov/pepticulcer.html",
+    "chunk_id": "CH-0078",
+    "title": "消化性溃疡：常见症状",
+    "content": "消化性溃疡较常出现的症状包括：上腹痛、反酸、嗳气、恶心、呕吐、黑便。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-020",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Peptic Ulcer",
+    "source_url": "https://medlineplus.gov/pepticulcer.html",
+    "chunk_id": "CH-0079",
+    "title": "消化性溃疡：相关检查",
+    "content": "消化性溃疡常用的辅助检查包括：胃镜检查、幽门螺杆菌检测、便常规与隐血试验。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-020",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Peptic Ulcer",
+    "source_url": "https://medlineplus.gov/pepticulcer.html",
+    "chunk_id": "CH-0080",
+    "title": "消化性溃疡：治疗与注意事项",
+    "content": "消化性溃疡的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：奥美拉唑、铝碳酸镁、阿莫西林。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-021",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Gastroesophageal Reflux Disease",
+    "source_url": "https://medlineplus.gov/gerd.html",
+    "chunk_id": "CH-0081",
+    "title": "胃食管反流病：疾病概述",
+    "content": "胃食管反流病（Gastroesophageal Reflux Disease）：胃内容物反流入食管引起不适症状或并发症的疾病。"
+  },
+  {
+    "document_id": "DIS-021",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Gastroesophageal Reflux Disease",
+    "source_url": "https://medlineplus.gov/gerd.html",
+    "chunk_id": "CH-0082",
+    "title": "胃食管反流病：常见症状",
+    "content": "胃食管反流病较常出现的症状包括：反酸、烧心、胸痛、咳嗽、咽部异物感。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-021",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Gastroesophageal Reflux Disease",
+    "source_url": "https://medlineplus.gov/gerd.html",
+    "chunk_id": "CH-0083",
+    "title": "胃食管反流病：相关检查",
+    "content": "胃食管反流病常用的辅助检查包括：胃镜检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-021",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Gastroesophageal Reflux Disease",
+    "source_url": "https://medlineplus.gov/gerd.html",
+    "chunk_id": "CH-0084",
+    "title": "胃食管反流病：治疗与注意事项",
+    "content": "胃食管反流病的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：奥美拉唑、多潘立酮、铝碳酸镁。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-022",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：肝硬化",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0085",
+    "title": "肝硬化：疾病概述",
+    "content": "肝硬化（Cirrhosis）：多种慢性肝病进展导致的肝脏结构不可逆改变与肝功能失代偿。"
+  },
+  {
+    "document_id": "DIS-022",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：肝硬化",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0086",
+    "title": "肝硬化：常见症状",
+    "content": "肝硬化较常出现的症状包括：乏力、食欲不振、腹胀、黄疸、水肿。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-022",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：肝硬化",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0087",
+    "title": "肝硬化：相关检查",
+    "content": "肝硬化常用的辅助检查包括：肝功能检查、腹部超声、血常规。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-022",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：肝硬化",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0088",
+    "title": "肝硬化：治疗与注意事项",
+    "content": "肝硬化的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：呋塞米、螺内酯。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-023",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：急性胰腺炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0089",
+    "title": "急性胰腺炎：疾病概述",
+    "content": "急性胰腺炎（Acute Pancreatitis）：胰酶异常激活导致胰腺自身消化的急性炎症，胆道疾病与饮酒是常见诱因。"
+  },
+  {
+    "document_id": "DIS-023",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：急性胰腺炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0090",
+    "title": "急性胰腺炎：常见症状",
+    "content": "急性胰腺炎较常出现的症状包括：上腹痛、恶心、呕吐、发热、腹胀。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-023",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：急性胰腺炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0091",
+    "title": "急性胰腺炎：相关检查",
+    "content": "急性胰腺炎常用的辅助检查包括：血尿淀粉酶检测、腹部超声、腹部CT检查、肝功能检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-023",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：急性胰腺炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0092",
+    "title": "急性胰腺炎：治疗与注意事项",
+    "content": "急性胰腺炎的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：具体治疗方案视病情而定。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-024",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：胆石症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0093",
+    "title": "胆石症：疾病概述",
+    "content": "胆石症（Cholelithiasis）：胆囊或胆管内结石形成，可引起胆绞痛、胆囊炎等并发症。"
+  },
+  {
+    "document_id": "DIS-024",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：胆石症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0094",
+    "title": "胆石症：常见症状",
+    "content": "胆石症较常出现的症状包括：腹痛、恶心、呕吐、发热、黄疸。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-024",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：胆石症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0095",
+    "title": "胆石症：相关检查",
+    "content": "胆石症常用的辅助检查包括：腹部超声、肝功能检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-024",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：胆石症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0096",
+    "title": "胆石症：治疗与注意事项",
+    "content": "胆石症的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：具体治疗方案视病情而定。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-025",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：肠易激综合征",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0097",
+    "title": "肠易激综合征：疾病概述",
+    "content": "肠易激综合征（Irritable Bowel Syndrome）：以腹痛伴排便习惯改变为特征的功能性肠病，检查无器质性病变。"
+  },
+  {
+    "document_id": "DIS-025",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：肠易激综合征",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0098",
+    "title": "肠易激综合征：常见症状",
+    "content": "肠易激综合征较常出现的症状包括：腹痛、腹泻、便秘、腹胀。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-025",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：肠易激综合征",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0099",
+    "title": "肠易激综合征：相关检查",
+    "content": "肠易激综合征常用的辅助检查包括：肠镜检查、便常规与隐血试验。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-025",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：肠易激综合征",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0100",
+    "title": "肠易激综合征：治疗与注意事项",
+    "content": "肠易激综合征的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：蒙脱石散、双歧杆菌制剂。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-026",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hyperthyroidism",
+    "source_url": "https://medlineplus.gov/hyperthyroidism.html",
+    "chunk_id": "CH-0101",
+    "title": "甲状腺功能亢进症：疾病概述",
+    "content": "甲状腺功能亢进症（Hyperthyroidism）：甲状腺激素合成与分泌过多引起的高代谢状态，Graves病是最常见病因。"
+  },
+  {
+    "document_id": "DIS-026",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hyperthyroidism",
+    "source_url": "https://medlineplus.gov/hyperthyroidism.html",
+    "chunk_id": "CH-0102",
+    "title": "甲状腺功能亢进症：常见症状",
+    "content": "甲状腺功能亢进症较常出现的症状包括：心悸、怕热、多汗、体重下降、震颤、失眠。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-026",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hyperthyroidism",
+    "source_url": "https://medlineplus.gov/hyperthyroidism.html",
+    "chunk_id": "CH-0103",
+    "title": "甲状腺功能亢进症：相关检查",
+    "content": "甲状腺功能亢进症常用的辅助检查包括：甲状腺功能检查、甲状腺超声、心电图。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-026",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hyperthyroidism",
+    "source_url": "https://medlineplus.gov/hyperthyroidism.html",
+    "chunk_id": "CH-0104",
+    "title": "甲状腺功能亢进症：治疗与注意事项",
+    "content": "甲状腺功能亢进症的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：甲巯咪唑、美托洛尔。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-027",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hypothyroidism",
+    "source_url": "https://medlineplus.gov/hypothyroidism.html",
+    "chunk_id": "CH-0105",
+    "title": "甲状腺功能减退症：疾病概述",
+    "content": "甲状腺功能减退症（Hypothyroidism）：甲状腺激素合成与分泌不足引起的低代谢状态，需激素替代治疗。"
+  },
+  {
+    "document_id": "DIS-027",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hypothyroidism",
+    "source_url": "https://medlineplus.gov/hypothyroidism.html",
+    "chunk_id": "CH-0106",
+    "title": "甲状腺功能减退症：常见症状",
+    "content": "甲状腺功能减退症较常出现的症状包括：乏力、怕冷、体重增加、便秘、记忆力减退、水肿。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-027",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hypothyroidism",
+    "source_url": "https://medlineplus.gov/hypothyroidism.html",
+    "chunk_id": "CH-0107",
+    "title": "甲状腺功能减退症：相关检查",
+    "content": "甲状腺功能减退症常用的辅助检查包括：甲状腺功能检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-027",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Hypothyroidism",
+    "source_url": "https://medlineplus.gov/hypothyroidism.html",
+    "chunk_id": "CH-0108",
+    "title": "甲状腺功能减退症：治疗与注意事项",
+    "content": "甲状腺功能减退症的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：左甲状腺素钠。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-028",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Gout",
+    "source_url": "https://medlineplus.gov/gout.html",
+    "chunk_id": "CH-0109",
+    "title": "痛风：疾病概述",
+    "content": "痛风（Gout）：尿酸代谢异常导致尿酸盐结晶沉积引起的关节炎，最常累及第一跖趾关节。"
+  },
+  {
+    "document_id": "DIS-028",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Gout",
+    "source_url": "https://medlineplus.gov/gout.html",
+    "chunk_id": "CH-0110",
+    "title": "痛风：常见症状",
+    "content": "痛风较常出现的症状包括：关节痛、关节肿胀、发热。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-028",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Gout",
+    "source_url": "https://medlineplus.gov/gout.html",
+    "chunk_id": "CH-0111",
+    "title": "痛风：相关检查",
+    "content": "痛风常用的辅助检查包括：血尿酸检测、关节X线检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-028",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Gout",
+    "source_url": "https://medlineplus.gov/gout.html",
+    "chunk_id": "CH-0112",
+    "title": "痛风：治疗与注意事项",
+    "content": "痛风的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：秋水仙碱、别嘌醇、非布司他、布洛芬。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-029",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Rheumatoid Arthritis",
+    "source_url": "https://medlineplus.gov/rheumatoidarthritis.html",
+    "chunk_id": "CH-0113",
+    "title": "类风湿关节炎：疾病概述",
+    "content": "类风湿关节炎（Rheumatoid Arthritis）：以对称性小关节炎为特征的自身免疫性疾病，晚期可致关节畸形。"
+  },
+  {
+    "document_id": "DIS-029",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Rheumatoid Arthritis",
+    "source_url": "https://medlineplus.gov/rheumatoidarthritis.html",
+    "chunk_id": "CH-0114",
+    "title": "类风湿关节炎：常见症状",
+    "content": "类风湿关节炎较常出现的症状包括：晨僵、关节痛、关节肿胀、乏力。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-029",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Rheumatoid Arthritis",
+    "source_url": "https://medlineplus.gov/rheumatoidarthritis.html",
+    "chunk_id": "CH-0115",
+    "title": "类风湿关节炎：相关检查",
+    "content": "类风湿关节炎常用的辅助检查包括：类风湿因子检测、红细胞沉降率检测、关节X线检查、血常规。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-029",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Rheumatoid Arthritis",
+    "source_url": "https://medlineplus.gov/rheumatoidarthritis.html",
+    "chunk_id": "CH-0116",
+    "title": "类风湿关节炎：治疗与注意事项",
+    "content": "类风湿关节炎的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：甲氨蝶呤、布洛芬。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-030",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Osteoarthritis",
+    "source_url": "https://medlineplus.gov/osteoarthritis.html",
+    "chunk_id": "CH-0117",
+    "title": "骨关节炎：疾病概述",
+    "content": "骨关节炎（Osteoarthritis）：关节软骨退行性变引起的慢性关节疾病，膝、髋等负重关节多见。"
+  },
+  {
+    "document_id": "DIS-030",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Osteoarthritis",
+    "source_url": "https://medlineplus.gov/osteoarthritis.html",
+    "chunk_id": "CH-0118",
+    "title": "骨关节炎：常见症状",
+    "content": "骨关节炎较常出现的症状包括：关节痛、关节肿胀、晨僵。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-030",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Osteoarthritis",
+    "source_url": "https://medlineplus.gov/osteoarthritis.html",
+    "chunk_id": "CH-0119",
+    "title": "骨关节炎：相关检查",
+    "content": "骨关节炎常用的辅助检查包括：关节X线检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-030",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Osteoarthritis",
+    "source_url": "https://medlineplus.gov/osteoarthritis.html",
+    "chunk_id": "CH-0120",
+    "title": "骨关节炎：治疗与注意事项",
+    "content": "骨关节炎的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：布洛芬、对乙酰氨基酚。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-031",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Osteoporosis",
+    "source_url": "https://medlineplus.gov/osteoporosis.html",
+    "chunk_id": "CH-0121",
+    "title": "骨质疏松症：疾病概述",
+    "content": "骨质疏松症（Osteoporosis）：骨量减少与骨微结构破坏导致骨骼脆性增加、易发生骨折的代谢性骨病。"
+  },
+  {
+    "document_id": "DIS-031",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Osteoporosis",
+    "source_url": "https://medlineplus.gov/osteoporosis.html",
+    "chunk_id": "CH-0122",
+    "title": "骨质疏松症：常见症状",
+    "content": "骨质疏松症较常出现的症状包括：腰痛、骨痛。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-031",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Osteoporosis",
+    "source_url": "https://medlineplus.gov/osteoporosis.html",
+    "chunk_id": "CH-0123",
+    "title": "骨质疏松症：相关检查",
+    "content": "骨质疏松症常用的辅助检查包括：骨密度检查、血常规、肾功能检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-031",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Osteoporosis",
+    "source_url": "https://medlineplus.gov/osteoporosis.html",
+    "chunk_id": "CH-0124",
+    "title": "骨质疏松症：治疗与注意事项",
+    "content": "骨质疏松症的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：钙剂与维生素D、阿仑膦酸钠。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-032",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Urinary Tract Infection",
+    "source_url": "https://medlineplus.gov/urinarytractinfections.html",
+    "chunk_id": "CH-0125",
+    "title": "尿路感染：疾病概述",
+    "content": "尿路感染（Urinary Tract Infection）：病原体侵入尿路引起的感染，以尿频、尿急、尿痛等膀胱刺激征为主要表现。"
+  },
+  {
+    "document_id": "DIS-032",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Urinary Tract Infection",
+    "source_url": "https://medlineplus.gov/urinarytractinfections.html",
+    "chunk_id": "CH-0126",
+    "title": "尿路感染：常见症状",
+    "content": "尿路感染较常出现的症状包括：尿频、尿急、尿痛、发热、腰痛、血尿。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-032",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Urinary Tract Infection",
+    "source_url": "https://medlineplus.gov/urinarytractinfections.html",
+    "chunk_id": "CH-0127",
+    "title": "尿路感染：相关检查",
+    "content": "尿路感染常用的辅助检查包括：尿常规、尿培养检查、血常规。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-032",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Urinary Tract Infection",
+    "source_url": "https://medlineplus.gov/urinarytractinfections.html",
+    "chunk_id": "CH-0128",
+    "title": "尿路感染：治疗与注意事项",
+    "content": "尿路感染的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：左氧氟沙星、阿莫西林、头孢克洛。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-033",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Kidney Stones",
+    "source_url": "https://medlineplus.gov/kidneystones.html",
+    "chunk_id": "CH-0129",
+    "title": "肾结石：疾病概述",
+    "content": "肾结石（Kidney Stones）：尿液中矿物质过饱和结晶形成的结石，可引起肾绞痛与血尿。"
+  },
+  {
+    "document_id": "DIS-033",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Kidney Stones",
+    "source_url": "https://medlineplus.gov/kidneystones.html",
+    "chunk_id": "CH-0130",
+    "title": "肾结石：常见症状",
+    "content": "肾结石较常出现的症状包括：腰痛、血尿、恶心、呕吐。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-033",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Kidney Stones",
+    "source_url": "https://medlineplus.gov/kidneystones.html",
+    "chunk_id": "CH-0131",
+    "title": "肾结石：相关检查",
+    "content": "肾结石常用的辅助检查包括：泌尿系超声、尿常规、腹部CT检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-033",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Kidney Stones",
+    "source_url": "https://medlineplus.gov/kidneystones.html",
+    "chunk_id": "CH-0132",
+    "title": "肾结石：治疗与注意事项",
+    "content": "肾结石的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：坦索罗辛、布洛芬。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-034",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Iron Deficiency Anemia",
+    "source_url": "https://medlineplus.gov/irondeficiencyanemia.html",
+    "chunk_id": "CH-0133",
+    "title": "缺铁性贫血：疾病概述",
+    "content": "缺铁性贫血（Iron Deficiency Anemia）：体内铁缺乏导致血红蛋白合成减少的小细胞低色素性贫血。"
+  },
+  {
+    "document_id": "DIS-034",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Iron Deficiency Anemia",
+    "source_url": "https://medlineplus.gov/irondeficiencyanemia.html",
+    "chunk_id": "CH-0134",
+    "title": "缺铁性贫血：常见症状",
+    "content": "缺铁性贫血较常出现的症状包括：乏力、头晕、面色苍白、心悸。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-034",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Iron Deficiency Anemia",
+    "source_url": "https://medlineplus.gov/irondeficiencyanemia.html",
+    "chunk_id": "CH-0135",
+    "title": "缺铁性贫血：相关检查",
+    "content": "缺铁性贫血常用的辅助检查包括：血常规、血清铁检测。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-034",
+    "language": "zh",
+    "source_name": "MedlinePlus 健康主题：Iron Deficiency Anemia",
+    "source_url": "https://medlineplus.gov/irondeficiencyanemia.html",
+    "chunk_id": "CH-0136",
+    "title": "缺铁性贫血：治疗与注意事项",
+    "content": "缺铁性贫血的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：琥珀酸亚铁、维生素C。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-035",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：湿疹",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0137",
+    "title": "湿疹：疾病概述",
+    "content": "湿疹（Eczema）：由多种内外因素引起的真皮浅层及表皮炎症，伴明显瘙痒、易反复。"
+  },
+  {
+    "document_id": "DIS-035",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：湿疹",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0138",
+    "title": "湿疹：常见症状",
+    "content": "湿疹较常出现的症状包括：皮疹、皮肤瘙痒。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-035",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：湿疹",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0139",
+    "title": "湿疹：相关检查",
+    "content": "湿疹常用的辅助检查包括：过敏原检测。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-035",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：湿疹",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0140",
+    "title": "湿疹：治疗与注意事项",
+    "content": "湿疹的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：氢化可的松、氯雷他定、炉甘石洗剂。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-036",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：荨麻疹",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0141",
+    "title": "荨麻疹：疾病概述",
+    "content": "荨麻疹（Urticaria）：皮肤黏膜小血管扩张及渗透性增加引起的局限性水肿反应，表现为时起时消的风团。"
+  },
+  {
+    "document_id": "DIS-036",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：荨麻疹",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0142",
+    "title": "荨麻疹：常见症状",
+    "content": "荨麻疹较常出现的症状包括：皮疹、皮肤瘙痒。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-036",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：荨麻疹",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0143",
+    "title": "荨麻疹：相关检查",
+    "content": "荨麻疹常用的辅助检查包括：过敏原检测。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-036",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：荨麻疹",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0144",
+    "title": "荨麻疹：治疗与注意事项",
+    "content": "荨麻疹的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：氯雷他定、西替利嗪。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-037",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：结膜炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0145",
+    "title": "结膜炎：疾病概述",
+    "content": "结膜炎（Conjunctivitis）：结膜发生的炎症，可分为细菌性、病毒性与过敏性等类型。"
+  },
+  {
+    "document_id": "DIS-037",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：结膜炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0146",
+    "title": "结膜炎：常见症状",
+    "content": "结膜炎较常出现的症状包括：眼红、眼痒、分泌物增多、流泪。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-037",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：结膜炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0147",
+    "title": "结膜炎：相关检查",
+    "content": "结膜炎常用的辅助检查包括：裂隙灯检查。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-037",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：结膜炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0148",
+    "title": "结膜炎：治疗与注意事项",
+    "content": "结膜炎的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：左氧氟沙星、色甘酸钠滴眼液。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-038",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：中耳炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0149",
+    "title": "中耳炎：疾病概述",
+    "content": "中耳炎（Otitis Media）：中耳结构的炎症，儿童多见，常继发于上呼吸道感染。"
+  },
+  {
+    "document_id": "DIS-038",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：中耳炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0150",
+    "title": "中耳炎：常见症状",
+    "content": "中耳炎较常出现的症状包括：耳痛、听力下降、耳流脓、发热、耳鸣。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-038",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：中耳炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0151",
+    "title": "中耳炎：相关检查",
+    "content": "中耳炎常用的辅助检查包括：耳镜检查、血常规。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-038",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：中耳炎",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0152",
+    "title": "中耳炎：治疗与注意事项",
+    "content": "中耳炎的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：阿莫西林、对乙酰氨基酚。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-039",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：抑郁症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0153",
+    "title": "抑郁症：疾病概述",
+    "content": "抑郁症（Depression）：以持续情绪低落、兴趣减退、精力下降为核心表现的常见精神障碍。"
+  },
+  {
+    "document_id": "DIS-039",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：抑郁症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0154",
+    "title": "抑郁症：常见症状",
+    "content": "抑郁症较常出现的症状包括：情绪低落、失眠、食欲不振、注意力不集中、乏力。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-039",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：抑郁症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0155",
+    "title": "抑郁症：相关检查",
+    "content": "抑郁症常用的辅助检查包括：神经心理评估。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-039",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：抑郁症",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0156",
+    "title": "抑郁症：治疗与注意事项",
+    "content": "抑郁症的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：氟西汀、舍曲林。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  },
+  {
+    "document_id": "DIS-040",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：广泛性焦虑障碍",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0157",
+    "title": "广泛性焦虑障碍：疾病概述",
+    "content": "广泛性焦虑障碍（Generalized Anxiety Disorder）：以持续性、难以控制的过度担忧和自主神经症状为特征的焦虑障碍。"
+  },
+  {
+    "document_id": "DIS-040",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：广泛性焦虑障碍",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0158",
+    "title": "广泛性焦虑障碍：常见症状",
+    "content": "广泛性焦虑障碍较常出现的症状包括：焦虑不安、失眠、心悸、多汗、注意力不集中。不同患者的表现可能存在差异，出现相关症状时应及时就医，由专业医务人员进行评估，避免自行判断病情。"
+  },
+  {
+    "document_id": "DIS-040",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：广泛性焦虑障碍",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0159",
+    "title": "广泛性焦虑障碍：相关检查",
+    "content": "广泛性焦虑障碍常用的辅助检查包括：神经心理评估。具体检查方案由医生根据患者的个体情况确定，检查结果需由专业人员进行解读。"
+  },
+  {
+    "document_id": "DIS-040",
+    "language": "zh",
+    "source_name": "默沙东诊疗手册（家庭版）：广泛性焦虑障碍",
+    "source_url": "https://www.msdmanuals.cn/home",
+    "chunk_id": "CH-0160",
+    "title": "广泛性焦虑障碍：治疗与注意事项",
+    "content": "广泛性焦虑障碍的治疗需由专业医务人员制定个体化方案，可能涉及的常用药物包括：舍曲林。请勿自行用药、停药或调整剂量；涉及药物使用、剂量与禁忌时，请务必咨询专业医务人员。"
+  }
+]

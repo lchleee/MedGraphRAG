@@ -1,0 +1,143 @@
+{
+  "questions": 45,
+  "pairwise": [
+    {
+      "pair": "rag vs graphrag",
+      "pair_label": "普通 RAG vs GraphRAG 联合检索",
+      "criterion": "完全正确",
+      "both_correct": 32,
+      "only_first": 0,
+      "only_second": 12,
+      "both_wrong": 1,
+      "p_value": 0.000488,
+      "significant_0_05": true
+    },
+    {
+      "pair": "rag vs graphrag",
+      "pair_label": "普通 RAG vs GraphRAG 联合检索",
+      "criterion": "≥0.5 可用",
+      "both_correct": 34,
+      "only_first": 0,
+      "only_second": 11,
+      "both_wrong": 0,
+      "p_value": 0.000977,
+      "significant_0_05": true
+    },
+    {
+      "pair": "llm vs graphrag",
+      "pair_label": "LLM 直答（对照） vs GraphRAG 联合检索",
+      "criterion": "完全正确",
+      "both_correct": 36,
+      "only_first": 1,
+      "only_second": 8,
+      "both_wrong": 0,
+      "p_value": 0.039062,
+      "significant_0_05": true
+    },
+    {
+      "pair": "llm vs graphrag",
+      "pair_label": "LLM 直答（对照） vs GraphRAG 联合检索",
+      "criterion": "≥0.5 可用",
+      "both_correct": 44,
+      "only_first": 0,
+      "only_second": 1,
+      "both_wrong": 0,
+      "p_value": 1.0,
+      "significant_0_05": false
+    },
+    {
+      "pair": "llm vs rag",
+      "pair_label": "LLM 直答（对照） vs 普通 RAG",
+      "criterion": "完全正确",
+      "both_correct": 28,
+      "only_first": 9,
+      "only_second": 4,
+      "both_wrong": 4,
+      "p_value": 0.266846,
+      "significant_0_05": false
+    },
+    {
+      "pair": "llm vs rag",
+      "pair_label": "LLM 直答（对照） vs 普通 RAG",
+      "criterion": "≥0.5 可用",
+      "both_correct": 34,
+      "only_first": 10,
+      "only_second": 0,
+      "both_wrong": 1,
+      "p_value": 0.001953,
+      "significant_0_05": true
+    }
+  ],
+  "accuracy_ci": [
+    {
+      "method": "llm",
+      "label": "LLM 直答（对照）",
+      "full_correct": 37,
+      "n": 45,
+      "accuracy": 0.8222,
+      "ci_low": 0.6867,
+      "ci_high": 0.9071,
+      "mean_score": 0.9,
+      "usable_rate": 0.9778
+    },
+    {
+      "method": "rag",
+      "label": "普通 RAG",
+      "full_correct": 32,
+      "n": 45,
+      "accuracy": 0.7111,
+      "ci_low": 0.5663,
+      "ci_high": 0.8227,
+      "mean_score": 0.7333,
+      "usable_rate": 0.7556
+    },
+    {
+      "method": "graphrag",
+      "label": "GraphRAG 联合检索",
+      "full_correct": 44,
+      "n": 45,
+      "accuracy": 0.9778,
+      "ci_low": 0.8843,
+      "ci_high": 0.9961,
+      "mean_score": 0.9889,
+      "usable_rate": 1.0
+    }
+  ],
+  "by_category": [
+    {
+      "category": "疾病知识",
+      "n": 9,
+      "llm_accuracy": 0.8889,
+      "rag_accuracy": 0.9444,
+      "graphrag_accuracy": 0.9444
+    },
+    {
+      "category": "症状关联",
+      "n": 9,
+      "llm_accuracy": 1.0,
+      "rag_accuracy": 0.8889,
+      "graphrag_accuracy": 1.0
+    },
+    {
+      "category": "药品信息",
+      "n": 9,
+      "llm_accuracy": 0.7778,
+      "rag_accuracy": 0.5556,
+      "graphrag_accuracy": 1.0
+    },
+    {
+      "category": "检查信息",
+      "n": 9,
+      "llm_accuracy": 1.0,
+      "rag_accuracy": 0.9444,
+      "graphrag_accuracy": 1.0
+    },
+    {
+      "category": "跨实体关系",
+      "n": 9,
+      "llm_accuracy": 0.8333,
+      "rag_accuracy": 0.3333,
+      "graphrag_accuracy": 1.0
+    }
+  ]
+}

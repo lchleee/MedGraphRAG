@@ -1,0 +1,1357 @@
+[
+  {
+    "alias": "发热",
+    "entity_id": "SYM-001",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "畏寒",
+    "entity_id": "SYM-002",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "咳嗽",
+    "entity_id": "SYM-003",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "咳痰",
+    "entity_id": "SYM-004",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "咯血",
+    "entity_id": "SYM-005",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "咽痛",
+    "entity_id": "SYM-006",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "鼻塞",
+    "entity_id": "SYM-007",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "流涕",
+    "entity_id": "SYM-008",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "打喷嚏",
+    "entity_id": "SYM-009",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "鼻痒",
+    "entity_id": "SYM-010",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "嗅觉减退",
+    "entity_id": "SYM-011",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "声音嘶哑",
+    "entity_id": "SYM-012",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "喘息",
+    "entity_id": "SYM-013",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "呼吸困难",
+    "entity_id": "SYM-014",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "胸痛",
+    "entity_id": "SYM-015",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "胸闷",
+    "entity_id": "SYM-016",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "心悸",
+    "entity_id": "SYM-017",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "头痛",
+    "entity_id": "SYM-018",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "畏光",
+    "entity_id": "SYM-019",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "头晕",
+    "entity_id": "SYM-020",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "眩晕",
+    "entity_id": "SYM-021",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "耳鸣",
+    "entity_id": "SYM-022",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "恶心",
+    "entity_id": "SYM-023",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "呕吐",
+    "entity_id": "SYM-024",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "反酸",
+    "entity_id": "SYM-025",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "嗳气",
+    "entity_id": "SYM-026",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "烧心",
+    "entity_id": "SYM-027",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "咽部异物感",
+    "entity_id": "SYM-028",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "上腹痛",
+    "entity_id": "SYM-029",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "腹痛",
+    "entity_id": "SYM-030",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "腹胀",
+    "entity_id": "SYM-031",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "腹泻",
+    "entity_id": "SYM-032",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "便秘",
+    "entity_id": "SYM-033",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "黑便",
+    "entity_id": "SYM-034",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "黄疸",
+    "entity_id": "SYM-035",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "食欲不振",
+    "entity_id": "SYM-036",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "多饮",
+    "entity_id": "SYM-037",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "多尿",
+    "entity_id": "SYM-038",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "多食",
+    "entity_id": "SYM-039",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "体重下降",
+    "entity_id": "SYM-040",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "体重增加",
+    "entity_id": "SYM-041",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "乏力",
+    "entity_id": "SYM-042",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "盗汗",
+    "entity_id": "SYM-043",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "多汗",
+    "entity_id": "SYM-044",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "怕热",
+    "entity_id": "SYM-045",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "怕冷",
+    "entity_id": "SYM-046",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "水肿",
+    "entity_id": "SYM-047",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "夜尿增多",
+    "entity_id": "SYM-048",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "尿频",
+    "entity_id": "SYM-049",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "尿急",
+    "entity_id": "SYM-050",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "尿痛",
+    "entity_id": "SYM-051",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "血尿",
+    "entity_id": "SYM-052",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "腰痛",
+    "entity_id": "SYM-053",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "骨痛",
+    "entity_id": "SYM-054",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "关节痛",
+    "entity_id": "SYM-055",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "关节肿胀",
+    "entity_id": "SYM-056",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "晨僵",
+    "entity_id": "SYM-057",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "肌肉酸痛",
+    "entity_id": "SYM-058",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "肌肉僵直",
+    "entity_id": "SYM-059",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "运动迟缓",
+    "entity_id": "SYM-060",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "震颤",
+    "entity_id": "SYM-061",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "抽搐",
+    "entity_id": "SYM-062",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "意识障碍",
+    "entity_id": "SYM-063",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "口角歪斜",
+    "entity_id": "SYM-064",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "言语不清",
+    "entity_id": "SYM-065",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "肢体麻木",
+    "entity_id": "SYM-066",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "记忆力减退",
+    "entity_id": "SYM-067",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "定向障碍",
+    "entity_id": "SYM-068",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "注意力不集中",
+    "entity_id": "SYM-069",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "失眠",
+    "entity_id": "SYM-070",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "嗜睡",
+    "entity_id": "SYM-071",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "情绪低落",
+    "entity_id": "SYM-072",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "焦虑不安",
+    "entity_id": "SYM-073",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "视力模糊",
+    "entity_id": "SYM-074",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "眼红",
+    "entity_id": "SYM-075",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "眼痒",
+    "entity_id": "SYM-076",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "分泌物增多",
+    "entity_id": "SYM-077",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "流泪",
+    "entity_id": "SYM-078",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "耳痛",
+    "entity_id": "SYM-079",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "耳流脓",
+    "entity_id": "SYM-080",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "听力下降",
+    "entity_id": "SYM-081",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "皮肤瘙痒",
+    "entity_id": "SYM-082",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "皮肤干燥",
+    "entity_id": "SYM-083",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "皮疹",
+    "entity_id": "SYM-084",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "面色苍白",
+    "entity_id": "SYM-085",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "口干",
+    "entity_id": "SYM-086",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "吞咽困难",
+    "entity_id": "SYM-087",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "脱发",
+    "entity_id": "SYM-088",
+    "entity_type": "Symptom"
+  },
+  {
+    "alias": "对乙酰氨基酚",
+    "entity_id": "DRG-001",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "扑热息痛",
+    "entity_id": "DRG-001",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "布洛芬",
+    "entity_id": "DRG-002",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "阿司匹林",
+    "entity_id": "DRG-003",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "乙酰水杨酸",
+    "entity_id": "DRG-003",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "阿莫西林",
+    "entity_id": "DRG-004",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "阿奇霉素",
+    "entity_id": "DRG-005",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "左氧氟沙星",
+    "entity_id": "DRG-006",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "头孢克洛",
+    "entity_id": "DRG-007",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "甲硝唑",
+    "entity_id": "DRG-008",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "异烟肼",
+    "entity_id": "DRG-009",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "利福平",
+    "entity_id": "DRG-010",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "吡嗪酰胺",
+    "entity_id": "DRG-011",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "乙胺丁醇",
+    "entity_id": "DRG-012",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "奥司他韦",
+    "entity_id": "DRG-013",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "硝苯地平",
+    "entity_id": "DRG-014",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "氨氯地平",
+    "entity_id": "DRG-015",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "缬沙坦",
+    "entity_id": "DRG-016",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "美托洛尔",
+    "entity_id": "DRG-017",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "硝酸甘油",
+    "entity_id": "DRG-018",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "氯吡格雷",
+    "entity_id": "DRG-019",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "阿托伐他汀",
+    "entity_id": "DRG-020",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "华法林",
+    "entity_id": "DRG-021",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "华法林钠",
+    "entity_id": "DRG-021",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "利伐沙班",
+    "entity_id": "DRG-022",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "胺碘酮",
+    "entity_id": "DRG-023",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "呋塞米",
+    "entity_id": "DRG-024",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "速尿",
+    "entity_id": "DRG-024",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "螺内酯",
+    "entity_id": "DRG-025",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "奥美拉唑",
+    "entity_id": "DRG-026",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "铝碳酸镁",
+    "entity_id": "DRG-027",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "多潘立酮",
+    "entity_id": "DRG-028",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "蒙脱石散",
+    "entity_id": "DRG-029",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "双歧杆菌制剂",
+    "entity_id": "DRG-030",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "沙丁胺醇",
+    "entity_id": "DRG-031",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "布地奈德",
+    "entity_id": "DRG-032",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "孟鲁司特",
+    "entity_id": "DRG-033",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "氨茶碱",
+    "entity_id": "DRG-034",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "氨溴索",
+    "entity_id": "DRG-035",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "二甲双胍",
+    "entity_id": "DRG-036",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "格列美脲",
+    "entity_id": "DRG-037",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "胰岛素",
+    "entity_id": "DRG-038",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "左甲状腺素钠",
+    "entity_id": "DRG-039",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "优甲乐",
+    "entity_id": "DRG-039",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "甲巯咪唑",
+    "entity_id": "DRG-040",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "他巴唑",
+    "entity_id": "DRG-040",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "秋水仙碱",
+    "entity_id": "DRG-041",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "别嘌醇",
+    "entity_id": "DRG-042",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "非布司他",
+    "entity_id": "DRG-043",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "甲氨蝶呤",
+    "entity_id": "DRG-044",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "卡马西平",
+    "entity_id": "DRG-045",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "丙戊酸钠",
+    "entity_id": "DRG-046",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "左旋多巴",
+    "entity_id": "DRG-047",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "多奈哌齐",
+    "entity_id": "DRG-048",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "氟西汀",
+    "entity_id": "DRG-049",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "舍曲林",
+    "entity_id": "DRG-050",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "氯雷他定",
+    "entity_id": "DRG-051",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "开瑞坦",
+    "entity_id": "DRG-051",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "西替利嗪",
+    "entity_id": "DRG-052",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "琥珀酸亚铁",
+    "entity_id": "DRG-053",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "维生素C",
+    "entity_id": "DRG-054",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "钙剂与维生素D",
+    "entity_id": "DRG-055",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "阿仑膦酸钠",
+    "entity_id": "DRG-056",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "坦索罗辛",
+    "entity_id": "DRG-057",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "氢化可的松",
+    "entity_id": "DRG-058",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "炉甘石洗剂",
+    "entity_id": "DRG-059",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "色甘酸钠滴眼液",
+    "entity_id": "DRG-060",
+    "entity_type": "Drug"
+  },
+  {
+    "alias": "血压测量",
+    "entity_id": "EXM-001",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "动态血压监测",
+    "entity_id": "EXM-002",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "心电图",
+    "entity_id": "EXM-003",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "动态心电图",
+    "entity_id": "EXM-004",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "心脏彩超",
+    "entity_id": "EXM-005",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "脑钠肽检测",
+    "entity_id": "EXM-006",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "血脂检查",
+    "entity_id": "EXM-007",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "空腹血糖",
+    "entity_id": "EXM-008",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "糖化血红蛋白",
+    "entity_id": "EXM-009",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "口服葡萄糖耐量试验",
+    "entity_id": "EXM-010",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "尿常规",
+    "entity_id": "EXM-011",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "血常规",
+    "entity_id": "EXM-012",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "便常规与隐血试验",
+    "entity_id": "EXM-013",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "肝功能检查",
+    "entity_id": "EXM-014",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "肾功能检查",
+    "entity_id": "EXM-015",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "甲状腺功能检查",
+    "entity_id": "EXM-016",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "甲状腺超声",
+    "entity_id": "EXM-017",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "血尿酸检测",
+    "entity_id": "EXM-018",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "血清铁检测",
+    "entity_id": "EXM-019",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "血气分析",
+    "entity_id": "EXM-020",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "血尿淀粉酶检测",
+    "entity_id": "EXM-021",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "红细胞沉降率检测",
+    "entity_id": "EXM-022",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "类风湿因子检测",
+    "entity_id": "EXM-023",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "幽门螺杆菌检测",
+    "entity_id": "EXM-024",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "胃镜检查",
+    "entity_id": "EXM-025",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "肠镜检查",
+    "entity_id": "EXM-026",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "腹部超声",
+    "entity_id": "EXM-027",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "腹部CT检查",
+    "entity_id": "EXM-028",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "泌尿系超声",
+    "entity_id": "EXM-029",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "胸部X线检查",
+    "entity_id": "EXM-030",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "胸部CT检查",
+    "entity_id": "EXM-031",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "头颅CT检查",
+    "entity_id": "EXM-032",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "头颅MRI检查",
+    "entity_id": "EXM-033",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "颈动脉超声",
+    "entity_id": "EXM-034",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "脑电图",
+    "entity_id": "EXM-035",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "肺功能检查",
+    "entity_id": "EXM-036",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "过敏原检测",
+    "entity_id": "EXM-037",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "骨密度检查",
+    "entity_id": "EXM-038",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "关节X线检查",
+    "entity_id": "EXM-039",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "耳镜检查",
+    "entity_id": "EXM-040",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "裂隙灯检查",
+    "entity_id": "EXM-041",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "尿培养检查",
+    "entity_id": "EXM-042",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "神经心理评估",
+    "entity_id": "EXM-043",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "痰抗酸杆菌检查",
+    "entity_id": "EXM-044",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "冠状动脉CT血管成像",
+    "entity_id": "EXM-045",
+    "entity_type": "Examination"
+  },
+  {
+    "alias": "高血压",
+    "entity_id": "DIS-001",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "高血压病",
+    "entity_id": "DIS-001",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "2型糖尿病",
+    "entity_id": "DIS-002",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "糖尿病",
+    "entity_id": "DIS-002",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "Ⅱ型糖尿病",
+    "entity_id": "DIS-002",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "冠心病",
+    "entity_id": "DIS-003",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "冠状动脉粥样硬化性心脏病",
+    "entity_id": "DIS-003",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "心力衰竭",
+    "entity_id": "DIS-004",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "心衰",
+    "entity_id": "DIS-004",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "心房颤动",
+    "entity_id": "DIS-005",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "房颤",
+    "entity_id": "DIS-005",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "高脂血症",
+    "entity_id": "DIS-006",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "高血脂",
+    "entity_id": "DIS-006",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "脑卒中",
+    "entity_id": "DIS-007",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "中风",
+    "entity_id": "DIS-007",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "偏头痛",
+    "entity_id": "DIS-008",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "癫痫",
+    "entity_id": "DIS-009",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "帕金森病",
+    "entity_id": "DIS-010",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "阿尔茨海默病",
+    "entity_id": "DIS-011",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "急性上呼吸道感染",
+    "entity_id": "DIS-012",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "感冒",
+    "entity_id": "DIS-012",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "普通感冒",
+    "entity_id": "DIS-012",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "流行性感冒",
+    "entity_id": "DIS-013",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "流感",
+    "entity_id": "DIS-013",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "肺炎",
+    "entity_id": "DIS-014",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "支气管哮喘",
+    "entity_id": "DIS-015",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "哮喘",
+    "entity_id": "DIS-015",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "慢性阻塞性肺疾病",
+    "entity_id": "DIS-016",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "慢阻肺",
+    "entity_id": "DIS-016",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "COPD",
+    "entity_id": "DIS-016",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "肺结核",
+    "entity_id": "DIS-017",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "结核病",
+    "entity_id": "DIS-017",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "过敏性鼻炎",
+    "entity_id": "DIS-018",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "慢性胃炎",
+    "entity_id": "DIS-019",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "消化性溃疡",
+    "entity_id": "DIS-020",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "胃食管反流病",
+    "entity_id": "DIS-021",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "GERD",
+    "entity_id": "DIS-021",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "反流性食管炎",
+    "entity_id": "DIS-021",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "肝硬化",
+    "entity_id": "DIS-022",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "急性胰腺炎",
+    "entity_id": "DIS-023",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "胆石症",
+    "entity_id": "DIS-024",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "胆结石",
+    "entity_id": "DIS-024",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "肠易激综合征",
+    "entity_id": "DIS-025",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "IBS",
+    "entity_id": "DIS-025",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "甲状腺功能亢进症",
+    "entity_id": "DIS-026",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "甲亢",
+    "entity_id": "DIS-026",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "甲状腺功能减退症",
+    "entity_id": "DIS-027",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "甲减",
+    "entity_id": "DIS-027",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "痛风",
+    "entity_id": "DIS-028",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "类风湿关节炎",
+    "entity_id": "DIS-029",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "类风湿",
+    "entity_id": "DIS-029",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "骨关节炎",
+    "entity_id": "DIS-030",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "退行性关节炎",
+    "entity_id": "DIS-030",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "骨关节病",
+    "entity_id": "DIS-030",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "骨质疏松症",
+    "entity_id": "DIS-031",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "尿路感染",
+    "entity_id": "DIS-032",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "泌尿系感染",
+    "entity_id": "DIS-032",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "肾结石",
+    "entity_id": "DIS-033",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "泌尿系结石",
+    "entity_id": "DIS-033",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "缺铁性贫血",
+    "entity_id": "DIS-034",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "湿疹",
+    "entity_id": "DIS-035",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "特应性皮炎",
+    "entity_id": "DIS-035",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "荨麻疹",
+    "entity_id": "DIS-036",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "风疹块",
+    "entity_id": "DIS-036",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "结膜炎",
+    "entity_id": "DIS-037",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "红眼病",
+    "entity_id": "DIS-037",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "中耳炎",
+    "entity_id": "DIS-038",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "抑郁症",
+    "entity_id": "DIS-039",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "抑郁障碍",
+    "entity_id": "DIS-039",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "广泛性焦虑障碍",
+    "entity_id": "DIS-040",
+    "entity_type": "Disease"
+  },
+  {
+    "alias": "焦虑症",
+    "entity_id": "DIS-040",
+    "entity_type": "Disease"
+  }
+]

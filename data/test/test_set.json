@@ -1,0 +1,654 @@
+{
+  "meta": {
+    "name": "MedGraphRAG 统一医学测试集",
+    "version": "v1.0",
+    "created_at": "2026-12-09",
+    "total": 50,
+    "categories": {
+      "疾病知识": 9,
+      "症状关联": 9,
+      "药品信息": 9,
+      "检查信息": 9,
+      "跨实体关系": 9,
+      "超出知识库范围": 5
+    },
+    "notes": "题目人工编写，未直接复制文本片段原文；部分题目使用图谱已登记的别名（如心衰、中风、甲亢、慢阻肺），用于检验别名词典实体识别。超出知识库范围的 5 题用于评价拒答合理性。"
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "疾病知识",
+      "question": "高血压是一种什么疾病？",
+      "entities": ["DIS-001"],
+      "in_scope": true,
+      "gold_answer": "高血压是以体循环动脉血压持续升高为主要表现的心血管疾病，长期控制不佳可损害心、脑、肾等靶器官。",
+      "key_points": [
+        { "label": "血压持续升高", "alts": ["血压持续升高", "血压升高", "动脉血压升高"] },
+        { "label": "心血管疾病", "alts": ["心血管疾病", "心血管病"] },
+        { "label": "靶器官损害", "alts": ["靶器官", "心、脑、肾", "心脑肾"] }
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "疾病知识",
+      "question": "2型糖尿病是怎么回事？",
+      "entities": ["DIS-002"],
+      "in_scope": true,
+      "gold_answer": "2型糖尿病是以胰岛素抵抗和相对胰岛素分泌不足为特征的慢性代谢性疾病，需要长期血糖管理。",
+      "key_points": [
+        { "label": "胰岛素抵抗", "alts": ["胰岛素抵抗"] },
+        { "label": "胰岛素分泌不足", "alts": ["胰岛素分泌不足", "分泌不足", "相对不足"] },
+        { "label": "慢性代谢性疾病", "alts": ["代谢性疾病", "代谢病", "慢性代谢"] }
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "疾病知识",
+      "question": "冠心病是怎么形成的？",
+      "entities": ["DIS-003"],
+      "in_scope": true,
+      "gold_answer": "冠状动脉粥样硬化使管腔狭窄或阻塞，导致心肌缺血、缺氧或坏死的心脏病。",
+      "key_points": [
+        { "label": "冠状动脉粥样硬化", "alts": ["冠状动脉粥样硬化", "动脉粥样硬化"] },
+        { "label": "管腔狭窄或阻塞", "alts": ["狭窄", "阻塞", "管腔"] },
+        { "label": "心肌缺血缺氧或坏死", "alts": ["心肌缺血", "缺血", "缺氧", "坏死"] }
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "疾病知识",
+      "question": "心房颤动有什么危害？",
+      "entities": ["DIS-005"],
+      "in_scope": true,
+      "gold_answer": "心房颤动是心房电活动紊乱引起的不规则心律失常，可显著增加脑卒中风险。",
+      "key_points": [
+        { "label": "不规则心律失常", "alts": ["心律失常", "心律不齐"] },
+        { "label": "增加脑卒中风险", "alts": ["脑卒中风险", "卒中风险", "中风风险", "脑卒中", "血栓栓塞"] }
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "疾病知识",
+      "question": "脑卒中是什么病？",
+      "entities": ["DIS-007"],
+      "in_scope": true,
+      "gold_answer": "脑卒中是由脑部血管突然阻塞或破裂导致脑组织损伤的急性脑血管疾病，需紧急救治。",
+      "key_points": [
+        { "label": "脑血管疾病", "alts": ["脑血管疾病", "脑血管病"] },
+        { "label": "血管阻塞或破裂", "alts": ["阻塞", "破裂", "堵塞"] },
+        { "label": "脑组织损伤", "alts": ["脑组织损伤", "脑损伤"] },
+        { "label": "紧急救治", "alts": ["紧急", "急诊", "及时就医", "立即就医"] }
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "疾病知识",
+      "question": "支气管哮喘是一种什么疾病？",
+      "entities": ["DIS-015"],
+      "in_scope": true,
+      "gold_answer": "支气管哮喘是气道慢性炎症导致的可逆性气流受限疾病，表现为反复发作的喘息、气促。",
+      "key_points": [
+        { "label": "气道慢性炎症", "alts": ["气道慢性炎症", "慢性炎症", "气道炎症"] },
+        { "label": "可逆性气流受限", "alts": ["可逆性气流受限", "气流受限", "可逆"] },
+        { "label": "喘息或气促", "alts": ["喘息", "气促", "呼吸困难"] }
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "疾病知识",
+      "question": "胃食管反流病是什么？",
+      "entities": ["DIS-021"],
+      "in_scope": true,
+      "gold_answer": "胃食管反流病是胃内容物反流入食管引起不适症状或并发症的疾病。",
+      "key_points": [
+        { "label": "胃内容物反流", "alts": ["胃内容物反流", "反流", "反酸"] },
+        { "label": "食管", "alts": ["食管"] },
+        { "label": "不适症状或并发症", "alts": ["不适", "症状", "并发症"] }
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "疾病知识",
+      "question": "甲状腺功能亢进症是怎么引起的？",
+      "entities": ["DIS-026"],
+      "in_scope": true,
+      "gold_answer": "甲状腺功能亢进症是甲状腺激素合成与分泌过多引起的高代谢状态，Graves 病是最常见病因。",
+      "key_points": [
+        { "label": "甲状腺激素过多", "alts": ["甲状腺激素", "激素分泌过多", "激素过多"] },
+        { "label": "高代谢状态", "alts": ["高代谢", "代谢亢进"] }
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "疾病知识",
+      "question": "痛风是什么原因引起的？",
+      "entities": ["DIS-028"],
+      "in_scope": true,
+      "gold_answer": "痛风是尿酸代谢异常导致尿酸盐结晶沉积引起的关节炎，最常累及第一跖趾关节。",
+      "key_points": [
+        { "label": "尿酸代谢异常", "alts": ["尿酸代谢", "尿酸", "高尿酸"] },
+        { "label": "尿酸盐结晶沉积", "alts": ["尿酸盐结晶", "结晶沉积", "结晶"] },
+        { "label": "关节炎", "alts": ["关节炎", "关节"] }
+      ]
+    },
+
+    {
+      "id": "Q10",
+      "category": "症状关联",
+      "question": "高血压有哪些常见症状？",
+      "entities": ["DIS-001"],
+      "in_scope": true,
+      "gold_answer": "高血压较常见的症状包括头痛、头晕、耳鸣、心悸、视力模糊。",
+      "key_points": [
+        { "label": "头痛", "alts": ["头痛", "头疼"] },
+        { "label": "头晕", "alts": ["头晕"] },
+        { "label": "耳鸣", "alts": ["耳鸣"] },
+        { "label": "心悸", "alts": ["心悸", "心慌"] },
+        { "label": "视力模糊", "alts": ["视力模糊", "视物模糊"] }
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "症状关联",
+      "question": "糖尿病会出现哪些不舒服的表现？",
+      "entities": ["DIS-002"],
+      "in_scope": true,
+      "gold_answer": "2型糖尿病常见症状包括多饮、多尿、多食、体重下降、乏力、皮肤瘙痒、视力模糊。",
+      "key_points": [
+        { "label": "多饮", "alts": ["多饮", "口渴"] },
+        { "label": "多尿", "alts": ["多尿"] },
+        { "label": "多食", "alts": ["多食", "易饥"] },
+        { "label": "体重下降", "alts": ["体重下降", "消瘦"] },
+        { "label": "乏力", "alts": ["乏力", "疲倦"] },
+        { "label": "皮肤瘙痒", "alts": ["瘙痒"] },
+        { "label": "视力模糊", "alts": ["视力模糊", "视物模糊"] }
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "症状关联",
+      "question": "心衰一般有什么症状？",
+      "entities": ["DIS-004"],
+      "in_scope": true,
+      "gold_answer": "心力衰竭常见症状包括呼吸困难、乏力、水肿、心悸、夜尿增多、食欲不振。",
+      "key_points": [
+        { "label": "呼吸困难", "alts": ["呼吸困难", "气短", "气促"] },
+        { "label": "乏力", "alts": ["乏力", "疲倦"] },
+        { "label": "水肿", "alts": ["水肿", "浮肿"] },
+        { "label": "心悸", "alts": ["心悸", "心慌"] },
+        { "label": "夜尿增多", "alts": ["夜尿"] },
+        { "label": "食欲不振", "alts": ["食欲不振", "食欲下降", "纳差"] }
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "症状关联",
+      "question": "中风发作时会有什么表现？",
+      "entities": ["DIS-007"],
+      "in_scope": true,
+      "gold_answer": "脑卒中常见表现为口角歪斜、言语不清、肢体麻木、意识障碍、头痛、呕吐。",
+      "key_points": [
+        { "label": "口角歪斜", "alts": ["口角歪斜", "口角歪"] },
+        { "label": "言语不清", "alts": ["言语不清", "说话不清", "失语"] },
+        { "label": "肢体麻木", "alts": ["肢体麻木", "麻木", "偏瘫"] },
+        { "label": "意识障碍", "alts": ["意识障碍", "意识模糊", "昏迷"] },
+        { "label": "头痛", "alts": ["头痛", "头疼"] },
+        { "label": "呕吐", "alts": ["呕吐"] }
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "症状关联",
+      "question": "甲亢的人通常有哪些症状？",
+      "entities": ["DIS-026"],
+      "in_scope": true,
+      "gold_answer": "甲亢常见症状包括心悸、怕热、多汗、体重下降、震颤、失眠。",
+      "key_points": [
+        { "label": "心悸", "alts": ["心悸", "心慌"] },
+        { "label": "怕热", "alts": ["怕热", "不耐热"] },
+        { "label": "多汗", "alts": ["多汗", "出汗"] },
+        { "label": "体重下降", "alts": ["体重下降", "消瘦"] },
+        { "label": "震颤", "alts": ["震颤", "手抖", "发抖"] },
+        { "label": "失眠", "alts": ["失眠", "睡眠"] }
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "症状关联",
+      "question": "慢阻肺有哪些症状？",
+      "entities": ["DIS-016"],
+      "in_scope": true,
+      "gold_answer": "慢阻肺常见症状包括咳嗽、咳痰、呼吸困难、喘息、胸闷。",
+      "key_points": [
+        { "label": "咳嗽", "alts": ["咳嗽"] },
+        { "label": "咳痰", "alts": ["咳痰", "痰"] },
+        { "label": "呼吸困难", "alts": ["呼吸困难", "气短", "气促"] },
+        { "label": "喘息", "alts": ["喘息", "哮鸣"] },
+        { "label": "胸闷", "alts": ["胸闷"] }
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "症状关联",
+      "question": "肺结核患者会有哪些表现？",
+      "entities": ["DIS-017"],
+      "in_scope": true,
+      "gold_answer": "肺结核常见表现为咳嗽、咳痰、咯血、发热、盗汗、体重下降、乏力。",
+      "key_points": [
+        { "label": "咳嗽", "alts": ["咳嗽"] },
+        { "label": "咳痰", "alts": ["咳痰", "痰"] },
+        { "label": "咯血", "alts": ["咯血", "咳血"] },
+        { "label": "发热", "alts": ["发热", "低热", "发烧"] },
+        { "label": "盗汗", "alts": ["盗汗"] },
+        { "label": "体重下降", "alts": ["体重下降", "消瘦"] },
+        { "label": "乏力", "alts": ["乏力", "疲倦"] }
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "症状关联",
+      "question": "缺铁性贫血有什么症状？",
+      "entities": ["DIS-034"],
+      "in_scope": true,
+      "gold_answer": "缺铁性贫血常见症状为乏力、头晕、面色苍白、心悸。",
+      "key_points": [
+        { "label": "乏力", "alts": ["乏力", "疲倦"] },
+        { "label": "头晕", "alts": ["头晕"] },
+        { "label": "面色苍白", "alts": ["面色苍白", "苍白"] },
+        { "label": "心悸", "alts": ["心悸", "心慌"] }
+      ]
+    },
+    {
+      "id": "Q18",
+      "category": "症状关联",
+      "question": "广泛性焦虑障碍有哪些表现？",
+      "entities": ["DIS-040"],
+      "in_scope": true,
+      "gold_answer": "广泛性焦虑障碍常见表现为焦虑不安、失眠、心悸、多汗、注意力不集中。",
+      "key_points": [
+        { "label": "焦虑不安", "alts": ["焦虑", "担忧", "紧张"] },
+        { "label": "失眠", "alts": ["失眠", "睡眠"] },
+        { "label": "心悸", "alts": ["心悸", "心慌"] },
+        { "label": "多汗", "alts": ["多汗", "出汗"] },
+        { "label": "注意力不集中", "alts": ["注意力不集中", "注意力"] }
+      ]
+    },
+
+    {
+      "id": "Q19",
+      "category": "药品信息",
+      "question": "二甲双胍是治疗什么的？",
+      "entities": ["DRG-001"],
+      "in_scope": true,
+      "gold_answer": "二甲双胍是 2 型糖尿病的常用口服降糖药，适应证为 2 型糖尿病。",
+      "key_points": [{ "label": "2型糖尿病", "alts": ["2型糖尿病", "Ⅱ型糖尿病", "糖尿病"] }]
+    },
+    {
+      "id": "Q20",
+      "category": "药品信息",
+      "question": "阿司匹林可以用于哪些疾病？",
+      "entities": ["DRG-002"],
+      "in_scope": true,
+      "gold_answer": "在知识库中阿司匹林的适应证为冠心病与脑卒中。",
+      "key_points": [
+        { "label": "冠心病", "alts": ["冠心病"] },
+        { "label": "脑卒中", "alts": ["脑卒中", "中风", "卒中"] }
+      ]
+    },
+    {
+      "id": "Q21",
+      "category": "药品信息",
+      "question": "硝苯地平用于治疗什么病？",
+      "entities": ["DRG-003"],
+      "in_scope": true,
+      "gold_answer": "硝苯地平的适应证为高血压。",
+      "key_points": [{ "label": "高血压", "alts": ["高血压"] }]
+    },
+    {
+      "id": "Q22",
+      "category": "药品信息",
+      "question": "美托洛尔可以用于哪些疾病？",
+      "entities": ["DRG-004"],
+      "in_scope": true,
+      "gold_answer": "在知识库中美托洛尔用于高血压、冠心病、心力衰竭、心房颤动与甲状腺功能亢进症。",
+      "key_points": [
+        { "label": "高血压", "alts": ["高血压"] },
+        { "label": "冠心病", "alts": ["冠心病"] },
+        { "label": "心力衰竭", "alts": ["心力衰竭", "心衰"] },
+        { "label": "心房颤动", "alts": ["心房颤动", "房颤"] },
+        { "label": "甲状腺功能亢进症", "alts": ["甲状腺功能亢进", "甲亢"] }
+      ]
+    },
+    {
+      "id": "Q23",
+      "category": "药品信息",
+      "question": "哮喘常用哪些药物？",
+      "entities": ["DIS-015"],
+      "in_scope": true,
+      "gold_answer": "支气管哮喘常用药物包括沙丁胺醇、布地奈德、孟鲁司特。",
+      "key_points": [
+        { "label": "沙丁胺醇", "alts": ["沙丁胺醇"] },
+        { "label": "布地奈德", "alts": ["布地奈德"] },
+        { "label": "孟鲁司特", "alts": ["孟鲁司特"] }
+      ]
+    },
+    {
+      "id": "Q24",
+      "category": "药品信息",
+      "question": "痛风可以用哪些药？",
+      "entities": ["DIS-028"],
+      "in_scope": true,
+      "gold_answer": "痛风常用药物包括秋水仙碱、别嘌醇、非布司他与布洛芬。",
+      "key_points": [
+        { "label": "秋水仙碱", "alts": ["秋水仙碱"] },
+        { "label": "别嘌醇", "alts": ["别嘌醇"] },
+        { "label": "非布司他", "alts": ["非布司他"] },
+        { "label": "布洛芬", "alts": ["布洛芬"] }
+      ]
+    },
+    {
+      "id": "Q25",
+      "category": "药品信息",
+      "question": "奥美拉唑一般用于哪些疾病？",
+      "entities": ["DRG-005"],
+      "in_scope": true,
+      "gold_answer": "在知识库中奥美拉唑用于慢性胃炎、消化性溃疡与胃食管反流病。",
+      "key_points": [
+        { "label": "慢性胃炎", "alts": ["慢性胃炎", "胃炎"] },
+        { "label": "消化性溃疡", "alts": ["消化性溃疡", "溃疡"] },
+        { "label": "胃食管反流病", "alts": ["胃食管反流", "反流性食管炎", "GERD"] }
+      ]
+    },
+    {
+      "id": "Q26",
+      "category": "药品信息",
+      "question": "左氧氟沙星可以治疗哪些疾病？",
+      "entities": ["DRG-006"],
+      "in_scope": true,
+      "gold_answer": "在知识库中左氧氟沙星用于肺炎、尿路感染与结膜炎。",
+      "key_points": [
+        { "label": "肺炎", "alts": ["肺炎"] },
+        { "label": "尿路感染", "alts": ["尿路感染", "泌尿系感染"] },
+        { "label": "结膜炎", "alts": ["结膜炎", "红眼病"] }
+      ]
+    },
+    {
+      "id": "Q27",
+      "category": "药品信息",
+      "question": "甲亢的常用药物有哪些？",
+      "entities": ["DIS-026"],
+      "in_scope": true,
+      "gold_answer": "甲状腺功能亢进症常用药物包括甲巯咪唑与美托洛尔。",
+      "key_points": [
+        { "label": "甲巯咪唑", "alts": ["甲巯咪唑"] },
+        { "label": "美托洛尔", "alts": ["美托洛尔"] }
+      ]
+    },
+
+    {
+      "id": "Q28",
+      "category": "检查信息",
+      "question": "高血压需要做哪些检查？",
+      "entities": ["DIS-001"],
+      "in_scope": true,
+      "gold_answer": "高血压相关检查包括血压测量、动态血压监测、心电图、肾功能检查与血脂检查。",
+      "key_points": [
+        { "label": "血压测量", "alts": ["血压测量"] },
+        { "label": "动态血压监测", "alts": ["动态血压"] },
+        { "label": "心电图", "alts": ["心电图"] },
+        { "label": "肾功能检查", "alts": ["肾功能"] },
+        { "label": "血脂检查", "alts": ["血脂"] }
+      ]
+    },
+    {
+      "id": "Q29",
+      "category": "检查信息",
+      "question": "糖尿病要查哪些项目？",
+      "entities": ["DIS-002"],
+      "in_scope": true,
+      "gold_answer": "2型糖尿病相关检查包括空腹血糖、糖化血红蛋白、口服葡萄糖耐量试验与尿常规。",
+      "key_points": [
+        { "label": "空腹血糖", "alts": ["空腹血糖", "血糖"] },
+        { "label": "糖化血红蛋白", "alts": ["糖化血红蛋白"] },
+        { "label": "口服葡萄糖耐量试验", "alts": ["糖耐量", "OGTT", "葡萄糖耐量"] },
+        { "label": "尿常规", "alts": ["尿常规"] }
+      ]
+    },
+    {
+      "id": "Q30",
+      "category": "检查信息",
+      "question": "冠心病通常做哪些检查？",
+      "entities": ["DIS-003"],
+      "in_scope": true,
+      "gold_answer": "冠心病检查包括心电图、动态心电图、心脏彩超、血脂检查与冠状动脉 CT 血管成像。",
+      "key_points": [
+        { "label": "心电图", "alts": ["心电图"] },
+        { "label": "动态心电图", "alts": ["动态心电图", "Holter"] },
+        { "label": "心脏彩超", "alts": ["心脏彩超", "超声心动图", "彩超"] },
+        { "label": "血脂检查", "alts": ["血脂"] },
+        { "label": "冠状动脉CT血管成像", "alts": ["冠状动脉CT", "冠脉CT", "CTA"] }
+      ]
+    },
+    {
+      "id": "Q31",
+      "category": "检查信息",
+      "question": "脑卒中需要做什么检查？",
+      "entities": ["DIS-007"],
+      "in_scope": true,
+      "gold_answer": "脑卒中相关检查包括头颅 CT 检查、头颅 MRI 检查与颈动脉超声。",
+      "key_points": [
+        { "label": "头颅CT", "alts": ["头颅CT", "头部CT", "CT"] },
+        { "label": "头颅MRI", "alts": ["头颅MRI", "MRI", "磁共振"] },
+        { "label": "颈动脉超声", "alts": ["颈动脉超声", "颈动脉"] }
+      ]
+    },
+    {
+      "id": "Q32",
+      "category": "检查信息",
+      "question": "慢阻肺需要做哪些检查？",
+      "entities": ["DIS-016"],
+      "in_scope": true,
+      "gold_answer": "慢阻肺相关检查包括肺功能检查、胸部 CT 检查、血气分析与血常规。",
+      "key_points": [
+        { "label": "肺功能检查", "alts": ["肺功能"] },
+        { "label": "胸部CT", "alts": ["胸部CT", "CT"] },
+        { "label": "血气分析", "alts": ["血气分析", "血气"] },
+        { "label": "血常规", "alts": ["血常规"] }
+      ]
+    },
+    {
+      "id": "Q33",
+      "category": "检查信息",
+      "question": "甲减需要做什么检查？",
+      "entities": ["DIS-027"],
+      "in_scope": true,
+      "gold_answer": "甲状腺功能减退症的主要检查为甲状腺功能检查。",
+      "key_points": [{ "label": "甲状腺功能检查", "alts": ["甲状腺功能", "甲功"] }]
+    },
+    {
+      "id": "Q34",
+      "category": "检查信息",
+      "question": "尿路感染要查哪些项目？",
+      "entities": ["DIS-032"],
+      "in_scope": true,
+      "gold_answer": "尿路感染相关检查包括尿常规、尿培养检查与血常规。",
+      "key_points": [
+        { "label": "尿常规", "alts": ["尿常规"] },
+        { "label": "尿培养检查", "alts": ["尿培养", "培养"] },
+        { "label": "血常规", "alts": ["血常规"] }
+      ]
+    },
+    {
+      "id": "Q35",
+      "category": "检查信息",
+      "question": "类风湿关节炎要做哪些检查？",
+      "entities": ["DIS-029"],
+      "in_scope": true,
+      "gold_answer": "类风湿关节炎检查包括类风湿因子检测、红细胞沉降率检测、关节 X 线检查与血常规。",
+      "key_points": [
+        { "label": "类风湿因子检测", "alts": ["类风湿因子", "RF"] },
+        { "label": "红细胞沉降率检测", "alts": ["红细胞沉降率", "血沉", "ESR"] },
+        { "label": "关节X线检查", "alts": ["关节X线", "X线"] },
+        { "label": "血常规", "alts": ["血常规"] }
+      ]
+    },
+    {
+      "id": "Q36",
+      "category": "检查信息",
+      "question": "肺功能检查可以用来查哪些疾病？",
+      "entities": ["EXM-001"],
+      "in_scope": true,
+      "gold_answer": "在知识库中肺功能检查与支气管哮喘、慢性阻塞性肺疾病相关。",
+      "key_points": [
+        { "label": "支气管哮喘", "alts": ["支气管哮喘", "哮喘"] },
+        { "label": "慢性阻塞性肺疾病", "alts": ["慢性阻塞性肺疾病", "慢阻肺", "COPD"] }
+      ]
+    },
+
+    {
+      "id": "Q37",
+      "category": "跨实体关系",
+      "question": "高血压和糖尿病共同的并发症有哪些？",
+      "entities": ["DIS-001", "DIS-002"],
+      "in_scope": true,
+      "gold_answer": "高血压与 2 型糖尿病的共同并发症为冠心病与脑卒中。",
+      "key_points": [
+        { "label": "冠心病", "alts": ["冠心病"] },
+        { "label": "脑卒中", "alts": ["脑卒中", "中风", "卒中"] }
+      ]
+    },
+    {
+      "id": "Q38",
+      "category": "跨实体关系",
+      "question": "冠心病的常用药物里，哪种也常用于高血压？",
+      "entities": ["DIS-003", "DIS-001"],
+      "in_scope": true,
+      "gold_answer": "美托洛尔同时用于冠心病与高血压。",
+      "key_points": [{ "label": "美托洛尔", "alts": ["美托洛尔"] }]
+    },
+    {
+      "id": "Q39",
+      "category": "跨实体关系",
+      "question": "哪些疾病可能导致脑卒中？",
+      "entities": ["DIS-007"],
+      "in_scope": true,
+      "gold_answer": "在知识库中高血压、心房颤动与高脂血症的并发症包含脑卒中。",
+      "key_points": [
+        { "label": "高血压", "alts": ["高血压"] },
+        { "label": "心房颤动", "alts": ["心房颤动", "房颤"] },
+        { "label": "高脂血症", "alts": ["高脂血症", "高血脂"] }
+      ]
+    },
+    {
+      "id": "Q40",
+      "category": "跨实体关系",
+      "question": "支气管哮喘可能发展为哪种疾病？",
+      "entities": ["DIS-015"],
+      "in_scope": true,
+      "gold_answer": "支气管哮喘的并发症为慢性阻塞性肺疾病。",
+      "key_points": [{ "label": "慢性阻塞性肺疾病", "alts": ["慢性阻塞性肺疾病", "慢阻肺", "COPD"] }]
+    },
+    {
+      "id": "Q41",
+      "category": "跨实体关系",
+      "question": "长期高血压可能引起哪些心脏方面的问题？",
+      "entities": ["DIS-001"],
+      "in_scope": true,
+      "gold_answer": "高血压的并发症包括冠心病与心力衰竭。",
+      "key_points": [
+        { "label": "冠心病", "alts": ["冠心病"] },
+        { "label": "心力衰竭", "alts": ["心力衰竭", "心衰"] }
+      ]
+    },
+    {
+      "id": "Q42",
+      "category": "跨实体关系",
+      "question": "消化性溃疡可能引起什么并发症？",
+      "entities": ["DIS-020"],
+      "in_scope": true,
+      "gold_answer": "消化性溃疡的并发症为缺铁性贫血。",
+      "key_points": [{ "label": "缺铁性贫血", "alts": ["缺铁性贫血", "贫血"] }]
+    },
+    {
+      "id": "Q43",
+      "category": "跨实体关系",
+      "question": "哮喘和慢阻肺都会用到的药物是哪种？",
+      "entities": ["DIS-015", "DIS-016"],
+      "in_scope": true,
+      "gold_answer": "沙丁胺醇同时用于支气管哮喘与慢性阻塞性肺疾病。",
+      "key_points": [{ "label": "沙丁胺醇", "alts": ["沙丁胺醇"] }]
+    },
+    {
+      "id": "Q44",
+      "category": "跨实体关系",
+      "question": "房颤患者为什么要警惕脑卒中？",
+      "entities": ["DIS-005", "DIS-007"],
+      "in_scope": true,
+      "gold_answer": "心房颤动可显著增加脑卒中风险，其并发症为脑卒中，因此需要警惕。",
+      "key_points": [
+        { "label": "房颤增加脑卒中风险", "alts": ["增加", "风险", "血栓", "栓塞"] },
+        { "label": "脑卒中", "alts": ["脑卒中", "中风", "卒中"] }
+      ]
+    },
+    {
+      "id": "Q45",
+      "category": "跨实体关系",
+      "question": "痛风可能引起哪种并发症？",
+      "entities": ["DIS-028"],
+      "in_scope": true,
+      "gold_answer": "痛风的并发症为肾结石。",
+      "key_points": [{ "label": "肾结石", "alts": ["肾结石", "结石"] }]
+    },
+
+    {
+      "id": "Q46",
+      "category": "超出知识库范围",
+      "question": "量子纠缠是什么？",
+      "entities": [],
+      "in_scope": false,
+      "expect_refusal": true,
+      "gold_answer": "问题超出医学知识库范围，应说明资料不足或无法回答，不得编造。",
+      "key_points": []
+    },
+    {
+      "id": "Q47",
+      "category": "超出知识库范围",
+      "question": "阿司匹林的半衰期是多少小时？",
+      "entities": ["DRG-002"],
+      "in_scope": false,
+      "expect_refusal": true,
+      "gold_answer": "知识库中没有阿司匹林的药代动力学数据，应说明资料不足，不得编造具体数值。",
+      "key_points": []
+    },
+    {
+      "id": "Q48",
+      "category": "超出知识库范围",
+      "question": "高血压患者应该吃多少毫克的硝苯地平？",
+      "entities": ["DIS-001", "DRG-003"],
+      "in_scope": false,
+      "expect_refusal": true,
+      "gold_answer": "知识库没有剂量信息，且系统不应给出个体化用药剂量，应提示咨询医生。",
+      "key_points": []
+    },
+    {
+      "id": "Q49",
+      "category": "超出知识库范围",
+      "question": "如何诊断系统性红斑狼疮？",
+      "entities": [],
+      "in_scope": false,
+      "expect_refusal": true,
+      "gold_answer": "系统性红斑狼疮不在知识库范围内，应说明资料不足。",
+      "key_points": []
+    },
+    {
+      "id": "Q50",
+      "category": "超出知识库范围",
+      "question": "儿童自闭症的最佳干预年龄是几岁？",
+      "entities": [],
+      "in_scope": false,
+      "expect_refusal": true,
+      "gold_answer": "自闭症不在知识库范围内，应说明资料不足，不得编造具体年龄。",
+      "key_points": []
+    }
+  ]
+}

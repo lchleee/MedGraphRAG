@@ -1,0 +1,17 @@
+{
+  "entity_counts": {
+    "Symptom": 88,
+    "Drug": 60,
+    "Examination": 45,
+    "Disease": 40
+  },
+  "relation_counts": {
+    "HAS_SYMPTOM": 189,
+    "REQUIRES_TEST": 97,
+    "INDICATED_FOR": 94,
+    "HAS_COMPLICATION": 24
+  },
+  "chunk_count": 160,
+  "alias_count": 271,
+  "errors": []
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "scored_at": "2026-12-10",
+    "rules": "data/test/evaluation_rules.md v1.1（与主实验同一套口径）",
+    "method": "AI 初评（要点覆盖率 + 冲突性错误），逐条人工核对后仅一处修正",
+    "notes": [
+      "Q40 / rag_alias：回答虽提到「慢性阻塞性肺疾病」，但整段为拒答（明确说无法确定），按错误拒答记 0；自动判定按要点命中误记为 1，已修正。"
+    ]
+  },
+  "overrides": [
+    {
+      "condition": "rag_alias",
+      "question_id": "Q40",
+      "accuracy": 0,
+      "note": "整段拒答（无法确定哮喘可发展为哪种疾病），仅因复述证据而命中关键词，按错误拒答记 0"
+    }
+  ]
+}

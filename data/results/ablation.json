@@ -1,0 +1,108 @@
+{
+  "baseline_full_graphrag": 0.9889,
+  "conditions": [
+    {
+      "condition": "graphrag",
+      "label": "完整 GraphRAG（主实验）",
+      "source": "主实验",
+      "mean_score": 0.9889,
+      "full_correct": 44,
+      "n": 45,
+      "full_rate": 0.9778,
+      "avg_graph_facts": 7.7,
+      "avg_latency_ms": 1824,
+      "delta_vs_full_graphrag": 0.0
+    },
+    {
+      "condition": "graphrag_no_graph",
+      "label": "GraphRAG 去图谱事实",
+      "source": "消融实验",
+      "mean_score": 0.7444,
+      "full_correct": 33,
+      "n": 45,
+      "full_rate": 0.7333,
+      "avg_graph_facts": 0.0,
+      "avg_latency_ms": 1030,
+      "delta_vs_full_graphrag": -0.2445
+    },
+    {
+      "condition": "rag",
+      "label": "普通 RAG（主实验）",
+      "source": "主实验",
+      "mean_score": 0.7333,
+      "full_correct": 32,
+      "n": 45,
+      "full_rate": 0.7111,
+      "avg_graph_facts": null,
+      "avg_latency_ms": 1821,
+      "delta_vs_full_graphrag": -0.2556
+    },
+    {
+      "condition": "rag_alias",
+      "label": "RAG + 别名扩展",
+      "source": "消融实验",
+      "mean_score": 0.7556,
+      "full_correct": 33,
+      "n": 45,
+      "full_rate": 0.7333,
+      "avg_graph_facts": 0.0,
+      "avg_latency_ms": 937,
+      "delta_vs_full_graphrag": -0.2333
+    },
+    {
+      "condition": "graphrag_no_intent",
+      "label": "GraphRAG 去意图过滤",
+      "source": "消融实验",
+      "mean_score": 0.9889,
+      "full_correct": 44,
+      "n": 45,
+      "full_rate": 0.9778,
+      "avg_graph_facts": 13.6,
+      "avg_latency_ms": 1191,
+      "delta_vs_full_graphrag": 0.0
+    }
+  ],
+  "manifest": {
+    "started_at": "2026-12-10T17:05:03",
+    "finished_at": "2026-12-10T17:07:26",
+    "elapsed_seconds": 142.2,
+    "test_set_version": "v1.0",
+    "question_count": 45,
+    "conditions": [
+      {
+        "id": "graphrag_no_graph",
+        "label": "GraphRAG 去图谱事实",
+        "method": "graphrag",
+        "flags": {
+          "use_graph_facts": false
+        }
+      },
+      {
+        "id": "rag_alias",
+        "label": "RAG + 别名扩展",
+        "method": "rag",
+        "flags": {
+          "expand_query": true
+        }
+      },
+      {
+        "id": "graphrag_no_intent",
+        "label": "GraphRAG 去意图过滤",
+        "method": "graphrag",
+        "flags": {
+          "filter_intent": false
+        }
+      }
+    ],
+    "calls": 135,
+    "failed_calls": 0,
+    "model": "deepseek-chat",
+    "temperature": 0.2,
+    "retrieval": {
+      "rag_top_k": 5,
+      "graph_top_k": 4,
+      "score_threshold": 0.675,
+      "max_expand_terms": 8
+    }
+  }
+}

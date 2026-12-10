@@ -1,0 +1,2403 @@
+[
+  {
+    "id": "SYM-001",
+    "type": "Symptom",
+    "name_zh": "发热",
+    "name_en": "Fever",
+    "aliases": [],
+    "desc": "体温升高超过正常范围，常见于感染性疾病。",
+    "source_name": "默沙东诊疗手册（家庭版）：发热",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-002",
+    "type": "Symptom",
+    "name_zh": "畏寒",
+    "name_en": "Chills",
+    "aliases": [],
+    "desc": "自觉寒冷、体温调节异常的主观感受。",
+    "source_name": "默沙东诊疗手册（家庭版）：畏寒",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-003",
+    "type": "Symptom",
+    "name_zh": "咳嗽",
+    "name_en": "Cough",
+    "aliases": [],
+    "desc": "呼吸道受刺激引起的反射性动作。",
+    "source_name": "默沙东诊疗手册（家庭版）：咳嗽",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-004",
+    "type": "Symptom",
+    "name_zh": "咳痰",
+    "name_en": "Expectoration",
+    "aliases": [],
+    "desc": "呼吸道分泌物经咳嗽排出的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：咳痰",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-005",
+    "type": "Symptom",
+    "name_zh": "咯血",
+    "name_en": "Hemoptysis",
+    "aliases": [],
+    "desc": "喉部以下呼吸道出血经咳嗽排出的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：咯血",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-006",
+    "type": "Symptom",
+    "name_zh": "咽痛",
+    "name_en": "Sore Throat",
+    "aliases": [],
+    "desc": "咽部疼痛或不适感。",
+    "source_name": "默沙东诊疗手册（家庭版）：咽痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-007",
+    "type": "Symptom",
+    "name_zh": "鼻塞",
+    "name_en": "Nasal Congestion",
+    "aliases": [],
+    "desc": "鼻腔通气不畅的感觉。",
+    "source_name": "默沙东诊疗手册（家庭版）：鼻塞",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-008",
+    "type": "Symptom",
+    "name_zh": "流涕",
+    "name_en": "Rhinorrhea",
+    "aliases": [],
+    "desc": "鼻腔分泌物增多的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：流涕",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-009",
+    "type": "Symptom",
+    "name_zh": "打喷嚏",
+    "name_en": "Sneezing",
+    "aliases": [],
+    "desc": "鼻黏膜受刺激引起的反射动作。",
+    "source_name": "默沙东诊疗手册（家庭版）：打喷嚏",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-010",
+    "type": "Symptom",
+    "name_zh": "鼻痒",
+    "name_en": "Nasal Itching",
+    "aliases": [],
+    "desc": "鼻腔瘙痒感，常见于过敏性鼻炎。",
+    "source_name": "默沙东诊疗手册（家庭版）：鼻痒",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-011",
+    "type": "Symptom",
+    "name_zh": "嗅觉减退",
+    "name_en": "Hyposmia",
+    "aliases": [],
+    "desc": "嗅觉敏感度下降。",
+    "source_name": "默沙东诊疗手册（家庭版）：嗅觉减退",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-012",
+    "type": "Symptom",
+    "name_zh": "声音嘶哑",
+    "name_en": "Hoarseness",
+    "aliases": [],
+    "desc": "发声异常、音质改变的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：声音嘶哑",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-013",
+    "type": "Symptom",
+    "name_zh": "喘息",
+    "name_en": "Wheezing",
+    "aliases": [],
+    "desc": "呼吸时气道产生的哮鸣音或气促感。",
+    "source_name": "默沙东诊疗手册（家庭版）：喘息",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-014",
+    "type": "Symptom",
+    "name_zh": "呼吸困难",
+    "name_en": "Dyspnea",
+    "aliases": [],
+    "desc": "呼吸费力或气不够用的主观感受。",
+    "source_name": "默沙东诊疗手册（家庭版）：呼吸困难",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-015",
+    "type": "Symptom",
+    "name_zh": "胸痛",
+    "name_en": "Chest Pain",
+    "aliases": [],
+    "desc": "胸部疼痛，可来源于心脏、肺、消化道或胸壁。",
+    "source_name": "默沙东诊疗手册（家庭版）：胸痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-016",
+    "type": "Symptom",
+    "name_zh": "胸闷",
+    "name_en": "Chest Tightness",
+    "aliases": [],
+    "desc": "胸部憋闷、压迫感。",
+    "source_name": "默沙东诊疗手册（家庭版）：胸闷",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-017",
+    "type": "Symptom",
+    "name_zh": "心悸",
+    "name_en": "Palpitations",
+    "aliases": [],
+    "desc": "自觉心跳不适或心慌的感觉。",
+    "source_name": "默沙东诊疗手册（家庭版）：心悸",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-018",
+    "type": "Symptom",
+    "name_zh": "头痛",
+    "name_en": "Headache",
+    "aliases": [],
+    "desc": "头颅上半部疼痛的统称。",
+    "source_name": "默沙东诊疗手册（家庭版）：头痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-019",
+    "type": "Symptom",
+    "name_zh": "畏光",
+    "name_en": "Photophobia",
+    "aliases": [],
+    "desc": "对光线刺激异常敏感、不能耐受。",
+    "source_name": "默沙东诊疗手册（家庭版）：畏光",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-020",
+    "type": "Symptom",
+    "name_zh": "头晕",
+    "name_en": "Dizziness",
+    "aliases": [],
+    "desc": "头昏、头胀、头重脚轻等空间感觉异常。",
+    "source_name": "默沙东诊疗手册（家庭版）：头晕",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-021",
+    "type": "Symptom",
+    "name_zh": "眩晕",
+    "name_en": "Vertigo",
+    "aliases": [],
+    "desc": "自身或环境旋转感的平衡障碍。",
+    "source_name": "默沙东诊疗手册（家庭版）：眩晕",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-022",
+    "type": "Symptom",
+    "name_zh": "耳鸣",
+    "name_en": "Tinnitus",
+    "aliases": [],
+    "desc": "无外界声源时耳内异常声音感觉。",
+    "source_name": "默沙东诊疗手册（家庭版）：耳鸣",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-023",
+    "type": "Symptom",
+    "name_zh": "恶心",
+    "name_en": "Nausea",
+    "aliases": [],
+    "desc": "上腹部不适、欲呕吐的感觉。",
+    "source_name": "默沙东诊疗手册（家庭版）：恶心",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-024",
+    "type": "Symptom",
+    "name_zh": "呕吐",
+    "name_en": "Vomiting",
+    "aliases": [],
+    "desc": "胃内容物经口强力排出的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：呕吐",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-025",
+    "type": "Symptom",
+    "name_zh": "反酸",
+    "name_en": "Acid Regurgitation",
+    "aliases": [],
+    "desc": "胃酸反流至咽部或口腔的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：反酸",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-026",
+    "type": "Symptom",
+    "name_zh": "嗳气",
+    "name_en": "Belching",
+    "aliases": [],
+    "desc": "胃内气体经口排出的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：嗳气",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-027",
+    "type": "Symptom",
+    "name_zh": "烧心",
+    "name_en": "Heartburn",
+    "aliases": [],
+    "desc": "胸骨后烧灼感，常见于胃食管反流。",
+    "source_name": "默沙东诊疗手册（家庭版）：烧心",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-028",
+    "type": "Symptom",
+    "name_zh": "咽部异物感",
+    "name_en": "Globus Sensation",
+    "aliases": [],
+    "desc": "咽部似有异物阻塞但进食不受影响的感觉。",
+    "source_name": "默沙东诊疗手册（家庭版）：咽部异物感",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-029",
+    "type": "Symptom",
+    "name_zh": "上腹痛",
+    "name_en": "Upper Abdominal Pain",
+    "aliases": [],
+    "desc": "上腹部区域疼痛。",
+    "source_name": "默沙东诊疗手册（家庭版）：上腹痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-030",
+    "type": "Symptom",
+    "name_zh": "腹痛",
+    "name_en": "Abdominal Pain",
+    "aliases": [],
+    "desc": "腹部各区域疼痛的统称。",
+    "source_name": "默沙东诊疗手册（家庭版）：腹痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-031",
+    "type": "Symptom",
+    "name_zh": "腹胀",
+    "name_en": "Abdominal Bloating",
+    "aliases": [],
+    "desc": "腹部胀满不适感。",
+    "source_name": "默沙东诊疗手册（家庭版）：腹胀",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-032",
+    "type": "Symptom",
+    "name_zh": "腹泻",
+    "name_en": "Diarrhea",
+    "aliases": [],
+    "desc": "排便次数增多、粪便稀薄的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：腹泻",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-033",
+    "type": "Symptom",
+    "name_zh": "便秘",
+    "name_en": "Constipation",
+    "aliases": [],
+    "desc": "排便次数减少、排便困难或粪便干结。",
+    "source_name": "默沙东诊疗手册（家庭版）：便秘",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-034",
+    "type": "Symptom",
+    "name_zh": "黑便",
+    "name_en": "Melena",
+    "aliases": [],
+    "desc": "柏油样黑便，常提示上消化道出血。",
+    "source_name": "默沙东诊疗手册（家庭版）：黑便",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-035",
+    "type": "Symptom",
+    "name_zh": "黄疸",
+    "name_en": "Jaundice",
+    "aliases": [],
+    "desc": "血胆红素升高引起的皮肤黏膜黄染。",
+    "source_name": "默沙东诊疗手册（家庭版）：黄疸",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-036",
+    "type": "Symptom",
+    "name_zh": "食欲不振",
+    "name_en": "Loss of Appetite",
+    "aliases": [],
+    "desc": "进食欲望下降。",
+    "source_name": "默沙东诊疗手册（家庭版）：食欲不振",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-037",
+    "type": "Symptom",
+    "name_zh": "多饮",
+    "name_en": "Polydipsia",
+    "aliases": [],
+    "desc": "饮水量明显增多。",
+    "source_name": "默沙东诊疗手册（家庭版）：多饮",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-038",
+    "type": "Symptom",
+    "name_zh": "多尿",
+    "name_en": "Polyuria",
+    "aliases": [],
+    "desc": "尿量明显增多。",
+    "source_name": "默沙东诊疗手册（家庭版）：多尿",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-039",
+    "type": "Symptom",
+    "name_zh": "多食",
+    "name_en": "Polyphagia",
+    "aliases": [],
+    "desc": "进食量明显增多。",
+    "source_name": "默沙东诊疗手册（家庭版）：多食",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-040",
+    "type": "Symptom",
+    "name_zh": "体重下降",
+    "name_en": "Weight Loss",
+    "aliases": [],
+    "desc": "非自愿的体重减轻。",
+    "source_name": "默沙东诊疗手册（家庭版）：体重下降",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-041",
+    "type": "Symptom",
+    "name_zh": "体重增加",
+    "name_en": "Weight Gain",
+    "aliases": [],
+    "desc": "非自愿的体重增加。",
+    "source_name": "默沙东诊疗手册（家庭版）：体重增加",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-042",
+    "type": "Symptom",
+    "name_zh": "乏力",
+    "name_en": "Fatigue",
+    "aliases": [],
+    "desc": "体力下降、易疲劳的感觉。",
+    "source_name": "默沙东诊疗手册（家庭版）：乏力",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-043",
+    "type": "Symptom",
+    "name_zh": "盗汗",
+    "name_en": "Night Sweats",
+    "aliases": [],
+    "desc": "夜间睡眠中异常出汗。",
+    "source_name": "默沙东诊疗手册（家庭版）：盗汗",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-044",
+    "type": "Symptom",
+    "name_zh": "多汗",
+    "name_en": "Hyperhidrosis",
+    "aliases": [],
+    "desc": "出汗异常增多。",
+    "source_name": "默沙东诊疗手册（家庭版）：多汗",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-045",
+    "type": "Symptom",
+    "name_zh": "怕热",
+    "name_en": "Heat Intolerance",
+    "aliases": [],
+    "desc": "对热的耐受性下降。",
+    "source_name": "默沙东诊疗手册（家庭版）：怕热",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-046",
+    "type": "Symptom",
+    "name_zh": "怕冷",
+    "name_en": "Cold Intolerance",
+    "aliases": [],
+    "desc": "对冷的耐受性下降。",
+    "source_name": "默沙东诊疗手册（家庭版）：怕冷",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-047",
+    "type": "Symptom",
+    "name_zh": "水肿",
+    "name_en": "Edema",
+    "aliases": [],
+    "desc": "组织间隙液体潴留引起的肿胀。",
+    "source_name": "默沙东诊疗手册（家庭版）：水肿",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-048",
+    "type": "Symptom",
+    "name_zh": "夜尿增多",
+    "name_en": "Nocturia",
+    "aliases": [],
+    "desc": "夜间排尿次数异常增多。",
+    "source_name": "默沙东诊疗手册（家庭版）：夜尿增多",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-049",
+    "type": "Symptom",
+    "name_zh": "尿频",
+    "name_en": "Frequent Urination",
+    "aliases": [],
+    "desc": "排尿次数异常增多。",
+    "source_name": "默沙东诊疗手册（家庭版）：尿频",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-050",
+    "type": "Symptom",
+    "name_zh": "尿急",
+    "name_en": "Urgent Urination",
+    "aliases": [],
+    "desc": "有尿意时难以延迟排尿。",
+    "source_name": "默沙东诊疗手册（家庭版）：尿急",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-051",
+    "type": "Symptom",
+    "name_zh": "尿痛",
+    "name_en": "Dysuria",
+    "aliases": [],
+    "desc": "排尿时疼痛或烧灼感。",
+    "source_name": "默沙东诊疗手册（家庭版）：尿痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-052",
+    "type": "Symptom",
+    "name_zh": "血尿",
+    "name_en": "Hematuria",
+    "aliases": [],
+    "desc": "尿液中出现红细胞。",
+    "source_name": "默沙东诊疗手册（家庭版）：血尿",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-053",
+    "type": "Symptom",
+    "name_zh": "腰痛",
+    "name_en": "Low Back Pain",
+    "aliases": [],
+    "desc": "腰背部疼痛。",
+    "source_name": "默沙东诊疗手册（家庭版）：腰痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-054",
+    "type": "Symptom",
+    "name_zh": "骨痛",
+    "name_en": "Bone Pain",
+    "aliases": [],
+    "desc": "骨骼部位的疼痛。",
+    "source_name": "默沙东诊疗手册（家庭版）：骨痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-055",
+    "type": "Symptom",
+    "name_zh": "关节痛",
+    "name_en": "Arthralgia",
+    "aliases": [],
+    "desc": "关节部位疼痛。",
+    "source_name": "默沙东诊疗手册（家庭版）：关节痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-056",
+    "type": "Symptom",
+    "name_zh": "关节肿胀",
+    "name_en": "Joint Swelling",
+    "aliases": [],
+    "desc": "关节周围软组织肿胀。",
+    "source_name": "默沙东诊疗手册（家庭版）：关节肿胀",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-057",
+    "type": "Symptom",
+    "name_zh": "晨僵",
+    "name_en": "Morning Stiffness",
+    "aliases": [],
+    "desc": "晨起时关节僵硬感，活动后减轻。",
+    "source_name": "默沙东诊疗手册（家庭版）：晨僵",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-058",
+    "type": "Symptom",
+    "name_zh": "肌肉酸痛",
+    "name_en": "Muscle Aches",
+    "aliases": [],
+    "desc": "肌肉广泛性酸痛。",
+    "source_name": "默沙东诊疗手册（家庭版）：肌肉酸痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-059",
+    "type": "Symptom",
+    "name_zh": "肌肉僵直",
+    "name_en": "Muscle Rigidity",
+    "aliases": [],
+    "desc": "肌肉张力增高、僵硬感。",
+    "source_name": "默沙东诊疗手册（家庭版）：肌肉僵直",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-060",
+    "type": "Symptom",
+    "name_zh": "运动迟缓",
+    "name_en": "Bradykinesia",
+    "aliases": [],
+    "desc": "动作启动与执行缓慢。",
+    "source_name": "默沙东诊疗手册（家庭版）：运动迟缓",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-061",
+    "type": "Symptom",
+    "name_zh": "震颤",
+    "name_en": "Tremor",
+    "aliases": [],
+    "desc": "肢体不自主节律性抖动。",
+    "source_name": "默沙东诊疗手册（家庭版）：震颤",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-062",
+    "type": "Symptom",
+    "name_zh": "抽搐",
+    "name_en": "Convulsion",
+    "aliases": [],
+    "desc": "骨骼肌不自主强直或阵挛性收缩。",
+    "source_name": "默沙东诊疗手册（家庭版）：抽搐",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-063",
+    "type": "Symptom",
+    "name_zh": "意识障碍",
+    "name_en": "Altered Consciousness",
+    "aliases": [],
+    "desc": "觉醒与意识内容异常的统称。",
+    "source_name": "默沙东诊疗手册（家庭版）：意识障碍",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-064",
+    "type": "Symptom",
+    "name_zh": "口角歪斜",
+    "name_en": "Facial Droop",
+    "aliases": [],
+    "desc": "面部不对称、口角偏斜的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：口角歪斜",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-065",
+    "type": "Symptom",
+    "name_zh": "言语不清",
+    "name_en": "Slurred Speech",
+    "aliases": [],
+    "desc": "言语表达含糊不清。",
+    "source_name": "默沙东诊疗手册（家庭版）：言语不清",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-066",
+    "type": "Symptom",
+    "name_zh": "肢体麻木",
+    "name_en": "Limb Numbness",
+    "aliases": [],
+    "desc": "肢体感觉异常或麻木感。",
+    "source_name": "默沙东诊疗手册（家庭版）：肢体麻木",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-067",
+    "type": "Symptom",
+    "name_zh": "记忆力减退",
+    "name_en": "Memory Decline",
+    "aliases": [],
+    "desc": "记忆能力下降。",
+    "source_name": "默沙东诊疗手册（家庭版）：记忆力减退",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-068",
+    "type": "Symptom",
+    "name_zh": "定向障碍",
+    "name_en": "Disorientation",
+    "aliases": [],
+    "desc": "对时间、地点、人物的识别能力下降。",
+    "source_name": "默沙东诊疗手册（家庭版）：定向障碍",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-069",
+    "type": "Symptom",
+    "name_zh": "注意力不集中",
+    "name_en": "Poor Concentration",
+    "aliases": [],
+    "desc": "注意维持能力下降。",
+    "source_name": "默沙东诊疗手册（家庭版）：注意力不集中",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-070",
+    "type": "Symptom",
+    "name_zh": "失眠",
+    "name_en": "Insomnia",
+    "aliases": [],
+    "desc": "入睡困难或睡眠维持困难。",
+    "source_name": "默沙东诊疗手册（家庭版）：失眠",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-071",
+    "type": "Symptom",
+    "name_zh": "嗜睡",
+    "name_en": "Somnolence",
+    "aliases": [],
+    "desc": "白天异常困倦、睡眠欲增强。",
+    "source_name": "默沙东诊疗手册（家庭版）：嗜睡",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-072",
+    "type": "Symptom",
+    "name_zh": "情绪低落",
+    "name_en": "Low Mood",
+    "aliases": [],
+    "desc": "持续性心情沮丧、兴趣减退。",
+    "source_name": "默沙东诊疗手册（家庭版）：情绪低落",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-073",
+    "type": "Symptom",
+    "name_zh": "焦虑不安",
+    "name_en": "Anxiety",
+    "aliases": [],
+    "desc": "过度紧张担忧、坐立不安的情绪状态。",
+    "source_name": "默沙东诊疗手册（家庭版）：焦虑不安",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-074",
+    "type": "Symptom",
+    "name_zh": "视力模糊",
+    "name_en": "Blurred Vision",
+    "aliases": [],
+    "desc": "视物不清的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：视力模糊",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-075",
+    "type": "Symptom",
+    "name_zh": "眼红",
+    "name_en": "Red Eye",
+    "aliases": [],
+    "desc": "结膜充血发红。",
+    "source_name": "默沙东诊疗手册（家庭版）：眼红",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-076",
+    "type": "Symptom",
+    "name_zh": "眼痒",
+    "name_en": "Itchy Eyes",
+    "aliases": [],
+    "desc": "眼部瘙痒感。",
+    "source_name": "默沙东诊疗手册（家庭版）：眼痒",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-077",
+    "type": "Symptom",
+    "name_zh": "分泌物增多",
+    "name_en": "Increased Discharge",
+    "aliases": [],
+    "desc": "结膜或腔道分泌物增多，本表多指眼部。",
+    "source_name": "默沙东诊疗手册（家庭版）：分泌物增多",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-078",
+    "type": "Symptom",
+    "name_zh": "流泪",
+    "name_en": "Tearing",
+    "aliases": [],
+    "desc": "泪液异常增多的表现。",
+    "source_name": "默沙东诊疗手册（家庭版）：流泪",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-079",
+    "type": "Symptom",
+    "name_zh": "耳痛",
+    "name_en": "Earache",
+    "aliases": [],
+    "desc": "耳部疼痛。",
+    "source_name": "默沙东诊疗手册（家庭版）：耳痛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-080",
+    "type": "Symptom",
+    "name_zh": "耳流脓",
+    "name_en": "Ear Discharge",
+    "aliases": [],
+    "desc": "外耳道异常分泌物。",
+    "source_name": "默沙东诊疗手册（家庭版）：耳流脓",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-081",
+    "type": "Symptom",
+    "name_zh": "听力下降",
+    "name_en": "Hearing Loss",
+    "aliases": [],
+    "desc": "听觉敏感度下降。",
+    "source_name": "默沙东诊疗手册（家庭版）：听力下降",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-082",
+    "type": "Symptom",
+    "name_zh": "皮肤瘙痒",
+    "name_en": "Skin Itching",
+    "aliases": [],
+    "desc": "皮肤瘙痒感。",
+    "source_name": "默沙东诊疗手册（家庭版）：皮肤瘙痒",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-083",
+    "type": "Symptom",
+    "name_zh": "皮肤干燥",
+    "name_en": "Dry Skin",
+    "aliases": [],
+    "desc": "皮肤水分减少、干燥粗糙。",
+    "source_name": "默沙东诊疗手册（家庭版）：皮肤干燥",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-084",
+    "type": "Symptom",
+    "name_zh": "皮疹",
+    "name_en": "Skin Rash",
+    "aliases": [],
+    "desc": "皮肤颜色或形态异常改变的统称。",
+    "source_name": "默沙东诊疗手册（家庭版）：皮疹",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-085",
+    "type": "Symptom",
+    "name_zh": "面色苍白",
+    "name_en": "Pallor",
+    "aliases": [],
+    "desc": "面色缺乏血色，常见于贫血。",
+    "source_name": "默沙东诊疗手册（家庭版）：面色苍白",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-086",
+    "type": "Symptom",
+    "name_zh": "口干",
+    "name_en": "Dry Mouth",
+    "aliases": [],
+    "desc": "口腔干燥感。",
+    "source_name": "默沙东诊疗手册（家庭版）：口干",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-087",
+    "type": "Symptom",
+    "name_zh": "吞咽困难",
+    "name_en": "Dysphagia",
+    "aliases": [],
+    "desc": "进食时吞咽费力或梗阻感。",
+    "source_name": "默沙东诊疗手册（家庭版）：吞咽困难",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "SYM-088",
+    "type": "Symptom",
+    "name_zh": "脱发",
+    "name_en": "Hair Loss",
+    "aliases": [],
+    "desc": "毛发异常脱落增多。",
+    "source_name": "默沙东诊疗手册（家庭版）：脱发",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-001",
+    "type": "Drug",
+    "name_zh": "对乙酰氨基酚",
+    "name_en": "Paracetamol",
+    "aliases": [
+      "扑热息痛"
+    ],
+    "desc": "解热镇痛药，用于发热与轻中度疼痛。",
+    "source_name": "默沙东诊疗手册（家庭版）：对乙酰氨基酚",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-002",
+    "type": "Drug",
+    "name_zh": "布洛芬",
+    "name_en": "Ibuprofen",
+    "aliases": [],
+    "desc": "非甾体抗炎药，用于解热、镇痛与抗炎。",
+    "source_name": "默沙东诊疗手册（家庭版）：布洛芬",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-003",
+    "type": "Drug",
+    "name_zh": "阿司匹林",
+    "name_en": "Aspirin",
+    "aliases": [
+      "乙酰水杨酸"
+    ],
+    "desc": "小剂量用于抗血小板聚集，也用于解热镇痛。",
+    "source_name": "默沙东诊疗手册（家庭版）：阿司匹林",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-004",
+    "type": "Drug",
+    "name_zh": "阿莫西林",
+    "name_en": "Amoxicillin",
+    "aliases": [],
+    "desc": "青霉素类抗生素，用于敏感菌引起的感染，使用前需确认无青霉素过敏史。",
+    "source_name": "默沙东诊疗手册（家庭版）：阿莫西林",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-005",
+    "type": "Drug",
+    "name_zh": "阿奇霉素",
+    "name_en": "Azithromycin",
+    "aliases": [],
+    "desc": "大环内酯类抗生素。",
+    "source_name": "默沙东诊疗手册（家庭版）：阿奇霉素",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-006",
+    "type": "Drug",
+    "name_zh": "左氧氟沙星",
+    "name_en": "Levofloxacin",
+    "aliases": [],
+    "desc": "喹诺酮类抗菌药物，也用于滴眼剂型治疗细菌性结膜炎。",
+    "source_name": "默沙东诊疗手册（家庭版）：左氧氟沙星",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-007",
+    "type": "Drug",
+    "name_zh": "头孢克洛",
+    "name_en": "Cefaclor",
+    "aliases": [],
+    "desc": "头孢菌素类抗生素。",
+    "source_name": "默沙东诊疗手册（家庭版）：头孢克洛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-008",
+    "type": "Drug",
+    "name_zh": "甲硝唑",
+    "name_en": "Metronidazole",
+    "aliases": [],
+    "desc": "抗厌氧菌药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：甲硝唑",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-009",
+    "type": "Drug",
+    "name_zh": "异烟肼",
+    "name_en": "Isoniazid",
+    "aliases": [],
+    "desc": "一线抗结核药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：异烟肼",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-010",
+    "type": "Drug",
+    "name_zh": "利福平",
+    "name_en": "Rifampicin",
+    "aliases": [],
+    "desc": "一线抗结核药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：利福平",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-011",
+    "type": "Drug",
+    "name_zh": "吡嗪酰胺",
+    "name_en": "Pyrazinamide",
+    "aliases": [],
+    "desc": "一线抗结核药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：吡嗪酰胺",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-012",
+    "type": "Drug",
+    "name_zh": "乙胺丁醇",
+    "name_en": "Ethambutol",
+    "aliases": [],
+    "desc": "一线抗结核药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：乙胺丁醇",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-013",
+    "type": "Drug",
+    "name_zh": "奥司他韦",
+    "name_en": "Oseltamivir",
+    "aliases": [],
+    "desc": "抗流感病毒药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：奥司他韦",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-014",
+    "type": "Drug",
+    "name_zh": "硝苯地平",
+    "name_en": "Nifedipine",
+    "aliases": [],
+    "desc": "二氢吡啶类钙通道阻滞剂，用于降血压。",
+    "source_name": "默沙东诊疗手册（家庭版）：硝苯地平",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-015",
+    "type": "Drug",
+    "name_zh": "氨氯地平",
+    "name_en": "Amlodipine",
+    "aliases": [],
+    "desc": "钙通道阻滞剂类降血压药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：氨氯地平",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-016",
+    "type": "Drug",
+    "name_zh": "缬沙坦",
+    "name_en": "Valsartan",
+    "aliases": [],
+    "desc": "血管紧张素Ⅱ受体拮抗剂类降血压药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：缬沙坦",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-017",
+    "type": "Drug",
+    "name_zh": "美托洛尔",
+    "name_en": "Metoprolol",
+    "aliases": [],
+    "desc": "β受体阻滞剂，用于降压、控制心室率等。",
+    "source_name": "默沙东诊疗手册（家庭版）：美托洛尔",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-018",
+    "type": "Drug",
+    "name_zh": "硝酸甘油",
+    "name_en": "Nitroglycerin",
+    "aliases": [],
+    "desc": "硝酸酯类药物，用于缓解心绞痛发作。",
+    "source_name": "默沙东诊疗手册（家庭版）：硝酸甘油",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-019",
+    "type": "Drug",
+    "name_zh": "氯吡格雷",
+    "name_en": "Clopidogrel",
+    "aliases": [],
+    "desc": "抗血小板药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：氯吡格雷",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-020",
+    "type": "Drug",
+    "name_zh": "阿托伐他汀",
+    "name_en": "Atorvastatin",
+    "aliases": [],
+    "desc": "他汀类调脂药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：阿托伐他汀",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-021",
+    "type": "Drug",
+    "name_zh": "华法林",
+    "name_en": "Warfarin",
+    "aliases": [
+      "华法林钠"
+    ],
+    "desc": "抗凝药物，用药期间需定期监测凝血功能。",
+    "source_name": "默沙东诊疗手册（家庭版）：华法林",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-022",
+    "type": "Drug",
+    "name_zh": "利伐沙班",
+    "name_en": "Rivaroxaban",
+    "aliases": [],
+    "desc": "直接口服抗凝药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：利伐沙班",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-023",
+    "type": "Drug",
+    "name_zh": "胺碘酮",
+    "name_en": "Amiodarone",
+    "aliases": [],
+    "desc": "抗心律失常药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：胺碘酮",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-024",
+    "type": "Drug",
+    "name_zh": "呋塞米",
+    "name_en": "Furosemide",
+    "aliases": [
+      "速尿"
+    ],
+    "desc": "袢利尿剂，用于减轻水肿。",
+    "source_name": "默沙东诊疗手册（家庭版）：呋塞米",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-025",
+    "type": "Drug",
+    "name_zh": "螺内酯",
+    "name_en": "Spironolactone",
+    "aliases": [],
+    "desc": "保钾利尿剂。",
+    "source_name": "默沙东诊疗手册（家庭版）：螺内酯",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-026",
+    "type": "Drug",
+    "name_zh": "奥美拉唑",
+    "name_en": "Omeprazole",
+    "aliases": [],
+    "desc": "质子泵抑制剂，用于抑制胃酸分泌。",
+    "source_name": "默沙东诊疗手册（家庭版）：奥美拉唑",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-027",
+    "type": "Drug",
+    "name_zh": "铝碳酸镁",
+    "name_en": "Hydrotalcite",
+    "aliases": [],
+    "desc": "抗酸与胃黏膜保护药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：铝碳酸镁",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-028",
+    "type": "Drug",
+    "name_zh": "多潘立酮",
+    "name_en": "Domperidone",
+    "aliases": [],
+    "desc": "促胃肠动力药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：多潘立酮",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-029",
+    "type": "Drug",
+    "name_zh": "蒙脱石散",
+    "name_en": "Montmorillonite Powder",
+    "aliases": [],
+    "desc": "肠道吸附止泻药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：蒙脱石散",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-030",
+    "type": "Drug",
+    "name_zh": "双歧杆菌制剂",
+    "name_en": "Bifidobacterium Preparation",
+    "aliases": [],
+    "desc": "益生菌制剂，用于调节肠道菌群。",
+    "source_name": "默沙东诊疗手册（家庭版）：双歧杆菌制剂",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-031",
+    "type": "Drug",
+    "name_zh": "沙丁胺醇",
+    "name_en": "Salbutamol",
+    "aliases": [],
+    "desc": "短效β2受体激动剂，用于缓解哮喘急性发作。",
+    "source_name": "默沙东诊疗手册（家庭版）：沙丁胺醇",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-032",
+    "type": "Drug",
+    "name_zh": "布地奈德",
+    "name_en": "Budesonide",
+    "aliases": [],
+    "desc": "吸入性糖皮质激素，用于气道炎症性疾病。",
+    "source_name": "默沙东诊疗手册（家庭版）：布地奈德",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-033",
+    "type": "Drug",
+    "name_zh": "孟鲁司特",
+    "name_en": "Montelukast",
+    "aliases": [],
+    "desc": "白三烯受体拮抗剂。",
+    "source_name": "默沙东诊疗手册（家庭版）：孟鲁司特",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-034",
+    "type": "Drug",
+    "name_zh": "氨茶碱",
+    "name_en": "Aminophylline",
+    "aliases": [],
+    "desc": "茶碱类支气管扩张剂。",
+    "source_name": "默沙东诊疗手册（家庭版）：氨茶碱",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-035",
+    "type": "Drug",
+    "name_zh": "氨溴索",
+    "name_en": "Ambroxol",
+    "aliases": [],
+    "desc": "祛痰药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：氨溴索",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-036",
+    "type": "Drug",
+    "name_zh": "二甲双胍",
+    "name_en": "Metformin",
+    "aliases": [],
+    "desc": "2型糖尿病的一线降糖药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：二甲双胍",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-037",
+    "type": "Drug",
+    "name_zh": "格列美脲",
+    "name_en": "Glimepiride",
+    "aliases": [],
+    "desc": "磺脲类降糖药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：格列美脲",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-038",
+    "type": "Drug",
+    "name_zh": "胰岛素",
+    "name_en": "Insulin",
+    "aliases": [],
+    "desc": "降糖激素制剂，用于血糖控制。",
+    "source_name": "默沙东诊疗手册（家庭版）：胰岛素",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-039",
+    "type": "Drug",
+    "name_zh": "左甲状腺素钠",
+    "name_en": "Levothyroxine Sodium",
+    "aliases": [
+      "优甲乐"
+    ],
+    "desc": "甲状腺激素替代治疗药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：左甲状腺素钠",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-040",
+    "type": "Drug",
+    "name_zh": "甲巯咪唑",
+    "name_en": "Thiamazole",
+    "aliases": [
+      "他巴唑"
+    ],
+    "desc": "抗甲状腺药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：甲巯咪唑",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-041",
+    "type": "Drug",
+    "name_zh": "秋水仙碱",
+    "name_en": "Colchicine",
+    "aliases": [],
+    "desc": "用于痛风急性发作的治疗。",
+    "source_name": "默沙东诊疗手册（家庭版）：秋水仙碱",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-042",
+    "type": "Drug",
+    "name_zh": "别嘌醇",
+    "name_en": "Allopurinol",
+    "aliases": [],
+    "desc": "抑制尿酸生成的降尿酸药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：别嘌醇",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-043",
+    "type": "Drug",
+    "name_zh": "非布司他",
+    "name_en": "Febuxostat",
+    "aliases": [],
+    "desc": "降尿酸药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：非布司他",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-044",
+    "type": "Drug",
+    "name_zh": "甲氨蝶呤",
+    "name_en": "Methotrexate",
+    "aliases": [],
+    "desc": "改善病情抗风湿药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：甲氨蝶呤",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-045",
+    "type": "Drug",
+    "name_zh": "卡马西平",
+    "name_en": "Carbamazepine",
+    "aliases": [],
+    "desc": "抗癫痫药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：卡马西平",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-046",
+    "type": "Drug",
+    "name_zh": "丙戊酸钠",
+    "name_en": "Sodium Valproate",
+    "aliases": [],
+    "desc": "抗癫痫药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：丙戊酸钠",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-047",
+    "type": "Drug",
+    "name_zh": "左旋多巴",
+    "name_en": "Levodopa",
+    "aliases": [],
+    "desc": "抗帕金森病药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：左旋多巴",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-048",
+    "type": "Drug",
+    "name_zh": "多奈哌齐",
+    "name_en": "Donepezil",
+    "aliases": [],
+    "desc": "改善认知功能药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：多奈哌齐",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-049",
+    "type": "Drug",
+    "name_zh": "氟西汀",
+    "name_en": "Fluoxetine",
+    "aliases": [],
+    "desc": "抗抑郁药物（SSRI类）。",
+    "source_name": "默沙东诊疗手册（家庭版）：氟西汀",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-050",
+    "type": "Drug",
+    "name_zh": "舍曲林",
+    "name_en": "Sertraline",
+    "aliases": [],
+    "desc": "抗抑郁与抗焦虑药物（SSRI类）。",
+    "source_name": "默沙东诊疗手册（家庭版）：舍曲林",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-051",
+    "type": "Drug",
+    "name_zh": "氯雷他定",
+    "name_en": "Loratadine",
+    "aliases": [
+      "开瑞坦"
+    ],
+    "desc": "第二代抗组胺药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：氯雷他定",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-052",
+    "type": "Drug",
+    "name_zh": "西替利嗪",
+    "name_en": "Cetirizine",
+    "aliases": [],
+    "desc": "第二代抗组胺药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：西替利嗪",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-053",
+    "type": "Drug",
+    "name_zh": "琥珀酸亚铁",
+    "name_en": "Ferrous Succinate",
+    "aliases": [],
+    "desc": "口服补铁药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：琥珀酸亚铁",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-054",
+    "type": "Drug",
+    "name_zh": "维生素C",
+    "name_en": "Vitamin C",
+    "aliases": [],
+    "desc": "维生素类药物，可促进铁的吸收。",
+    "source_name": "默沙东诊疗手册（家庭版）：维生素C",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-055",
+    "type": "Drug",
+    "name_zh": "钙剂与维生素D",
+    "name_en": "Calcium and Vitamin D",
+    "aliases": [],
+    "desc": "用于骨骼健康维护与骨质疏松防治。",
+    "source_name": "默沙东诊疗手册（家庭版）：钙剂与维生素D",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-056",
+    "type": "Drug",
+    "name_zh": "阿仑膦酸钠",
+    "name_en": "Alendronate",
+    "aliases": [],
+    "desc": "双膦酸盐类抗骨质疏松药物。",
+    "source_name": "默沙东诊疗手册（家庭版）：阿仑膦酸钠",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-057",
+    "type": "Drug",
+    "name_zh": "坦索罗辛",
+    "name_en": "Tamsulosin",
+    "aliases": [],
+    "desc": "α受体阻滞剂，用于帮助输尿管结石排出等。",
+    "source_name": "默沙东诊疗手册（家庭版）：坦索罗辛",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-058",
+    "type": "Drug",
+    "name_zh": "氢化可的松",
+    "name_en": "Hydrocortisone",
+    "aliases": [],
+    "desc": "外用糖皮质激素（乳膏剂型），用于湿疹等皮肤炎症。",
+    "source_name": "默沙东诊疗手册（家庭版）：氢化可的松",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-059",
+    "type": "Drug",
+    "name_zh": "炉甘石洗剂",
+    "name_en": "Calamine Lotion",
+    "aliases": [],
+    "desc": "皮肤收敛止痒外用制剂。",
+    "source_name": "默沙东诊疗手册（家庭版）：炉甘石洗剂",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DRG-060",
+    "type": "Drug",
+    "name_zh": "色甘酸钠滴眼液",
+    "name_en": "Sodium Cromoglicate Eye Drops",
+    "aliases": [],
+    "desc": "抗过敏滴眼液，用于过敏性结膜炎。",
+    "source_name": "默沙东诊疗手册（家庭版）：色甘酸钠滴眼液",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-001",
+    "type": "Examination",
+    "name_zh": "血压测量",
+    "name_en": "Blood Pressure Measurement",
+    "aliases": [],
+    "desc": "测量动脉血压的基本检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：血压测量",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-002",
+    "type": "Examination",
+    "name_zh": "动态血压监测",
+    "name_en": "Ambulatory Blood Pressure Monitoring",
+    "aliases": [],
+    "desc": "连续记录24小时血压变化的检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：动态血压监测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-003",
+    "type": "Examination",
+    "name_zh": "心电图",
+    "name_en": "Electrocardiogram",
+    "aliases": [],
+    "desc": "记录心脏电活动的检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：心电图",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-004",
+    "type": "Examination",
+    "name_zh": "动态心电图",
+    "name_en": "Ambulatory Electrocardiogram",
+    "aliases": [],
+    "desc": "连续记录24小时心电图的检查，又称Holter监测。",
+    "source_name": "默沙东诊疗手册（家庭版）：动态心电图",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-005",
+    "type": "Examination",
+    "name_zh": "心脏彩超",
+    "name_en": "Echocardiography",
+    "aliases": [],
+    "desc": "超声检查心脏结构与功能的检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：心脏彩超",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-006",
+    "type": "Examination",
+    "name_zh": "脑钠肽检测",
+    "name_en": "BNP Test",
+    "aliases": [],
+    "desc": "血液脑钠肽水平检测，用于心力衰竭评估。",
+    "source_name": "默沙东诊疗手册（家庭版）：脑钠肽检测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-007",
+    "type": "Examination",
+    "name_zh": "血脂检查",
+    "name_en": "Blood Lipid Test",
+    "aliases": [],
+    "desc": "检测胆固醇、甘油三酯等血脂指标。",
+    "source_name": "默沙东诊疗手册（家庭版）：血脂检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-008",
+    "type": "Examination",
+    "name_zh": "空腹血糖",
+    "name_en": "Fasting Blood Glucose",
+    "aliases": [],
+    "desc": "空腹状态下的血糖检测。",
+    "source_name": "默沙东诊疗手册（家庭版）：空腹血糖",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-009",
+    "type": "Examination",
+    "name_zh": "糖化血红蛋白",
+    "name_en": "Glycated Hemoglobin Test",
+    "aliases": [],
+    "desc": "反映近2-3个月平均血糖水平的检测。",
+    "source_name": "默沙东诊疗手册（家庭版）：糖化血红蛋白",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-010",
+    "type": "Examination",
+    "name_zh": "口服葡萄糖耐量试验",
+    "name_en": "Oral Glucose Tolerance Test",
+    "aliases": [],
+    "desc": "评估血糖调节能力的试验。",
+    "source_name": "默沙东诊疗手册（家庭版）：口服葡萄糖耐量试验",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-011",
+    "type": "Examination",
+    "name_zh": "尿常规",
+    "name_en": "Urinalysis",
+    "aliases": [],
+    "desc": "尿液常规检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：尿常规",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-012",
+    "type": "Examination",
+    "name_zh": "血常规",
+    "name_en": "Complete Blood Count",
+    "aliases": [],
+    "desc": "血液细胞成分的常规检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：血常规",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-013",
+    "type": "Examination",
+    "name_zh": "便常规与隐血试验",
+    "name_en": "Stool Routine and Occult Blood Test",
+    "aliases": [],
+    "desc": "粪便常规与潜血检测。",
+    "source_name": "默沙东诊疗手册（家庭版）：便常规与隐血试验",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-014",
+    "type": "Examination",
+    "name_zh": "肝功能检查",
+    "name_en": "Liver Function Test",
+    "aliases": [],
+    "desc": "评估肝脏功能的血液检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：肝功能检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-015",
+    "type": "Examination",
+    "name_zh": "肾功能检查",
+    "name_en": "Renal Function Test",
+    "aliases": [],
+    "desc": "评估肾脏功能的血液检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：肾功能检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-016",
+    "type": "Examination",
+    "name_zh": "甲状腺功能检查",
+    "name_en": "Thyroid Function Test",
+    "aliases": [],
+    "desc": "检测甲状腺激素水平的血液检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：甲状腺功能检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-017",
+    "type": "Examination",
+    "name_zh": "甲状腺超声",
+    "name_en": "Thyroid Ultrasound",
+    "aliases": [],
+    "desc": "甲状腺形态的超声检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：甲状腺超声",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-018",
+    "type": "Examination",
+    "name_zh": "血尿酸检测",
+    "name_en": "Serum Uric Acid Test",
+    "aliases": [],
+    "desc": "血液尿酸水平检测。",
+    "source_name": "默沙东诊疗手册（家庭版）：血尿酸检测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-019",
+    "type": "Examination",
+    "name_zh": "血清铁检测",
+    "name_en": "Serum Iron Test",
+    "aliases": [],
+    "desc": "血液铁代谢相关指标检测。",
+    "source_name": "默沙东诊疗手册（家庭版）：血清铁检测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-020",
+    "type": "Examination",
+    "name_zh": "血气分析",
+    "name_en": "Blood Gas Analysis",
+    "aliases": [],
+    "desc": "评估氧合与酸碱平衡状态的检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：血气分析",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-021",
+    "type": "Examination",
+    "name_zh": "血尿淀粉酶检测",
+    "name_en": "Amylase Test",
+    "aliases": [],
+    "desc": "血液与尿液淀粉酶水平检测，用于胰腺炎评估。",
+    "source_name": "默沙东诊疗手册（家庭版）：血尿淀粉酶检测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-022",
+    "type": "Examination",
+    "name_zh": "红细胞沉降率检测",
+    "name_en": "Erythrocyte Sedimentation Rate",
+    "aliases": [],
+    "desc": "反映炎症活动的血液检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：红细胞沉降率检测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-023",
+    "type": "Examination",
+    "name_zh": "类风湿因子检测",
+    "name_en": "Rheumatoid Factor Test",
+    "aliases": [],
+    "desc": "类风湿关节炎相关自身抗体检测。",
+    "source_name": "默沙东诊疗手册（家庭版）：类风湿因子检测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-024",
+    "type": "Examination",
+    "name_zh": "幽门螺杆菌检测",
+    "name_en": "Helicobacter pylori Test",
+    "aliases": [],
+    "desc": "幽门螺杆菌感染的检测，常用尿素呼气试验。",
+    "source_name": "默沙东诊疗手册（家庭版）：幽门螺杆菌检测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-025",
+    "type": "Examination",
+    "name_zh": "胃镜检查",
+    "name_en": "Gastroscopy",
+    "aliases": [],
+    "desc": "上消化道内镜检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：胃镜检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-026",
+    "type": "Examination",
+    "name_zh": "肠镜检查",
+    "name_en": "Colonoscopy",
+    "aliases": [],
+    "desc": "下消化道内镜检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：肠镜检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-027",
+    "type": "Examination",
+    "name_zh": "腹部超声",
+    "name_en": "Abdominal Ultrasound",
+    "aliases": [],
+    "desc": "腹腔脏器的超声检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：腹部超声",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-028",
+    "type": "Examination",
+    "name_zh": "腹部CT检查",
+    "name_en": "Abdominal CT Scan",
+    "aliases": [],
+    "desc": "腹腔脏器的CT影像检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：腹部CT检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-029",
+    "type": "Examination",
+    "name_zh": "泌尿系超声",
+    "name_en": "Urinary System Ultrasound",
+    "aliases": [],
+    "desc": "肾脏、输尿管、膀胱的超声检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：泌尿系超声",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-030",
+    "type": "Examination",
+    "name_zh": "胸部X线检查",
+    "name_en": "Chest X-ray",
+    "aliases": [],
+    "desc": "胸部的X线影像检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：胸部X线检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-031",
+    "type": "Examination",
+    "name_zh": "胸部CT检查",
+    "name_en": "Chest CT Scan",
+    "aliases": [],
+    "desc": "胸部的CT影像检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：胸部CT检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-032",
+    "type": "Examination",
+    "name_zh": "头颅CT检查",
+    "name_en": "Head CT Scan",
+    "aliases": [],
+    "desc": "头颅的CT影像检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：头颅CT检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-033",
+    "type": "Examination",
+    "name_zh": "头颅MRI检查",
+    "name_en": "Head MRI Scan",
+    "aliases": [],
+    "desc": "头颅的磁共振影像检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：头颅MRI检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-034",
+    "type": "Examination",
+    "name_zh": "颈动脉超声",
+    "name_en": "Carotid Ultrasound",
+    "aliases": [],
+    "desc": "颈部血管的超声检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：颈动脉超声",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-035",
+    "type": "Examination",
+    "name_zh": "脑电图",
+    "name_en": "Electroencephalogram",
+    "aliases": [],
+    "desc": "记录脑电活动的检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：脑电图",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-036",
+    "type": "Examination",
+    "name_zh": "肺功能检查",
+    "name_en": "Pulmonary Function Test",
+    "aliases": [],
+    "desc": "评估肺通气功能的检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：肺功能检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-037",
+    "type": "Examination",
+    "name_zh": "过敏原检测",
+    "name_en": "Allergen Test",
+    "aliases": [],
+    "desc": "检测引起过敏反应的致敏物质。",
+    "source_name": "默沙东诊疗手册（家庭版）：过敏原检测",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-038",
+    "type": "Examination",
+    "name_zh": "骨密度检查",
+    "name_en": "Bone Density Test",
+    "aliases": [],
+    "desc": "评估骨量的检查，常用双能X线吸收法。",
+    "source_name": "默沙东诊疗手册（家庭版）：骨密度检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-039",
+    "type": "Examination",
+    "name_zh": "关节X线检查",
+    "name_en": "Joint X-ray",
+    "aliases": [],
+    "desc": "关节部位的X线影像检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：关节X线检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-040",
+    "type": "Examination",
+    "name_zh": "耳镜检查",
+    "name_en": "Otoscopy",
+    "aliases": [],
+    "desc": "外耳道与鼓膜的内镜检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：耳镜检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-041",
+    "type": "Examination",
+    "name_zh": "裂隙灯检查",
+    "name_en": "Slit Lamp Examination",
+    "aliases": [],
+    "desc": "眼前段结构的眼科显微镜检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：裂隙灯检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-042",
+    "type": "Examination",
+    "name_zh": "尿培养检查",
+    "name_en": "Urine Culture",
+    "aliases": [],
+    "desc": "尿液中病原菌的培养鉴定。",
+    "source_name": "默沙东诊疗手册（家庭版）：尿培养检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-043",
+    "type": "Examination",
+    "name_zh": "神经心理评估",
+    "name_en": "Neuropsychological Assessment",
+    "aliases": [],
+    "desc": "认知与情绪功能的量表评估。",
+    "source_name": "默沙东诊疗手册（家庭版）：神经心理评估",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-044",
+    "type": "Examination",
+    "name_zh": "痰抗酸杆菌检查",
+    "name_en": "Sputum Acid-fast Bacillus Test",
+    "aliases": [],
+    "desc": "痰液中结核菌的病原学检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：痰抗酸杆菌检查",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "EXM-045",
+    "type": "Examination",
+    "name_zh": "冠状动脉CT血管成像",
+    "name_en": "Coronary CT Angiography",
+    "aliases": [],
+    "desc": "冠状动脉的CT血管成像检查。",
+    "source_name": "默沙东诊疗手册（家庭版）：冠状动脉CT血管成像",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-001",
+    "type": "Disease",
+    "name_zh": "高血压",
+    "name_en": "Hypertension",
+    "aliases": [
+      "高血压病"
+    ],
+    "desc": "以体循环动脉血压持续升高为主要表现的心血管疾病，长期控制不佳可损害心、脑、肾等靶器官。",
+    "source_name": "MedlinePlus 健康主题：Hypertension",
+    "source_url": "https://medlineplus.gov/hypertension.html"
+  },
+  {
+    "id": "DIS-002",
+    "type": "Disease",
+    "name_zh": "2型糖尿病",
+    "name_en": "Type 2 Diabetes Mellitus",
+    "aliases": [
+      "糖尿病",
+      "Ⅱ型糖尿病"
+    ],
+    "desc": "以胰岛素抵抗和相对胰岛素分泌不足为特征的慢性代谢性疾病，需要长期血糖管理。",
+    "source_name": "MedlinePlus 健康主题：Type 2 Diabetes Mellitus",
+    "source_url": "https://medlineplus.gov/diabetestype2.html"
+  },
+  {
+    "id": "DIS-003",
+    "type": "Disease",
+    "name_zh": "冠心病",
+    "name_en": "Coronary Artery Disease",
+    "aliases": [
+      "冠状动脉粥样硬化性心脏病"
+    ],
+    "desc": "冠状动脉粥样硬化使管腔狭窄或阻塞，导致心肌缺血、缺氧或坏死的心脏病。",
+    "source_name": "MedlinePlus 健康主题：Coronary Artery Disease",
+    "source_url": "https://medlineplus.gov/coronaryarterydisease.html"
+  },
+  {
+    "id": "DIS-004",
+    "type": "Disease",
+    "name_zh": "心力衰竭",
+    "name_en": "Heart Failure",
+    "aliases": [
+      "心衰"
+    ],
+    "desc": "心脏泵血功能下降、不能满足机体代谢需要的临床综合征。",
+    "source_name": "MedlinePlus 健康主题：Heart Failure",
+    "source_url": "https://medlineplus.gov/heartfailure.html"
+  },
+  {
+    "id": "DIS-005",
+    "type": "Disease",
+    "name_zh": "心房颤动",
+    "name_en": "Atrial Fibrillation",
+    "aliases": [
+      "房颤"
+    ],
+    "desc": "心房电活动紊乱引起的不规则心律失常，可显著增加脑卒中风险。",
+    "source_name": "MedlinePlus 健康主题：Atrial Fibrillation",
+    "source_url": "https://medlineplus.gov/atrialfibrillation.html"
+  },
+  {
+    "id": "DIS-006",
+    "type": "Disease",
+    "name_zh": "高脂血症",
+    "name_en": "Hyperlipidemia",
+    "aliases": [
+      "高血脂"
+    ],
+    "desc": "血液中胆固醇或甘油三酯水平升高的脂质代谢异常，多无明显症状，是动脉粥样硬化的重要危险因素。",
+    "source_name": "默沙东诊疗手册（家庭版）：高脂血症",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-007",
+    "type": "Disease",
+    "name_zh": "脑卒中",
+    "name_en": "Stroke",
+    "aliases": [
+      "中风"
+    ],
+    "desc": "脑部血管突然阻塞或破裂导致脑组织损伤的急性脑血管疾病，需紧急救治。",
+    "source_name": "MedlinePlus 健康主题：Stroke",
+    "source_url": "https://medlineplus.gov/stroke.html"
+  },
+  {
+    "id": "DIS-008",
+    "type": "Disease",
+    "name_zh": "偏头痛",
+    "name_en": "Migraine",
+    "aliases": [],
+    "desc": "以反复发作的单侧搏动性头痛为特点的原发性头痛，常伴恶心、呕吐与畏光。",
+    "source_name": "MedlinePlus 健康主题：Migraine",
+    "source_url": "https://medlineplus.gov/migraine.html"
+  },
+  {
+    "id": "DIS-009",
+    "type": "Disease",
+    "name_zh": "癫痫",
+    "name_en": "Epilepsy",
+    "aliases": [],
+    "desc": "大脑神经元异常放电导致的慢性脑部疾病，以反复出现的癫痫发作为特征。",
+    "source_name": "MedlinePlus 健康主题：Epilepsy",
+    "source_url": "https://medlineplus.gov/epilepsy.html"
+  },
+  {
+    "id": "DIS-010",
+    "type": "Disease",
+    "name_zh": "帕金森病",
+    "name_en": "Parkinson Disease",
+    "aliases": [],
+    "desc": "以静止性震颤、肌强直、运动迟缓为主要表现的神经系统退行性疾病。",
+    "source_name": "MedlinePlus 健康主题：Parkinson Disease",
+    "source_url": "https://medlineplus.gov/parkinsonsdisease.html"
+  },
+  {
+    "id": "DIS-011",
+    "type": "Disease",
+    "name_zh": "阿尔茨海默病",
+    "name_en": "Alzheimer Disease",
+    "aliases": [],
+    "desc": "以进行性认知功能下降为特征的最常见的痴呆类型。",
+    "source_name": "MedlinePlus 健康主题：Alzheimer Disease",
+    "source_url": "https://medlineplus.gov/alzheimersdisease.html"
+  },
+  {
+    "id": "DIS-012",
+    "type": "Disease",
+    "name_zh": "急性上呼吸道感染",
+    "name_en": "Acute Upper Respiratory Tract Infection",
+    "aliases": [
+      "感冒",
+      "普通感冒"
+    ],
+    "desc": "鼻、咽、喉部急性炎症的总称，多由病毒引起，俗称感冒，具有自限性。",
+    "source_name": "默沙东诊疗手册（家庭版）：急性上呼吸道感染",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-013",
+    "type": "Disease",
+    "name_zh": "流行性感冒",
+    "name_en": "Influenza",
+    "aliases": [
+      "流感"
+    ],
+    "desc": "流感病毒引起的急性呼吸道传染病，全身中毒症状较普通感冒明显。",
+    "source_name": "MedlinePlus 健康主题：Influenza",
+    "source_url": "https://medlineplus.gov/influenza.html"
+  },
+  {
+    "id": "DIS-014",
+    "type": "Disease",
+    "name_zh": "肺炎",
+    "name_en": "Pneumonia",
+    "aliases": [],
+    "desc": "细菌、病毒等病原体引起的肺部感染性疾病。",
+    "source_name": "MedlinePlus 健康主题：Pneumonia",
+    "source_url": "https://medlineplus.gov/pneumonia.html"
+  },
+  {
+    "id": "DIS-015",
+    "type": "Disease",
+    "name_zh": "支气管哮喘",
+    "name_en": "Bronchial Asthma",
+    "aliases": [
+      "哮喘"
+    ],
+    "desc": "气道慢性炎症导致的可逆性气流受限疾病，表现为反复发作的喘息、气促。",
+    "source_name": "MedlinePlus 健康主题：Bronchial Asthma",
+    "source_url": "https://medlineplus.gov/asthma.html"
+  },
+  {
+    "id": "DIS-016",
+    "type": "Disease",
+    "name_zh": "慢性阻塞性肺疾病",
+    "name_en": "Chronic Obstructive Pulmonary Disease",
+    "aliases": [
+      "慢阻肺",
+      "COPD"
+    ],
+    "desc": "以持续性气道阻塞和气流受限为特征的慢性呼吸系统疾病，多与吸烟密切相关。",
+    "source_name": "MedlinePlus 健康主题：Chronic Obstructive Pulmonary Disease",
+    "source_url": "https://medlineplus.gov/copd.html"
+  },
+  {
+    "id": "DIS-017",
+    "type": "Disease",
+    "name_zh": "肺结核",
+    "name_en": "Pulmonary Tuberculosis",
+    "aliases": [
+      "结核病"
+    ],
+    "desc": "结核分枝杆菌引起的肺部慢性传染病，需规范抗结核治疗。",
+    "source_name": "MedlinePlus 健康主题：Pulmonary Tuberculosis",
+    "source_url": "https://medlineplus.gov/tuberculosis.html"
+  },
+  {
+    "id": "DIS-018",
+    "type": "Disease",
+    "name_zh": "过敏性鼻炎",
+    "name_en": "Allergic Rhinitis",
+    "aliases": [],
+    "desc": "接触过敏原后鼻黏膜发生的变态反应性炎症，表现为阵发性喷嚏与清水样鼻涕。",
+    "source_name": "默沙东诊疗手册（家庭版）：过敏性鼻炎",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-019",
+    "type": "Disease",
+    "name_zh": "慢性胃炎",
+    "name_en": "Chronic Gastritis",
+    "aliases": [],
+    "desc": "幽门螺杆菌感染、不良饮食等因素引起的胃黏膜慢性炎症。",
+    "source_name": "默沙东诊疗手册（家庭版）：慢性胃炎",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-020",
+    "type": "Disease",
+    "name_zh": "消化性溃疡",
+    "name_en": "Peptic Ulcer",
+    "aliases": [],
+    "desc": "与胃酸、胃蛋白酶的消化作用相关，发生于胃和十二指肠的溃疡性疾病。",
+    "source_name": "MedlinePlus 健康主题：Peptic Ulcer",
+    "source_url": "https://medlineplus.gov/pepticulcer.html"
+  },
+  {
+    "id": "DIS-021",
+    "type": "Disease",
+    "name_zh": "胃食管反流病",
+    "name_en": "Gastroesophageal Reflux Disease",
+    "aliases": [
+      "GERD",
+      "反流性食管炎"
+    ],
+    "desc": "胃内容物反流入食管引起不适症状或并发症的疾病。",
+    "source_name": "MedlinePlus 健康主题：Gastroesophageal Reflux Disease",
+    "source_url": "https://medlineplus.gov/gerd.html"
+  },
+  {
+    "id": "DIS-022",
+    "type": "Disease",
+    "name_zh": "肝硬化",
+    "name_en": "Cirrhosis",
+    "aliases": [],
+    "desc": "多种慢性肝病进展导致的肝脏结构不可逆改变与肝功能失代偿。",
+    "source_name": "默沙东诊疗手册（家庭版）：肝硬化",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-023",
+    "type": "Disease",
+    "name_zh": "急性胰腺炎",
+    "name_en": "Acute Pancreatitis",
+    "aliases": [],
+    "desc": "胰酶异常激活导致胰腺自身消化的急性炎症，胆道疾病与饮酒是常见诱因。",
+    "source_name": "默沙东诊疗手册（家庭版）：急性胰腺炎",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-024",
+    "type": "Disease",
+    "name_zh": "胆石症",
+    "name_en": "Cholelithiasis",
+    "aliases": [
+      "胆结石"
+    ],
+    "desc": "胆囊或胆管内结石形成，可引起胆绞痛、胆囊炎等并发症。",
+    "source_name": "默沙东诊疗手册（家庭版）：胆石症",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-025",
+    "type": "Disease",
+    "name_zh": "肠易激综合征",
+    "name_en": "Irritable Bowel Syndrome",
+    "aliases": [
+      "IBS"
+    ],
+    "desc": "以腹痛伴排便习惯改变为特征的功能性肠病，检查无器质性病变。",
+    "source_name": "默沙东诊疗手册（家庭版）：肠易激综合征",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-026",
+    "type": "Disease",
+    "name_zh": "甲状腺功能亢进症",
+    "name_en": "Hyperthyroidism",
+    "aliases": [
+      "甲亢"
+    ],
+    "desc": "甲状腺激素合成与分泌过多引起的高代谢状态，Graves病是最常见病因。",
+    "source_name": "MedlinePlus 健康主题：Hyperthyroidism",
+    "source_url": "https://medlineplus.gov/hyperthyroidism.html"
+  },
+  {
+    "id": "DIS-027",
+    "type": "Disease",
+    "name_zh": "甲状腺功能减退症",
+    "name_en": "Hypothyroidism",
+    "aliases": [
+      "甲减"
+    ],
+    "desc": "甲状腺激素合成与分泌不足引起的低代谢状态，需激素替代治疗。",
+    "source_name": "MedlinePlus 健康主题：Hypothyroidism",
+    "source_url": "https://medlineplus.gov/hypothyroidism.html"
+  },
+  {
+    "id": "DIS-028",
+    "type": "Disease",
+    "name_zh": "痛风",
+    "name_en": "Gout",
+    "aliases": [],
+    "desc": "尿酸代谢异常导致尿酸盐结晶沉积引起的关节炎，最常累及第一跖趾关节。",
+    "source_name": "MedlinePlus 健康主题：Gout",
+    "source_url": "https://medlineplus.gov/gout.html"
+  },
+  {
+    "id": "DIS-029",
+    "type": "Disease",
+    "name_zh": "类风湿关节炎",
+    "name_en": "Rheumatoid Arthritis",
+    "aliases": [
+      "类风湿"
+    ],
+    "desc": "以对称性小关节炎为特征的自身免疫性疾病，晚期可致关节畸形。",
+    "source_name": "MedlinePlus 健康主题：Rheumatoid Arthritis",
+    "source_url": "https://medlineplus.gov/rheumatoidarthritis.html"
+  },
+  {
+    "id": "DIS-030",
+    "type": "Disease",
+    "name_zh": "骨关节炎",
+    "name_en": "Osteoarthritis",
+    "aliases": [
+      "退行性关节炎",
+      "骨关节病"
+    ],
+    "desc": "关节软骨退行性变引起的慢性关节疾病，膝、髋等负重关节多见。",
+    "source_name": "MedlinePlus 健康主题：Osteoarthritis",
+    "source_url": "https://medlineplus.gov/osteoarthritis.html"
+  },
+  {
+    "id": "DIS-031",
+    "type": "Disease",
+    "name_zh": "骨质疏松症",
+    "name_en": "Osteoporosis",
+    "aliases": [],
+    "desc": "骨量减少与骨微结构破坏导致骨骼脆性增加、易发生骨折的代谢性骨病。",
+    "source_name": "MedlinePlus 健康主题：Osteoporosis",
+    "source_url": "https://medlineplus.gov/osteoporosis.html"
+  },
+  {
+    "id": "DIS-032",
+    "type": "Disease",
+    "name_zh": "尿路感染",
+    "name_en": "Urinary Tract Infection",
+    "aliases": [
+      "泌尿系感染"
+    ],
+    "desc": "病原体侵入尿路引起的感染，以尿频、尿急、尿痛等膀胱刺激征为主要表现。",
+    "source_name": "MedlinePlus 健康主题：Urinary Tract Infection",
+    "source_url": "https://medlineplus.gov/urinarytractinfections.html"
+  },
+  {
+    "id": "DIS-033",
+    "type": "Disease",
+    "name_zh": "肾结石",
+    "name_en": "Kidney Stones",
+    "aliases": [
+      "泌尿系结石"
+    ],
+    "desc": "尿液中矿物质过饱和结晶形成的结石，可引起肾绞痛与血尿。",
+    "source_name": "MedlinePlus 健康主题：Kidney Stones",
+    "source_url": "https://medlineplus.gov/kidneystones.html"
+  },
+  {
+    "id": "DIS-034",
+    "type": "Disease",
+    "name_zh": "缺铁性贫血",
+    "name_en": "Iron Deficiency Anemia",
+    "aliases": [],
+    "desc": "体内铁缺乏导致血红蛋白合成减少的小细胞低色素性贫血。",
+    "source_name": "MedlinePlus 健康主题：Iron Deficiency Anemia",
+    "source_url": "https://medlineplus.gov/irondeficiencyanemia.html"
+  },
+  {
+    "id": "DIS-035",
+    "type": "Disease",
+    "name_zh": "湿疹",
+    "name_en": "Eczema",
+    "aliases": [
+      "特应性皮炎"
+    ],
+    "desc": "由多种内外因素引起的真皮浅层及表皮炎症，伴明显瘙痒、易反复。",
+    "source_name": "默沙东诊疗手册（家庭版）：湿疹",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-036",
+    "type": "Disease",
+    "name_zh": "荨麻疹",
+    "name_en": "Urticaria",
+    "aliases": [
+      "风疹块"
+    ],
+    "desc": "皮肤黏膜小血管扩张及渗透性增加引起的局限性水肿反应，表现为时起时消的风团。",
+    "source_name": "默沙东诊疗手册（家庭版）：荨麻疹",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-037",
+    "type": "Disease",
+    "name_zh": "结膜炎",
+    "name_en": "Conjunctivitis",
+    "aliases": [
+      "红眼病"
+    ],
+    "desc": "结膜发生的炎症，可分为细菌性、病毒性与过敏性等类型。",
+    "source_name": "默沙东诊疗手册（家庭版）：结膜炎",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-038",
+    "type": "Disease",
+    "name_zh": "中耳炎",
+    "name_en": "Otitis Media",
+    "aliases": [],
+    "desc": "中耳结构的炎症，儿童多见，常继发于上呼吸道感染。",
+    "source_name": "默沙东诊疗手册（家庭版）：中耳炎",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-039",
+    "type": "Disease",
+    "name_zh": "抑郁症",
+    "name_en": "Depression",
+    "aliases": [
+      "抑郁障碍"
+    ],
+    "desc": "以持续情绪低落、兴趣减退、精力下降为核心表现的常见精神障碍。",
+    "source_name": "默沙东诊疗手册（家庭版）：抑郁症",
+    "source_url": "https://www.msdmanuals.cn/home"
+  },
+  {
+    "id": "DIS-040",
+    "type": "Disease",
+    "name_zh": "广泛性焦虑障碍",
+    "name_en": "Generalized Anxiety Disorder",
+    "aliases": [
+      "焦虑症"
+    ],
+    "desc": "以持续性、难以控制的过度担忧和自主神经症状为特征的焦虑障碍。",
+    "source_name": "默沙东诊疗手册（家庭版）：广泛性焦虑障碍",
+    "source_url": "https://www.msdmanuals.cn/home"
+  }
+]

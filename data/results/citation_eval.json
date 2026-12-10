@@ -1,0 +1,23 @@
+{
+  "finished_at": "2026-12-10T17:22:52",
+  "started_at": "2026-12-10T17:21:47",
+  "elapsed_seconds": 64.1,
+  "model": "deepseek-chat",
+  "question_count": 45,
+  "ok_count": 45,
+  "mean_accuracy": 1.0,
+  "full_correct": 45,
+  "sentences": {
+    "total": 189,
+    "explicit": 80,
+    "inferred": 59,
+    "partial": 18,
+    "none": 32
+  },
+  "citations": {
+    "declared_ids": 142,
+    "invalid_ids": 0
+  },
+  "support_rate": 0.7354,
+  "coverage_rate": 0.8307
+}
