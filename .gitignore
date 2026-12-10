@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 环境变量与密钥（严禁提交）
+.env
+# 前端 .env 只包含页面标题、端口与代理配置，不含密钥，需要提交以保证可直接运行
+!frontend/.env
+
+# 运行日志
+logs/*
+!logs/.gitkeep
+
+# 健康评估的本地记录库（SQLite，含用户填写的评估内容，不入库）
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# 向量库持久化数据（由 .env 中 CHROMA_PATH 决定，实际位于 backend/data/chroma）
+**/data/chroma/
+
+# 前端构建产物与依赖
+node_modules/
+dist/
+
+# IDE 与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
