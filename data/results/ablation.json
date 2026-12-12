@@ -1,16 +1,16 @@
 {
-  "baseline_full_graphrag": 0.9889,
+  "baseline_full_graphrag": 0.9778,
   "conditions": [
     {
       "condition": "graphrag",
-      "label": "完整 GraphRAG（主实验）",
-      "source": "主实验",
-      "mean_score": 0.9889,
-      "full_correct": 44,
+      "label": "完整 GraphRAG",
+      "source": "消融实验",
+      "mean_score": 0.9778,
+      "full_correct": 43,
       "n": 45,
-      "full_rate": 0.9778,
-      "avg_graph_facts": 7.7,
-      "avg_latency_ms": 1824,
+      "full_rate": 0.9556,
+      "avg_graph_facts": 8.1,
+      "avg_latency_ms": 1137,
       "delta_vs_full_graphrag": 0.0
     },
     {
@@ -22,20 +22,20 @@
       "n": 45,
       "full_rate": 0.7333,
       "avg_graph_facts": 0.0,
-      "avg_latency_ms": 1030,
-      "delta_vs_full_graphrag": -0.2445
+      "avg_latency_ms": 1016,
+      "delta_vs_full_graphrag": -0.2334
     },
     {
       "condition": "rag",
-      "label": "普通 RAG（主实验）",
-      "source": "主实验",
-      "mean_score": 0.7333,
-      "full_correct": 32,
+      "label": "普通 RAG（基线）",
+      "source": "消融实验",
+      "mean_score": 0.7556,
+      "full_correct": 33,
       "n": 45,
-      "full_rate": 0.7111,
-      "avg_graph_facts": null,
-      "avg_latency_ms": 1821,
-      "delta_vs_full_graphrag": -0.2556
+      "full_rate": 0.7333,
+      "avg_graph_facts": 0.0,
+      "avg_latency_ms": 1161,
+      "delta_vs_full_graphrag": -0.2222
     },
     {
       "condition": "rag_alias",
@@ -46,8 +46,8 @@
       "n": 45,
       "full_rate": 0.7333,
       "avg_graph_facts": 0.0,
-      "avg_latency_ms": 937,
-      "delta_vs_full_graphrag": -0.2333
+      "avg_latency_ms": 1094,
+      "delta_vs_full_graphrag": -0.2222
     },
     {
       "condition": "graphrag_no_intent",
@@ -58,17 +58,29 @@
       "n": 45,
       "full_rate": 0.9778,
       "avg_graph_facts": 13.6,
-      "avg_latency_ms": 1191,
-      "delta_vs_full_graphrag": 0.0
+      "avg_latency_ms": 1149,
+      "delta_vs_full_graphrag": 0.0111
     }
   ],
   "manifest": {
-    "started_at": "2026-12-10T17:05:03",
-    "finished_at": "2026-12-10T17:07:26",
-    "elapsed_seconds": 142.2,
+    "started_at": "2026-12-12T19:12:02",
+    "finished_at": "2026-12-12T19:16:12",
+    "elapsed_seconds": 250.2,
     "test_set_version": "v1.0",
     "question_count": 45,
     "conditions": [
+      {
+        "id": "rag",
+        "label": "普通 RAG（基线）",
+        "method": "rag",
+        "flags": {}
+      },
+      {
+        "id": "graphrag",
+        "label": "完整 GraphRAG（基线）",
+        "method": "graphrag",
+        "flags": {}
+      },
       {
         "id": "graphrag_no_graph",
         "label": "GraphRAG 去图谱事实",
@@ -94,7 +106,7 @@
         }
       }
     ],
-    "calls": 135,
+    "calls": 225,
     "failed_calls": 0,
     "model": "deepseek-chat",
     "temperature": 0.2,

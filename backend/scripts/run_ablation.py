@@ -41,6 +41,18 @@ MANIFEST = RESULTS_DIR / "ablation_manifest.json"
 
 CONDITIONS = [
     {
+        "id": "rag",
+        "label": "普通 RAG（基线）",
+        "method": "rag",
+        "flags": {},
+    },
+    {
+        "id": "graphrag",
+        "label": "完整 GraphRAG（基线）",
+        "method": "graphrag",
+        "flags": {},
+    },
+    {
         "id": "graphrag_no_graph",
         "label": "GraphRAG 去图谱事实",
         "method": "graphrag",

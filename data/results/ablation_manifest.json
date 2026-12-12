@@ -1,10 +1,22 @@
 {
-  "started_at": "2026-12-10T17:05:03",
-  "finished_at": "2026-12-10T17:07:26",
-  "elapsed_seconds": 142.2,
+  "started_at": "2026-12-12T19:12:02",
+  "finished_at": "2026-12-12T19:16:12",
+  "elapsed_seconds": 250.2,
   "test_set_version": "v1.0",
   "question_count": 45,
   "conditions": [
+    {
+      "id": "rag",
+      "label": "普通 RAG（基线）",
+      "method": "rag",
+      "flags": {}
+    },
+    {
+      "id": "graphrag",
+      "label": "完整 GraphRAG（基线）",
+      "method": "graphrag",
+      "flags": {}
+    },
     {
       "id": "graphrag_no_graph",
       "label": "GraphRAG 去图谱事实",
@@ -30,7 +42,7 @@
       }
     }
   ],
-  "calls": 135,
+  "calls": 225,
   "failed_calls": 0,
   "model": "deepseek-chat",
   "temperature": 0.2,

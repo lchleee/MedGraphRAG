@@ -31,9 +31,9 @@ OUT_JSON = RESULTS / "ablation.json"
 OUT_MD = RESULTS / "ablation.md"
 
 CONDITION_ORDER = [
-    ("graphrag", "完整 GraphRAG（主实验）"),
+    ("graphrag", "完整 GraphRAG"),
     ("graphrag_no_graph", "GraphRAG 去图谱事实"),
-    ("rag", "普通 RAG（主实验）"),
+    ("rag", "普通 RAG（基线）"),
     ("rag_alias", "RAG + 别名扩展"),
     ("graphrag_no_intent", "GraphRAG 去意图过滤"),
 ]
@@ -94,55 +94,18 @@ def main() -> int:
     results = []
     baseline = None
     for key, label in CONDITION_ORDER:
-        if key in ("graphrag", "rag"):
-            m = main_metrics.get(key)
-            if not m:
-                continue
-            entry = {
-                "condition": key,
-                "label": label,
-                "source": "主实验",
-                "mean_score": m["accuracy"],
-                "full_correct": None,
-                "n": 45,
-                "full_rate": None,
-                "avg_graph_facts": None,
-                "avg_latency_ms": m["avgLatencyMs"],
-            }
-            if key == "graphrag":
-                baseline = m["accuracy"]
-                # 主实验的完全正确率从统计文件读取
-                stats = RESULTS / "statistics.json"
-                if stats.exists():
-                    for row in json.loads(stats.read_text(encoding="utf-8"))["accuracy_ci"]:
-                        if row["method"] == "graphrag":
-                            entry["full_correct"] = row["full_correct"]
-                            entry["full_rate"] = row["accuracy"]
-                # 完整 GraphRAG 的平均图谱事实数从主实验原始输出读取
-                main_raw = RESULTS / "raw_outputs.jsonl"
-                if main_raw.exists():
-                    counts = []
-                    for line in main_raw.read_text(encoding="utf-8").splitlines():
-                        if not line.strip():
-                            continue
-                        rec = json.loads(line)
-                        if rec["method"] == "graphrag":
-                            counts.append(sum(1 for e in rec.get("evidence", []) if e.get("type") == "graph"))
-                    if counts:
-                        entry["avg_graph_facts"] = round(sum(counts) / len(counts), 1)
-            if key == "rag":
-                stats = RESULTS / "statistics.json"
-                if stats.exists():
-                    for row in json.loads(stats.read_text(encoding="utf-8"))["accuracy_ci"]:
-                        if row["method"] == "rag":
-                            entry["full_correct"] = row["full_correct"]
-                            entry["full_rate"] = row["accuracy"]
-            results.append(entry)
-        else:
-            if key not in per_cond:
-                continue
-            s = summarize(key)
-            results.append({"condition": key, "label": label, "source": "消融实验", **s})
+        if key not in per_cond:
+            continue
+        s_dict = summarize(key)
+        entry = {
+            "condition": key,
+            "label": label,
+            "source": "消融实验",
+            **s_dict,
+        }
+        if key == "graphrag" and baseline is None:
+            baseline = s_dict["mean_score"]
+        results.append(entry)
 
     for entry in results:
         if baseline is not None and entry["mean_score"] is not None:
@@ -170,24 +133,44 @@ def main() -> int:
             f'{e.get("avg_graph_facts") if e.get("avg_graph_facts") is not None else "—"} | '
             f'{e.get("avg_latency_ms") or "—"} ms | {delta_text} |'
         )
+    by_key = {e["condition"]: e for e in results}
+    full = by_key.get("graphrag") or {}
+    no_graph = by_key.get("graphrag_no_graph") or {}
+    rag = by_key.get("rag") or {}
+    alias = by_key.get("rag_alias") or {}
+    no_intent = by_key.get("graphrag_no_intent") or {}
+    main_graphrag = (main_metrics.get("graphrag") or {}).get("accuracy")
+
+    def delta_pt(a, b):
+        if a is None or b is None:
+            return "—"
+        return f"{(a - b) * 100:+.1f} 个百分点"
+
     lines += [
         "",
         "> 平均得分为 0 / 0.5 / 1 的均值；完全正确率指 45 题中得满分 1 分的比例。",
-        "> 主实验的完全正确率取自 data/results/statistics.json；消融条件按同一评分规则重新判定。",
-        "> **耗时列仅在同一批次内可比**：主实验与消融实验分两次运行，模型服务响应波动较大，跨批次耗时不宜直接比较。",
-        "> 同一批次内（消融三组）：去图谱事实 1030 ms < RAG+别名 937 ms ≈ 纯文本；去意图过滤 1191 ms，"
-        "因平均引入 13.6 条图谱事实而更慢（1030 ms / 937 ms vs 1191 ms）。",
+        "> 五组条件在同一批次内运行（见 ablation_manifest.json），得分与耗时可直接比较。",
+    ]
+    if main_graphrag is not None and full.get("mean_score") is not None:
+        lines.append(
+            f"> 完整 GraphRAG 在主实验中为 {main_graphrag:.3f}，本批次为 {full['mean_score']:.3f}，"
+            f"同配置两次运行的差距为 {abs(full['mean_score'] - main_graphrag) * 100:.1f} 个百分点，"
+            "因此消融比较必须使用同批次基线。"
+        )
+    lines += [
         "",
         "## 结论",
         "",
-        "1. **图谱结构化事实是主要增益来源**：去掉后平均得分从 0.989 降到 0.744（约 −24.5 个百分点），"
-        "回落到普通 RAG 的水平（0.733），说明增益来自图谱事实本身，而非实体识别带来的检索改善。",
-        "2. **别名扩展只解决别名类问题**：RAG 加别名扩展后 0.733 → 0.756（+2.2 个百分点），"
-        "仅修复了 Q13（中风/脑卒中）这类表示不一致的问题；药品适应证、跨实体关系类问题因文本中"
-        "不存在相应陈述，扩展查询无法补救。",
-        "3. **意图过滤对准确率没有影响**：去掉后 0.989 → 0.989，但平均图谱事实数从 7.7 增到 13.6，"
-        "说明其价值在于控制上下文规模与证据可读性，而非提升准确率。这是一条否定性结论，"
-        "说明当前版本可以简化该组件。",
+        f"1. **图谱结构化事实是主要增益来源**：去掉后平均得分从 {full.get('mean_score', 0):.3f} 降到 "
+        f"{no_graph.get('mean_score', 0):.3f}（{delta_pt(no_graph.get('mean_score'), full.get('mean_score'))}），"
+        f"回落到普通 RAG（{rag.get('mean_score', 0):.3f}）附近，说明增益来自图谱事实本身，而非实体识别带来的检索改善。",
+        f"2. **别名扩展的效果不稳定**：本批次普通 RAG 与 RAG+别名扩展同为 {rag.get('mean_score', 0):.3f}"
+        f"（{delta_pt(alias.get('mean_score'), rag.get('mean_score'))}）；它修复了 Q13（中风/脑卒中），"
+        "却使 Q40 由满分变为整题拒答，两者抵消。",
+        f"3. **意图过滤没有实质影响**：去掉后 {full.get('mean_score', 0):.3f} → {no_intent.get('mean_score', 0):.3f}"
+        f"（{delta_pt(no_intent.get('mean_score'), full.get('mean_score'))}），与两次运行之间的波动相当；"
+        f"但平均图谱事实数从 {full.get('avg_graph_facts')} 增到 {no_intent.get('avg_graph_facts')}，"
+        "说明其价值在于控制上下文规模与证据可读性。",
         "",
     ]
     OUT_MD.write_text("\n".join(lines), encoding="utf-8")
