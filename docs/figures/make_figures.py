@@ -1,6 +1,8 @@
-"""生成论文插图（PNG，300 dpi 以内）。
+"""生成论文统计图（示意图由 diagrams.py + render_html.js 生成）。
 
-输出到 docs/figures/，供 build_paper.py 引用。
+输出到 docs/figures/。字号按“最终以 15cm 宽排入 A4”反推，
+正文标签不小于 10pt，避免排入论文后显得过小。
+
 运行：backend/.venv/Scripts/python.exe docs/figures/make_figures.py
 """
 
@@ -11,241 +13,89 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent.parent.parent
 OUT = Path(__file__).resolve().parent
+ROOT = OUT.parent.parent
 RESULTS = ROOT / "data" / "results"
 
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
-plt.rcParams["figure.dpi"] = 200
-plt.rcParams["savefig.dpi"] = 200
-plt.rcParams["savefig.bbox"] = "tight"
+plt.rcParams.update(
+    {
+        "font.size": 11,
+        "axes.labelsize": 11,
+        "xtick.labelsize": 10.5,
+        "ytick.labelsize": 10.5,
+        "legend.fontsize": 10.5,
+        "figure.dpi": 200,
+        "savefig.dpi": 200,
+        "savefig.bbox": "tight",
+        "savefig.pad_inches": 0.08,
+    }
+)
 
 TEAL = "#0e7c7b"
 BLUE = "#2f6fb3"
 AMBER = "#d98500"
-GREY = "#6b7280"
-LIGHT = "#eef2f5"
+GREY = "#94a3b8"
+RED = "#c0504d"
+LIGHT_BLUE = "#5b8fc9"
+LIGHT_GREEN = "#8fb8a8"
 
 
-def box(ax, x, y, w, h, text, fc=LIGHT, ec=TEAL, fs=10, weight="normal", tc="#111827"):
-    patch = FancyBboxPatch(
-        (x, y), w, h,
-        boxstyle="round,pad=0.012,rounding_size=0.018",
-        linewidth=1.1, edgecolor=ec, facecolor=fc,
-    )
-    ax.add_patch(patch)
-    ax.text(x + w / 2, y + h / 2, text, ha="center", va="center",
-            fontsize=fs, color=tc, weight=weight, linespacing=1.5)
-    return patch
-
-
-def arrow(ax, x1, y1, x2, y2, text="", fs=8.5, color=GREY, style="-|>"):
-    ax.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle=style,
-                                 mutation_scale=11, linewidth=1.0, color=color,
-                                 shrinkA=1, shrinkB=1))
-    if text:
-        ax.text((x1 + x2) / 2, (y1 + y2) / 2 + 0.012, text, ha="center", va="bottom",
-                fontsize=fs, color=color)
-
-
-def canvas(w=10, h=6):
-    fig, ax = plt.subplots(figsize=(w, h))
-    ax.set_xlim(0, 1)
-    ax.set_ylim(0, 1)
-    ax.axis("off")
-    return fig, ax
-
-
-# ---------------------------------------------------------------- 图3-1 架构
-def fig_architecture():
-    fig, ax = canvas(9.6, 6.4)
-    ax.text(0.012, 0.958, "展示层", ha="left", fontsize=10, color=GREY, weight="bold", bbox=dict(facecolor="white", edgecolor="none", pad=1.5))
-    box(ax, 0.06, 0.855, 0.27, 0.085, "医学问答页\n（三种方式 · 证据溯源）")
-    box(ax, 0.365, 0.855, 0.27, 0.085, "知识图谱页\n（概览 · 搜索 · 子图）")
-    box(ax, 0.67, 0.855, 0.27, 0.085, "实验对比页\n（指标表 · 柱状图）")
-    box(ax, 0.06, 0.745, 0.27, 0.075, "健康评估页\n（问卷 · 报告 · 历史）", fc="#e8f2f2")
-    box(ax, 0.365, 0.745, 0.575, 0.075, "Vue 3 + TypeScript + Element Plus + ECharts（前端单页应用）", fc="#e8f2f2")
-
-    ax.text(0.012, 0.700, "接口层（21 个 REST 接口）", ha="left", fontsize=9.5, color=GREY, bbox=dict(facecolor="white", edgecolor="none", pad=1.5))
-    box(ax, 0.06, 0.615, 0.19, 0.07, "问答接口\n/api/qa", fs=9)
-    box(ax, 0.275, 0.615, 0.19, 0.07, "图谱接口\n/api/graph", fs=9)
-    box(ax, 0.49, 0.615, 0.19, 0.07, "实验接口\n/api/evaluation", fs=9)
-    box(ax, 0.705, 0.615, 0.235, 0.07, "健康评估接口\n/api/health-assessment", fs=9)
-
-    ax.text(0.012, 0.570, "服务层", ha="left", fontsize=9.5, color=GREY, bbox=dict(facecolor="white", edgecolor="none", pad=1.5))
-    box(ax, 0.06, 0.485, 0.19, 0.075, "问答调度\nqa_service", fs=9)
-    box(ax, 0.275, 0.485, 0.19, 0.075, "实体匹配\nentity_matcher", fs=9)
-    box(ax, 0.49, 0.485, 0.19, 0.075, "证据对齐\ncitation_service", fs=9)
-    box(ax, 0.705, 0.485, 0.235, 0.075, "规则引擎 / 报告生成\nhealth_rule_engine · report", fs=9)
-    box(ax, 0.06, 0.395, 0.405, 0.07, "图谱查询 graph_service · 向量检索 retrieval_service", fs=9)
-    box(ax, 0.49, 0.395, 0.45, 0.07, "大模型调用 llm_client（OpenAI 兼容接口）", fs=9)
-
-    ax.text(0.012, 0.350, "数据层", ha="left", fontsize=9.5, color=GREY, bbox=dict(facecolor="white", edgecolor="none", pad=1.5))
-    box(ax, 0.06, 0.245, 0.21, 0.08, "Neo4j\n233 实体 / 404 关系", fs=9)
-    box(ax, 0.29, 0.245, 0.21, 0.08, "ChromaDB\n160 条文本向量", fs=9)
-    box(ax, 0.52, 0.245, 0.21, 0.08, "SQLite\n会话 / 报告 / 规则快照", fs=9)
-    box(ax, 0.75, 0.245, 0.19, 0.08, "配置文件\n问卷 · 规则 · .env", fs=9)
-    ax.text(0.5, 0.13, "外部服务：DeepSeek（deepseek-chat）· 本地嵌入模型 bge-small-zh-v1.5",
-            ha="center", fontsize=8.5, color=GREY)
-    ax.set_ylim(0.06, 1.0)
-
-    for x in (0.155, 0.37, 0.585, 0.82):
-        arrow(ax, x, 0.745, x, 0.688)
-        arrow(ax, x, 0.615, x, 0.562)
-    arrow(ax, 0.155, 0.485, 0.155, 0.467)
-    arrow(ax, 0.5, 0.395, 0.5, 0.327)
-    arrow(ax, 0.155, 0.395, 0.265, 0.327)
-    arrow(ax, 0.59, 0.395, 0.4, 0.327)
-    fig.savefig(OUT / "fig3-1-architecture.png", facecolor="white")
-    plt.close(fig)
-
-
-# ------------------------------------------------------------ 图3-2 数据流水线
-def fig_pipeline():
-    fig, ax = canvas(10, 3.6)
-    y, h = 0.56, 0.22
-    steps = [
-        ("种子数据\nseed_data.py", 0.02, 0.19),
-        ("规范化\n实体/关系/片段/别名", 0.235, 0.2),
-        ("结构校验\n唯一性 · 方向 · 引用", 0.45, 0.19),
-        ("图谱导入\nimport_to_neo4j", 0.665, 0.16),
-        ("向量化\nbuild_vector_store", 0.84, 0.15),
-    ]
-    for text, x, w in steps:
-        box(ax, x, y, w, h, text, fs=9)
-    for x1, x2 in [(0.212, 0.233), (0.437, 0.448), (0.642, 0.663), (0.827, 0.838)]:
-        arrow(ax, x1, y + h / 2, x2, y + h / 2)
-    box(ax, 0.665, 0.18, 0.16, 0.16, "Neo4j\n知识图谱", fc="#e8f2f2", fs=9)
-    box(ax, 0.84, 0.18, 0.15, 0.16, "ChromaDB\n向量库", fc="#e8f2f2", fs=9)
-    arrow(ax, 0.745, y, 0.745, 0.345)
-    arrow(ax, 0.915, y, 0.915, 0.345)
-    ax.text(0.5, 0.9, "同一份规范化数据同时作为图谱与向量库的输入，构建脚本可重复执行（重建式导入）",
-            ha="center", fontsize=9, color=GREY)
-    fig.savefig(OUT / "fig3-2-pipeline.png", facecolor="white")
-    plt.close(fig)
-
-
-# -------------------------------------------------------------- 图3-3 图谱模式
-def fig_schema():
-    fig, ax = canvas(8.4, 5.2)
-    box(ax, 0.36, 0.62, 0.28, 0.13, "疾病 Disease\n40 个", fc="#fde8e8", ec="#c0504d", fs=10)
-    box(ax, 0.03, 0.30, 0.24, 0.13, "症状 Symptom\n88 个", fc="#fdf3e0", ec="#d98500", fs=10)
-    box(ax, 0.705, 0.30, 0.24, 0.13, "药品 Drug\n60 个", fc="#e6eef8", ec=BLUE, fs=10)
-    box(ax, 0.36, 0.06, 0.28, 0.13, "检查 Examination\n45 个", fc="#e6f4ea", ec="#2e7d32", fs=10)
-    arrow(ax, 0.42, 0.62, 0.3, 0.43, "HAS_SYMPTOM", fs=9, color="#d98500")
-    arrow(ax, 0.58, 0.62, 0.7, 0.43, "INDICATED_FOR\n（药品→疾病）", fs=8.5, color=BLUE)
-    arrow(ax, 0.5, 0.62, 0.5, 0.19, "REQUIRES_TEST", fs=9, color="#2e7d32")
-    ax.add_patch(FancyArrowPatch((0.36, 0.685), (0.64, 0.685), connectionstyle="arc3,rad=-0.55",
-                                 arrowstyle="-|>", mutation_scale=11, linewidth=1.0, color="#c0504d"))
-    ax.text(0.5, 0.79, "HAS_COMPLICATION（疾病→疾病）", ha="center", fontsize=8.8, color="#c0504d")
-    ax.text(0.5, 0.965, "图谱采用单标签 :Entity + type 属性建模，关系统一为 :RELATES + type 属性",
-            ha="center", fontsize=9, color=GREY)
-    fig.savefig(OUT / "fig3-3-schema.png", facecolor="white")
-    plt.close(fig)
-
-
-# ---------------------------------------------------------------- 图4-1 问答链路
-def fig_qa_flow():
-    fig, ax = canvas(9.2, 6.4)
-    box(ax, 0.30, 0.86, 0.4, 0.09, "用户问题（自然语言）", fs=10)
-    box(ax, 0.30, 0.72, 0.4, 0.09, "实体识别（别名词典 271 条）\n意图分析（关键词 → 关系类型）", fs=9)
-    box(ax, 0.04, 0.52, 0.42, 0.12, "图谱检索\n取实体邻居，按意图过滤关系", fs=9)
-    box(ax, 0.54, 0.52, 0.42, 0.12, "文本检索\nChromaDB 余弦相似度 top-k", fs=9)
-    box(ax, 0.24, 0.36, 0.52, 0.09, "证据编号与融合（图谱k / 证据k）", fs=9.5)
-    box(ax, 0.24, 0.22, 0.52, 0.09, "提示词组装（仅依据证据回答 · 逐句标注）", fs=9)
-    box(ax, 0.30, 0.08, 0.4, 0.08, "大语言模型生成回答", fs=10)
-    box(ax, 0.76, 0.22, 0.2, 0.12, "句子级证据对齐\n四档判定", fs=9, fc="#e8f2f2")
-
-    arrow(ax, 0.5, 0.86, 0.5, 0.815)
-    arrow(ax, 0.5, 0.72, 0.5, 0.645)
-    arrow(ax, 0.42, 0.645, 0.25, 0.645)
-    arrow(ax, 0.58, 0.645, 0.75, 0.645)
-    arrow(ax, 0.25, 0.52, 0.4, 0.455)
-    arrow(ax, 0.75, 0.52, 0.6, 0.455)
-    arrow(ax, 0.5, 0.36, 0.5, 0.315)
-    arrow(ax, 0.5, 0.22, 0.5, 0.165)
-    arrow(ax, 0.7, 0.125, 0.86, 0.215, "回答 + 证据编号")
-    fig.savefig(OUT / "fig4-1-qa-flow.png", facecolor="white")
-    plt.close(fig)
-
-
-# ------------------------------------------------------------ 图4-2 健康评估流程
-def fig_health_flow():
-    fig, ax = canvas(9.6, 3.8)
-    box(ax, 0.02, 0.55, 0.18, 0.2, "建立会话\nCookie", fs=9)
-    box(ax, 0.23, 0.55, 0.19, 0.2, "问卷作答\n配置驱动", fs=9)
-    box(ax, 0.45, 0.55, 0.19, 0.2, "规则引擎\n计分 · 分级 · 红旗", fs=9)
-    box(ax, 0.67, 0.55, 0.15, 0.2, "证据组织\n图谱 + 文本", fs=9)
-    box(ax, 0.85, 0.55, 0.13, 0.2, "报告生成\nLLM / 降级", fs=9)
-    box(ax, 0.45, 0.15, 0.19, 0.18, "规则快照\n版本可追溯", fs=9, fc="#e8f2f2")
-    box(ax, 0.67, 0.15, 0.31, 0.18, "存档与历史（SQLite）\n评估记录 · 报告 · 风险等级", fs=9, fc="#e8f2f2")
-    for x1, x2 in [(0.20, 0.225), (0.42, 0.445), (0.64, 0.665), (0.82, 0.845)]:
-        arrow(ax, x1, 0.65, x2, 0.65)
-    arrow(ax, 0.545, 0.55, 0.545, 0.335)
-    arrow(ax, 0.915, 0.55, 0.915, 0.335)
-    arrow(ax, 0.64, 0.24, 0.665, 0.24, "只读引用", fs=8.5)
-    ax.text(0.5, 0.9, "模型不可用时降级：仍返回规则引擎的确定性与分级结果，仅报告文字改为模板生成",
-            ha="center", fontsize=9, color=GREY)
-    fig.savefig(OUT / "fig4-2-health-flow.png", facecolor="white")
-    plt.close(fig)
-
-
-# ---------------------------------------------------------------- 图5-1 主结果
 def fig_main_results():
     metrics = json.loads((RESULTS / "metrics.json").read_text(encoding="utf-8"))["metrics"]
-    labels = [m["label"] for m in metrics]
     keys = ["accuracy", "faithfulness", "citationAccuracy", "refusalRate"]
     names = ["回答准确率", "忠实度", "引用准确率", "拒答合理率"]
-    colors = ["#94a3b8", "#2f6fb3", "#0e7c7b"]
-    fig, ax = plt.subplots(figsize=(8.2, 4.2))
+    colors = [GREY, BLUE, TEAL]
+
+    fig, ax = plt.subplots(figsize=(8.8, 4.9))
     n = len(keys)
-    width = 0.8 / len(metrics)
+    width = 0.78 / len(metrics)
     for i, m in enumerate(metrics):
         vals = [(m.get(k) * 100 if m.get(k) is not None else 0) for k in keys]
-        xs = [j + i * width - 0.4 + width / 2 for j in range(n)]
-        bars = ax.bar(xs, vals, width * 0.92, label=m["label"], color=colors[i], edgecolor="white")
+        xs = [j + i * width - 0.39 + width / 2 for j in range(n)]
+        bars = ax.bar(xs, vals, width * 0.9, label=m["label"], color=colors[i], edgecolor="white")
         for bar, raw in zip(bars, [m.get(k) for k in keys]):
             if raw is None:
                 bar.set_hatch("//")
                 bar.set_facecolor("white")
-                ax.text(bar.get_x() + bar.get_width() / 2, 2, "N/A", ha="center", fontsize=7, color=GREY)
+                ax.text(bar.get_x() + bar.get_width() / 2, 3, "N/A", ha="center",
+                        fontsize=9, color="#6b7280")
             else:
-                ax.text(bar.get_x() + bar.get_width() / 2, raw * 100 + 1.5, f"{raw * 100:.1f}",
-                        ha="center", fontsize=7.5, color="#111827")
+                ax.text(bar.get_x() + bar.get_width() / 2, raw * 100 + 2, f"{raw * 100:.1f}",
+                        ha="center", fontsize=9.5, color="#111827")
     ax.set_xticks(range(n))
     ax.set_xticklabels(names)
     ax.set_ylabel("百分比 / %")
-    ax.set_ylim(0, 112)
+    ax.set_ylim(0, 114)
     ax.spines[["top", "right"]].set_visible(False)
     ax.grid(axis="y", linestyle=":", color="#d5dbe1")
     ax.set_axisbelow(True)
-    ax.legend(frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.12))
+    ax.legend(frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.13))
     fig.tight_layout()
     fig.savefig(OUT / "fig5-1-main-results.png", facecolor="white")
     plt.close(fig)
 
 
-# ---------------------------------------------------------------- 图5-2 消融
 def fig_ablation():
     data = json.loads((RESULTS / "ablation.json").read_text(encoding="utf-8"))["conditions"]
     labels = ["完整\nGraphRAG", "去图谱\n事实", "普通\nRAG", "RAG+\n别名扩展", "去意图\n过滤"]
     order = ["graphrag", "graphrag_no_graph", "rag", "rag_alias", "graphrag_no_intent"]
     values = {c["condition"]: c["mean_score"] for c in data}
     vals = [values[k] for k in order]
-    colors = [TEAL, "#c0504d", BLUE, "#5b8fc9", "#8fb8a8"]
-    fig, ax = plt.subplots(figsize=(7.6, 4.0))
-    bars = ax.bar(labels, vals, color=colors, width=0.62, edgecolor="white")
+    colors = [TEAL, RED, BLUE, LIGHT_BLUE, LIGHT_GREEN]
+
+    fig, ax = plt.subplots(figsize=(8.4, 4.7))
+    bars = ax.bar(labels, vals, color=colors, width=0.58, edgecolor="white")
+    base = values["graphrag"]
     for bar, v, key in zip(bars, vals, order):
-        ax.text(bar.get_x() + bar.get_width() / 2, v + 0.012, f"{v:.3f}", ha="center", fontsize=8.5)
-        if key not in ("graphrag",):
-            delta = (v - values["graphrag"]) * 100
-            ax.text(bar.get_x() + bar.get_width() / 2, v / 2, f"{delta:+.1f}\npt", ha="center",
-                    va="center", fontsize=8, color="white", weight="bold")
-    ax.set_ylim(0, 1.12)
-    ax.set_ylabel("平均得分（0/0.5/1 均值）")
+        ax.text(bar.get_x() + bar.get_width() / 2, v + 0.02, f"{v:.3f}", ha="center", fontsize=10.5)
+        if key != "graphrag":
+            ax.text(bar.get_x() + bar.get_width() / 2, v / 2, f"{(v - base) * 100:+.1f} pt",
+                    ha="center", va="center", fontsize=10, color="white", weight="bold")
+    ax.set_ylim(0, 1.16)
+    ax.set_ylabel("平均得分（0 / 0.5 / 1 的均值）")
     ax.spines[["top", "right"]].set_visible(False)
     ax.grid(axis="y", linestyle=":", color="#d5dbe1")
     ax.set_axisbelow(True)
@@ -254,45 +104,36 @@ def fig_ablation():
     plt.close(fig)
 
 
-# ------------------------------------------------------ 图5-3 句子支持分布
 def fig_citation_dist():
     data = json.loads((RESULTS / "citation_eval.json").read_text(encoding="utf-8"))
     s = data["sentences"]
     total = s["total"]
     parts = [
-        ("模型逐句标注", s["explicit"], "#0e7c7b"),
-        ("字面高重合", s["inferred"], "#5b8fc9"),
-        ("部分重合", s["partial"], "#d98500"),
+        ("模型逐句标注", s["explicit"], TEAL),
+        ("字面高重合", s["inferred"], LIGHT_BLUE),
+        ("部分重合", s["partial"], AMBER),
         ("无直接依据", s["none"], "#c9d1d9"),
     ]
-    fig, ax = plt.subplots(figsize=(8.0, 1.9))
+    fig, ax = plt.subplots(figsize=(8.8, 2.5))
     left = 0
     for name, count, color in parts:
-        ax.barh([0], [count], left=left, color=color, edgecolor="white", height=0.55, label=name)
+        ax.barh([0], [count], left=left, color=color, edgecolor="white", height=0.52, label=name)
         pct = count / total * 100
-        ax.text(left + count / 2, 0, f"{count}\n{pct:.1f}%", ha="center", va="center",
-                fontsize=8, color="white" if color != "#c9d1d9" else "#333")
+        ax.text(left + count / 2, 0, f"{count}\n{pct:.1f}%", ha="center", va="center", fontsize=9.5,
+                color="white" if color != "#c9d1d9" else "#374151")
         left += count
     ax.set_xlim(0, total)
     ax.set_yticks([])
     ax.set_xlabel(f"句子数（共 {total} 句）")
     ax.spines[["top", "right", "left"]].set_visible(False)
-    ax.legend(frameon=False, ncol=4, loc="upper center", bbox_to_anchor=(0.5, 1.45))
+    ax.legend(frameon=False, ncol=4, loc="upper center", bbox_to_anchor=(0.5, 1.42))
     fig.tight_layout()
     fig.savefig(OUT / "fig5-3-citation.png", facecolor="white")
     plt.close(fig)
 
 
 if __name__ == "__main__":
-    OUT.mkdir(parents=True, exist_ok=True)
-    fig_architecture()
-    fig_pipeline()
-    fig_schema()
-    fig_qa_flow()
-    fig_health_flow()
     fig_main_results()
     fig_ablation()
     fig_citation_dist()
-    print("figures written to", OUT)
-    for p in sorted(OUT.glob("*.png")):
-        print(f"  {p.name}  {p.stat().st_size / 1024:.0f} KB")
+    print("charts written to", OUT)

@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #ffffff; font-family: "Microsoft YaHei", "SimHei", sans-serif;
+       color: #111827; -webkit-font-smoothing: antialiased; }
+.stage { width: 1400px; padding: 34px 40px; }
+.layer { display: flex; align-items: center; gap: 26px; border: 2px solid #0e7c7b;
+         border-radius: 14px; background: #eef5f5; padding: 18px 24px; }
+.layer .name { flex: none; width: 128px; font-size: 24px; font-weight: 700; color: #0e7c7b; }
+.layer .items { font-size: 25px; line-height: 1.5; }
+.layer .items .s { font-size: 21px; color: #4b5563; }
+.down { width: 3px; height: 34px; background: #9aa5b1; margin: 4px auto 8px; position: relative; }
+.down::after { content: ""; position: absolute; left: -7px; bottom: -10px; width: 0; height: 0;
+               border: 8px solid transparent; border-top: 13px solid #9aa5b1; }
+.flow { display: flex; align-items: center; }
+.step { flex: 1; border: 2px solid #0e7c7b; border-radius: 14px; background: #eef5f5;
+        padding: 18px 14px; text-align: center; }
+.step .t { font-size: 24px; font-weight: 700; }
+.step .s { font-size: 20px; color: #4b5563; margin-top: 8px; line-height: 1.4; }
+.to { flex: none; width: 52px; text-align: center; font-size: 34px; color: #9aa5b1; }
+.row { display: flex; gap: 40px; align-items: flex-start; }
+.col { flex: 1; }
+.node { border: 2px solid #0e7c7b; border-radius: 14px; background: #eef5f5;
+        padding: 18px 22px; text-align: center; font-size: 25px; line-height: 1.45; }
+.node .t { font-weight: 700; }
+.node .s { font-size: 21px; color: #4b5563; margin-top: 6px; }
+.caption { font-size: 21px; color: #4b5563; text-align: center; margin-top: 10px; }
+.vertical { display: flex; flex-direction: column; align-items: stretch; }
+.vdown { width: 3px; height: 30px; background: #9aa5b1; margin: 0 auto; position: relative; }
+.vdown::after { content: ""; position: absolute; left: -7px; bottom: -10px; width: 0; height: 0;
+                border: 8px solid transparent; border-top: 13px solid #9aa5b1; }
+</style></head><body><div class="stage"><div class="flow"><div class="step"><div class="t">种子数据</div><div class="s">seed_data.py</div></div><div class="to">→</div><div class="step"><div class="t">规范化</div><div class="s">实体 / 关系 / 片段 / 别名</div></div><div class="to">→</div><div class="step"><div class="t">结构校验</div><div class="s">唯一性 · 关系方向 · 引用</div></div><div class="to">→</div><div class="step"><div class="t">图谱导入</div><div class="s">import_to_neo4j.py</div></div><div class="to">→</div><div class="step"><div class="t">向量化</div><div class="s">build_vector_store.py</div></div></div><div style="display:flex;gap:40px;margin-top:26px;justify-content:center"><div class="node" style="flex:0 0 420px">Neo4j 知识图谱</div><div class="node" style="flex:0 0 420px">ChromaDB 向量库</div></div></div></body></html>

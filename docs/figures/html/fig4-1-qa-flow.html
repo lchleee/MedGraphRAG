@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #ffffff; font-family: "Microsoft YaHei", "SimHei", sans-serif;
+       color: #111827; -webkit-font-smoothing: antialiased; }
+.stage { width: 1400px; padding: 34px 40px; }
+.layer { display: flex; align-items: center; gap: 26px; border: 2px solid #0e7c7b;
+         border-radius: 14px; background: #eef5f5; padding: 18px 24px; }
+.layer .name { flex: none; width: 128px; font-size: 24px; font-weight: 700; color: #0e7c7b; }
+.layer .items { font-size: 25px; line-height: 1.5; }
+.layer .items .s { font-size: 21px; color: #4b5563; }
+.down { width: 3px; height: 34px; background: #9aa5b1; margin: 4px auto 8px; position: relative; }
+.down::after { content: ""; position: absolute; left: -7px; bottom: -10px; width: 0; height: 0;
+               border: 8px solid transparent; border-top: 13px solid #9aa5b1; }
+.flow { display: flex; align-items: center; }
+.step { flex: 1; border: 2px solid #0e7c7b; border-radius: 14px; background: #eef5f5;
+        padding: 18px 14px; text-align: center; }
+.step .t { font-size: 24px; font-weight: 700; }
+.step .s { font-size: 20px; color: #4b5563; margin-top: 8px; line-height: 1.4; }
+.to { flex: none; width: 52px; text-align: center; font-size: 34px; color: #9aa5b1; }
+.row { display: flex; gap: 40px; align-items: flex-start; }
+.col { flex: 1; }
+.node { border: 2px solid #0e7c7b; border-radius: 14px; background: #eef5f5;
+        padding: 18px 22px; text-align: center; font-size: 25px; line-height: 1.45; }
+.node .t { font-weight: 700; }
+.node .s { font-size: 21px; color: #4b5563; margin-top: 6px; }
+.caption { font-size: 21px; color: #4b5563; text-align: center; margin-top: 10px; }
+.vertical { display: flex; flex-direction: column; align-items: stretch; }
+.vdown { width: 3px; height: 30px; background: #9aa5b1; margin: 0 auto; position: relative; }
+.vdown::after { content: ""; position: absolute; left: -7px; bottom: -10px; width: 0; height: 0;
+                border: 8px solid transparent; border-top: 13px solid #9aa5b1; }
+</style></head><body><div class="stage">
+<div class="vertical">
+  <div class="node"><div class="t">用户问题</div></div>
+  <div class="vdown"></div>
+  <div class="node"><div class="t">实体识别与意图分析</div>
+    <div class="s">别名词典 271 条 · 关键词判断关系类型</div></div>
+  <div class="vdown"></div>
+  <div class="row">
+    <div class="col node"><div class="t">图谱检索</div>
+      <div class="s">取实体邻居，按意图过滤</div></div>
+    <div class="col node"><div class="t">文本检索</div>
+      <div class="s">ChromaDB 余弦相似度 top-k</div></div>
+  </div>
+  <div class="vdown"></div>
+  <div class="node"><div class="t">证据编号与融合</div>
+    <div class="s">图谱事实记为 图谱k，文本片段记为 证据k</div></div>
+  <div class="vdown"></div>
+  <div class="node"><div class="t">提示词组装</div>
+    <div class="s">仅依据证据回答 · 逐句标注引用编号</div></div>
+  <div class="vdown"></div>
+  <div class="node"><div class="t">大语言模型生成回答</div></div>
+  <div class="vdown"></div>
+  <div class="node" style="border-color:#0e7c7b;background:#dff0f0">
+    <div class="t">句子级证据对齐</div>
+    <div class="s">模型标注 / 字面高重合 / 部分重合 / 无直接依据</div></div>
+</div>
+</div></body></html>

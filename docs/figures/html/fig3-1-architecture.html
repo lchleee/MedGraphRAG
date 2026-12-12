@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #ffffff; font-family: "Microsoft YaHei", "SimHei", sans-serif;
+       color: #111827; -webkit-font-smoothing: antialiased; }
+.stage { width: 1400px; padding: 34px 40px; }
+.layer { display: flex; align-items: center; gap: 26px; border: 2px solid #0e7c7b;
+         border-radius: 14px; background: #eef5f5; padding: 18px 24px; }
+.layer .name { flex: none; width: 128px; font-size: 24px; font-weight: 700; color: #0e7c7b; }
+.layer .items { font-size: 25px; line-height: 1.5; }
+.layer .items .s { font-size: 21px; color: #4b5563; }
+.down { width: 3px; height: 34px; background: #9aa5b1; margin: 4px auto 8px; position: relative; }
+.down::after { content: ""; position: absolute; left: -7px; bottom: -10px; width: 0; height: 0;
+               border: 8px solid transparent; border-top: 13px solid #9aa5b1; }
+.flow { display: flex; align-items: center; }
+.step { flex: 1; border: 2px solid #0e7c7b; border-radius: 14px; background: #eef5f5;
+        padding: 18px 14px; text-align: center; }
+.step .t { font-size: 24px; font-weight: 700; }
+.step .s { font-size: 20px; color: #4b5563; margin-top: 8px; line-height: 1.4; }
+.to { flex: none; width: 52px; text-align: center; font-size: 34px; color: #9aa5b1; }
+.row { display: flex; gap: 40px; align-items: flex-start; }
+.col { flex: 1; }
+.node { border: 2px solid #0e7c7b; border-radius: 14px; background: #eef5f5;
+        padding: 18px 22px; text-align: center; font-size: 25px; line-height: 1.45; }
+.node .t { font-weight: 700; }
+.node .s { font-size: 21px; color: #4b5563; margin-top: 6px; }
+.caption { font-size: 21px; color: #4b5563; text-align: center; margin-top: 10px; }
+.vertical { display: flex; flex-direction: column; align-items: stretch; }
+.vdown { width: 3px; height: 30px; background: #9aa5b1; margin: 0 auto; position: relative; }
+.vdown::after { content: ""; position: absolute; left: -7px; bottom: -10px; width: 0; height: 0;
+                border: 8px solid transparent; border-top: 13px solid #9aa5b1; }
+.down { margin: 4px auto 10px; }</style></head><body><div class="stage"><div class="layer"><div class="name">展示层</div><div class="items">医学问答 · 知识图谱 · 实验对比 · 健康评估<div class="s">Vue 3 + TypeScript + Element Plus + ECharts</div></div></div><div class="down"></div><div class="layer"><div class="name">接口层</div><div class="items">21 个 REST 接口<div class="s">/api/qa · /api/graph · /api/evaluation · /api/health-assessment</div></div></div><div class="down"></div><div class="layer"><div class="name">服务层</div><div class="items">问答调度 · 实体匹配 · 证据对齐 · 图谱查询 · 向量检索 · 规则引擎 · 报告生成</div></div><div class="down"></div><div class="layer"><div class="name">数据层</div><div class="items">Neo4j（233 实体 / 404 关系） · ChromaDB（160 条片段） · SQLite（会话与报告） · 配置文件</div></div><div class="down"></div><div class="layer"><div class="name">外部服务</div><div class="items">DeepSeek deepseek-chat · 本地嵌入模型 bge-small-zh-v1.5</div></div></div></body></html>

@@ -343,7 +343,7 @@ def add_figure(doc, caption: str, image_path: Path):
 
     with Image.open(image_path) as im:
         ratio = im.height / im.width
-    width_cm = 12.6 if ratio > 0.55 else 14.2
+    width_cm = 12.8 if ratio > 0.78 else 14.2
 
     p = doc.add_paragraph()
     p.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
