@@ -1,0 +1,135 @@
+{
+  "B01": {
+    "project": "gerd",
+    "rule_level": "high",
+    "rule_label": "高",
+    "rule_score": 12,
+    "llm_level": "moderate",
+    "options": [
+      "低",
+      "中",
+      "高"
+    ],
+    "source_index": 13
+  },
+  "B02": {
+    "project": "insomnia",
+    "rule_level": "very_high",
+    "rule_label": "重",
+    "rule_score": 22,
+    "llm_level": "high",
+    "options": [
+      "低",
+      "中",
+      "较重",
+      "重"
+    ],
+    "source_index": 7
+  },
+  "B03": {
+    "project": "migraine",
+    "rule_level": "moderate",
+    "rule_label": "中",
+    "rule_score": 4,
+    "llm_level": "low",
+    "options": [
+      "低",
+      "中",
+      "高"
+    ],
+    "source_index": 16
+  },
+  "B04": {
+    "project": "migraine",
+    "rule_level": "low",
+    "rule_label": "低",
+    "rule_score": 3,
+    "llm_level": "low",
+    "options": [
+      "低",
+      "中",
+      "高"
+    ],
+    "source_index": 15
+  },
+  "B05": {
+    "project": "gerd",
+    "rule_level": "low",
+    "rule_label": "低",
+    "rule_score": 5,
+    "llm_level": "moderate",
+    "options": [
+      "低",
+      "中",
+      "高"
+    ],
+    "source_index": 9
+  },
+  "B06": {
+    "project": "insomnia",
+    "rule_level": "moderate",
+    "rule_label": "中",
+    "rule_score": 8,
+    "llm_level": "low",
+    "options": [
+      "低",
+      "中",
+      "较重",
+      "重"
+    ],
+    "source_index": 3
+  },
+  "B07": {
+    "project": "insomnia",
+    "rule_level": "low",
+    "rule_label": "低",
+    "rule_score": 3,
+    "llm_level": "low",
+    "options": [
+      "低",
+      "中",
+      "较重",
+      "重"
+    ],
+    "source_index": 1
+  },
+  "B08": {
+    "project": "migraine",
+    "rule_level": "high",
+    "rule_label": "高",
+    "rule_score": 8,
+    "llm_level": "low",
+    "options": [
+      "低",
+      "中",
+      "高"
+    ],
+    "source_index": 18
+  },
+  "B09": {
+    "project": "migraine",
+    "rule_level": "high",
+    "rule_label": "高",
+    "rule_score": 11,
+    "llm_level": "moderate",
+    "options": [
+      "低",
+      "中",
+      "高"
+    ],
+    "source_index": 19
+  },
+  "B10": {
+    "project": "gerd",
+    "rule_level": "moderate",
+    "rule_label": "中",
+    "rule_score": 8,
+    "llm_level": "moderate",
+    "options": [
+      "低",
+      "中",
+      "高"
+    ],
+    "source_index": 11
+  }
+}

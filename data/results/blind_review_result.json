@@ -1,0 +1,121 @@
+{
+  "experiment": {
+    "cases": 10,
+    "rater": "独立模型实例（盲评，非人类）",
+    "design": "10 个案例取自 5.7 的 20 例，隐藏规则与模型结论；等级选项按项目给出"
+  },
+  "agreement": {
+    "rater_vs_rule_exact": 8,
+    "rater_vs_rule_exact_rate": 0.8,
+    "rater_vs_rule_adjacent": 10,
+    "rater_vs_rule_adjacent_rate": 1.0,
+    "rater_vs_llm_exact": 4,
+    "rater_vs_llm_exact_rate": 0.4,
+    "cohen_kappa_collapsed3": 0.7015,
+    "weighted_kappa_ordinal": 0.7826
+  },
+  "rule_vs_llm_on_same_cases": {
+    "exact": 3,
+    "n": 10
+  },
+  "disagreements_with_rule": [
+    {
+      "case_id": "B03",
+      "project": "migraine",
+      "rule_level": "中",
+      "rater_level": "低",
+      "llm_level": "低",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B08",
+      "project": "migraine",
+      "rule_level": "高",
+      "rater_level": "中",
+      "llm_level": "低",
+      "rater_note": "model-rater(deepseek)"
+    }
+  ],
+  "records": [
+    {
+      "case_id": "B01",
+      "project": "gerd",
+      "rule_level": "高",
+      "rater_level": "高",
+      "llm_level": "中",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B02",
+      "project": "insomnia",
+      "rule_level": "重",
+      "rater_level": "重",
+      "llm_level": "较重",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B03",
+      "project": "migraine",
+      "rule_level": "中",
+      "rater_level": "低",
+      "llm_level": "低",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B04",
+      "project": "migraine",
+      "rule_level": "低",
+      "rater_level": "低",
+      "llm_level": "低",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B05",
+      "project": "gerd",
+      "rule_level": "低",
+      "rater_level": "低",
+      "llm_level": "中",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B06",
+      "project": "insomnia",
+      "rule_level": "中",
+      "rater_level": "中",
+      "llm_level": "低",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B07",
+      "project": "insomnia",
+      "rule_level": "低",
+      "rater_level": "低",
+      "llm_level": "低",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B08",
+      "project": "migraine",
+      "rule_level": "高",
+      "rater_level": "中",
+      "llm_level": "低",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B09",
+      "project": "migraine",
+      "rule_level": "高",
+      "rater_level": "高",
+      "llm_level": "中",
+      "rater_note": "model-rater(deepseek)"
+    },
+    {
+      "case_id": "B10",
+      "project": "gerd",
+      "rule_level": "中",
+      "rater_level": "中",
+      "llm_level": "中",
+      "rater_note": "model-rater(deepseek)"
+    }
+  ]
+}
