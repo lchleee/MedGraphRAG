@@ -162,6 +162,10 @@ GraphRAG 相对 RAG 的 12 个不一致全部落在 GraphRAG 一侧（p = 0.0005
 
 第六，健康评估的分级没有专家标注作为金标准。5.7 的对比只能说明规则与模型“是否一致”，不能说明“谁更正确”；规则的阈值本身来自公开资料与经验设定，未经临床验证。
 
+第七，图谱未对齐 UMLS 等标准术语体系，实体与别名均为项目自建，跨库复用时需要重新映射。
+
+第八，系统只做单跳邻居检索，多跳与约束型问题更多依赖关系密度而非推理，复杂知识图谱问答场景下的表现尚未验证[11]。
+
 ## 5.10 本章小结
 
 本章通过对照、消融、配对检验、引用与分级一致性实验完成了评估：图谱事实是主要增益来源；RAG 的主要失败是错误拒答；LLM 直答准确但缺乏证据约束；逐句对齐可在不退化的前提下让引用可核对；分级一致性支持把分级权留在规则侧。
@@ -180,29 +184,37 @@ GraphRAG 相对 RAG 的 12 个不一致全部落在 GraphRAG 一侧（p = 0.0005
 
 # 参考文献
 
-[1] LEWIS P, PEREZ E, PIKTUS A, et al. Retrieval-augmented generation for knowledge-intensive NLP tasks[C]//Proceedings of the 34th Conference on Neural Information Processing Systems. 2020: 9459-9474.
+[1] JI Z, LEE N, FRIESKE R, et al. Survey of hallucination in natural language generation[J]. ACM Computing Surveys, 2023, 55(12): 1-38.
 
-[2] ASAI A, WU Z, WANG Y, et al. Self-RAG: learning to retrieve, generate, and critique through self-reflection[C]//Proceedings of the 12th International Conference on Learning Representations. 2024.
+[2] THIRUNAVUKARASU A J, TING D S J, ELANGOVAN K, et al. Large language models in medicine[J]. Nature Medicine, 2023, 29(8): 1930-1940.
 
-[3] XIONG G, JIN Q, LU Z, et al. Benchmarking retrieval-augmented generation for medicine[C]//Findings of the Association for Computational Linguistics: ACL 2024. 2024: 6233-6251.
+[3] LEWIS P, PEREZ E, PIKTUS A, et al. Retrieval-augmented generation for knowledge-intensive NLP tasks[C]//Proceedings of the 34th Conference on Neural Information Processing Systems. 2020: 9459-9474.
 
 [4] EDGE D, TRINH H, CHENG N, et al. From local to global: a graph RAG approach to query-focused summarization[EB/OL]. arXiv:2404.16130, 2024.
 
-[5] WU J, ZHU J, QI Y. Medical graph RAG: towards safe medical large language model via graph retrieval-augmented generation[EB/OL]. arXiv:2408.04187, 2024.
+[5] ASAI A, WU Z, WANG Y, et al. Self-RAG: learning to retrieve, generate, and critique through self-reflection[C]//Proceedings of the 12th International Conference on Learning Representations. 2024.
 
-[6] SINGHAL K, AZIZI S, TU T, et al. Large language models encode clinical knowledge[J]. Nature, 2023, 620(7972): 172-180.
+[6] XIONG G, JIN Q, LU Z, et al. Benchmarking retrieval-augmented generation for medicine[C]//Findings of the Association for Computational Linguistics: ACL 2024. 2024: 6233-6251.
 
-[7] THIRUNAVUKARASU A J, TING D S J, ELANGOVAN K, et al. Large language models in medicine[J]. Nature Medicine, 2023, 29(8): 1930-1940.
+[7] ES S, JAMES J, ESPINOSA-ANKE L, et al. RAGAs: automated evaluation of retrieval augmented generation[C]//Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations. 2024: 150-158.
 
-[8] JI Z, LEE N, FRIESKE R, et al. Survey of hallucination in natural language generation[J]. ACM Computing Surveys, 2023, 55(12): 1-38.
+[8] GAO T, YEN H, YU J, et al. Enabling large language models to generate text with citations[C]//Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing. 2023: 6465-6488.
 
-[9] 黄贺瑄, 王晓燕, 顾正位, 等. 医学知识图谱构建技术及发展现状研究[J]. 计算机工程与应用, 2023, 59(13): 33-48.
+[9] WU J, ZHU J, QI Y. Medical graph RAG: towards safe medical large language model via graph retrieval-augmented generation[EB/OL]. arXiv:2408.04187, 2024.
 
-[10] MORIN C M, BELLEVILLE G, BÉLANGER L, et al. The Insomnia Severity Index: psychometric indicators to detect insomnia cases and evaluate treatment response[J]. Sleep, 2011, 34(5): 601-608.
+[10] SUN J, XU C, TANG L, et al. Think-on-graph: deep and responsible reasoning of large language model on knowledge graph[C]//Proceedings of the 12th International Conference on Learning Representations. 2024.
 
-[11] JONES R, JUNGHARD O, DENT J, et al. Development of the GerdQ, a tool for the diagnosis and management of gastro-oesophageal reflux disease in primary care[J]. Alimentary Pharmacology & Therapeutics, 2009, 30(10): 1030-1038.
+[11] SONG Y, 等. Advancements in complex knowledge graph question answering: a survey[J]. Electronics, 2023, 12(21): 4395.
 
-[12] REIMERS N, GUREVYCH I. Sentence-BERT: sentence embeddings using Siamese BERT-networks[C]//Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing. 2019: 3982-3992.
+[12] SINGHAL K, AZIZI S, TU T, et al. Large language models encode clinical knowledge[J]. Nature, 2023, 620(7972): 172-180.
+
+[13] 黄贺瑄, 王晓燕, 顾正位, 等. 医学知识图谱构建技术及发展现状研究[J]. 计算机工程与应用, 2023, 59(13): 33-48.
+
+[14] MORIN C M, BELLEVILLE G, BÉLANGER L, et al. The Insomnia Severity Index: psychometric indicators to detect insomnia cases and evaluate treatment response[J]. Sleep, 2011, 34(5): 601-608.
+
+[15] JONES R, JUNGHARD O, DENT J, et al. Development of the GerdQ, a tool for the diagnosis and management of gastro-oesophageal reflux disease in primary care[J]. Alimentary Pharmacology & Therapeutics, 2009, 30(10): 1030-1038.
+
+[16] REIMERS N, GUREVYCH I. Sentence-BERT: sentence embeddings using Siamese BERT-networks[C]//Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing. 2019: 3982-3992.
 
 # 致谢
 
