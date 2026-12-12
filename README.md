@@ -223,13 +223,30 @@ python scripts/run_citation_eval.py     # 引用可追溯性实验（图谱事�
 **运行测试**：
 
 ```bash
-# 后端（在 backend 目录），110 个用例
+# 后端（在 backend 目录），130 个用例
 .venv\Scripts\python.exe -m unittest discover -s tests -t . -v
 
 # 前端（在 frontend 目录）
 npm run type:check
 npm run build:dev
 ```
+
+**演示数据（可选）**：
+
+清空并重新生成 6 条评估记录（覆盖三个项目的低/中/高/重档位，报告一并生成）：
+
+```bash
+del backend\data\health_assessment.db
+backend\.venv\Scripts\python.exe backend\scripts\seed_demo_assessments.py
+```
+
+若要让浏览器历史页看到这些记录，把 Cookie `ha_session` 设为脚本默认会话 ID：
+
+```js
+document.cookie = "ha_session=5e1c9d2f7a4b4c8e9f0a1b2c3d4e5f60; path=/";
+```
+
+（在页面控制台执行后刷新即可；换成自己的会话 ID 则运行脚本时加 `--session <ID>`。）
 
 ## 数据说明
 
