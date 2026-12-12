@@ -35,15 +35,16 @@ SUBTITLE = "——基于 MedGraphRAG 的设计与实现"
 
 CN_ABSTRACT = (
     "针对通用大语言模型在医学问答中难以给出可核查依据、且容易越出知识边界的问题，本文设计并实现了一个知识图谱增强的"
-    "医学问答与健康风险评估系统。系统以 233 个实体、404 条关系的中文医学知识图谱与 160 条文本片段为共同知识底座，"
+    "医学问答与健康风险评估系统。系统以 233 个实体、404 条关系的中文医学知识图谱和 160 条文本片段为共同知识底座，"
     "在同一套别名映射与实体匹配服务之上同时支撑两类任务：医学知识问答与症状风险评估。问答部分提供大模型直答、"
     "普通检索增强生成与图增强检索三种可对比方式；评估部分以结构化问卷采集作答，由确定性规则引擎完成计分、分级与"
-    "红旗判定，模型仅负责症状抽取与报告措辞，并设计了模型不可用时的降级路径。为提高可溯源性，系统为图谱事实与"
-    "文本证据统一分配编号，要求模型逐句标注引用，由系统核对编号的真实性，并对未标注的句子按字面重合度标注支持程度。"
+    "红旗判定，模型只负责症状抽取与报告措辞，并设计了模型不可用时的降级路径。为提高可溯源性，系统为图谱事实与"
+    "文本证据统一分配编号，要求模型逐句标注引用、由系统核对编号的真实性，并对未标注的句子按字面重合度标注支持程度。"
     "在 50 道题的测试集上，图增强检索的回答准确率为 98.9%，显著高于普通检索增强生成的 73.3%（McNemar 检验 p=0.0005）；"
-    "消融实验表明图谱结构化事实贡献了 24.4 个百分点的提升，而意图过滤对准确率没有影响；在引入图谱事实编号后，"
-    "45 道题的 142 条模型自报引用编号全部有效，73.5% 的句子可追溯到具体证据。系统另含 130 项自动化测试。"
-    "本文的主要贡献在于：问答与评估共享知识底座的系统架构、确定性规则与生成式模型的职责分离，"
+    "消融实验表明图谱结构化事实贡献了 24.4 个百分点，而意图过滤对准确率没有影响；引入图谱事实编号后，45 道题的"
+    "142 条自报引用编号全部有效，73.5% 的句子可追溯到具体证据。系统另有 130 项自动化测试。需要说明的是，"
+    "测试集与知识库同源、评价由作者依据定稿规则完成，结论适用于本实验设定，不宜外推为临床性能。"
+    "本文的贡献在于：问答与评估共享知识底座的架构、确定性规则与生成式模型的职责分离，"
     "以及可逐句核对且经验证有效的证据可追溯机制。"
 )
 
@@ -66,8 +67,10 @@ EN_ABSTRACT = (
     "(McNemar test, p=0.0005). An ablation study shows that graph facts contribute 24.4 percentage points, whereas intent "
     "filtering has no effect on accuracy. After introducing graph-fact identifiers, all 142 self-reported citations across "
     "45 questions are valid, and 73.5% of sentences can be traced to specific evidence. The system is covered by 130 "
-    "automated tests. The main contributions are a shared knowledge base for two tasks, a separation of duties between "
-    "deterministic rules and the generative model, and a verifiable sentence-level evidence traceability mechanism."
+    "automated tests. Because the test set is drawn from the same knowledge base and scoring was performed by the author "
+    "against pre-registered rules, the results characterise this experimental setting rather than clinical performance. "
+    "The main contributions are a shared knowledge base for two tasks, a separation of duties between deterministic rules "
+    "and the generative model, and a verifiable sentence-level evidence traceability mechanism."
 )
 
 EN_KEYWORDS = "medical knowledge graph; retrieval-augmented generation; evidence traceability; health risk assessment; large language model"
@@ -305,7 +308,14 @@ def add_body_paragraph(doc, text: str):
     text = text.replace("`", "")
     p = doc.add_paragraph()
     fmt_para(p, line_pt=20, align=WD_ALIGN_PARAGRAPH.JUSTIFY, indent_chars=2)
-    set_run_font(p.add_run(text), SONG, 12)
+    # 参考文献序号按规范置于右上角（上标）
+    for part in re.split(r"(\[\d+(?:[-,，]\d+)*\])", text):
+        if not part:
+            continue
+        run = p.add_run(part)
+        set_run_font(run, SONG, 12)
+        if re.fullmatch(r"\[\d+(?:[-,，]\d+)*\]", part):
+            run.font.superscript = True
 
 
 def add_chapter_heading(doc, text: str, first: bool = False):
