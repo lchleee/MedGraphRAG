@@ -1,7 +1,7 @@
 # MedGraphRAG Web 前端
 
 基于 [Geeker Admin](https://github.com/HalseySpicy/Geeker-Admin)（MIT）精简改造的 Vue 3 管理台界面，
-提供医学问答、知识图谱浏览与实验对比三个页面。
+提供医学问答、知识图谱浏览、实验对比与健康风险评估四类页面。
 
 ## 技术栈
 
@@ -20,17 +20,20 @@
 src/
 ├── api/
 │   ├── index.ts               # Axios 封装：统一响应处理、加载遮罩、静默请求
-│   └── modules/medgraphrag.ts # 本项目业务接口（问答/图谱/实验），含全部 TS 类型
+│   └── modules/
+│       ├── medgraphrag.ts     # 问答/图谱/实验接口与 TS 类型
+│       └── healthAssessment.ts # 健康风险评估接口与 TS 类型
 ├── components/ECharts/        # ECharts 封装（已注册 graph 系列）
 ├── layouts/                   # 后台布局：侧边菜单、头部、标签页、主题抽屉
 ├── routers/
 │   ├── index.ts               # 路由入口（无登录鉴权，静态路由）
-│   └── modules/staticRouter.ts# 三个业务页面路由，同时作为左侧菜单数据源
+│   └── modules/staticRouter.ts # 业务页面路由，同时作为左侧菜单数据源
 ├── stores/modules/            # 菜单、全局配置、标签页、用户展示信息
 └── views/
     ├── qa/index.vue           # 医学问答页
     ├── graph/index.vue        # 知识图谱页
-    └── evaluation/index.vue   # 实验对比页
+    ├── evaluation/index.vue   # 实验对比页
+    └── health-assessment/     # 健康风险评估页
 ```
 
 ## 开发与构建
@@ -53,6 +56,8 @@ npm run build:pro  # 生产构建（含类型检查），产物在 dist/
   查看实体详情、邻居实体列表，并以 ECharts 力导向图展示关联子图（点击节点可切换当前实体）。
 - **实验对比**：展示实验设置、测试规模与指标定义；对照实验数据生成后自动展示指标对比表与柱状图，
   当前后端接口未返回数据时给出明确说明而非空白页。
+- **健康风险评估**：提供偏头痛、失眠、胃食管反流三个方向的问卷作答、规则分级、证据展示、
+  九段式报告和历史记录。
 
 ## 许可与致谢
 

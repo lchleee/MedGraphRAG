@@ -14,7 +14,7 @@
 
 | 模块 | 内容 |
 |---|---|
-| 医学问答 | 三种问答方式、证据与来源展示、**句子级证据引用**（逐句标注编号、点击定位证据）、证据不足提示、意图识别与图谱实体识别 |
+| 医学问答 | 三种问答方式、证据与来源展示、**句子级证据定位**（模型句内编号 + 回答末尾“依据：”列表 + 系统句子对齐）、证据不足提示、意图识别与图谱实体识别 |
 | 知识图谱 | 图谱概览、实体搜索（中文名/英文名/别名）、实体详情、邻居查询、ECharts 力导向子图 |
 | 实验对比 | 实验设置与指标定义、三方法指标对比表与柱状图（已生成 150 次调用的实验数据） |
 | 健康风险评估 | 偏头痛 / 失眠 / 胃食管反流三个评估方向：症状填写与 AI 提取确认、动态问卷、规则引擎定级、危险信号优先、图谱与文本证据、九段式报告、历史记录 |
@@ -57,14 +57,15 @@ MedGraphRAG/
 
 ### 1. 环境准备
 
-Python 3.11+、Node.js 18+、Neo4j 5（本项目使用 `tools/neo4j-community-5.26.33`）。
+Python 3.11+、Node.js 18+、Neo4j 5.x。仓库不包含 Neo4j 二进制，请从官方安装包安装；
+本机开发时使用项目外的 `tools/neo4j-community-5.26.33`。
 
-> ⚠ **Neo4j 启动路径注意**：该目录路径含中文，直接执行 `bin\neo4j.bat console` 时 Java 会把路径转义成
+> ⚠ **Neo4j 启动路径注意**：如果 Neo4j 安装路径含中文，直接执行 `bin\neo4j.bat console` 时 Java 会把路径转义成
 > `\u5B66...` 形式的字面量，从而在 `D:\u5B66` 下**新建一个空库**（表现为连接成功但图谱数据为空）。
 > 解决办法是先建立 ASCII 路径的目录联接，再从联接目录启动：
 >
 > ```cmd
-> mklink /J D:\neo4j "<项目路径>\tools\neo4j-community-5.26.33"
+> mklink /J D:\neo4j "<Neo4j 安装路径>"
 > cd /d D:\neo4j\bin && neo4j.bat console
 > ```
 >
@@ -124,12 +125,12 @@ npm run dev                   # http://localhost:5173
 | 编号 | 方法 | 路径 | 说明 | 状态 |
 |---|---|---|---|---|
 | API-01 | POST | `/api/qa/ask` | 提交问题并返回回答、证据与来源 | 已实现 |
-| API-02 | GET | `/api/qa/history` | 问答历史 | P1，未实现 |
+| API-02 | GET | `/api/qa/history` | 问答历史 | 暂未实现 |
 | API-03 | GET | `/api/graph/overview` | 图谱概览统计 | 已实现 |
 | API-04 | GET | `/api/graph/search` | 实体搜索（keyword、type） | 已实现 |
 | API-05 | GET | `/api/graph/node/{id}` | 实体详情 | 已实现 |
 | API-06 | GET | `/api/graph/neighbors/{id}` | 邻居节点与关系 | 已实现 |
-| API-07 | POST | `/api/graph/path` | 两实体间关联路径 | 已实现（P1） |
+| API-07 | POST | `/api/graph/path` | 两实体间关联路径 | 已实现 |
 | API-08 | GET | `/api/evaluation/summary` | 实验总体统计 | 已实现（读取 `data/results/metrics.json`） |
 | API-09 | GET | `/api/evaluation/compare` | 三方法指标对比 | 已实现（同上） |
 | API-HA-01 | GET | `/api/health-assessment/diseases` | 评估项目列表 | 已实现 |
@@ -153,8 +154,9 @@ npm run dev                   # http://localhost:5173
 
 ## 对照实验与评价
 
-测试集（50 题，覆盖疾病知识 / 症状关联 / 药品信息 / 检查信息 / 跨实体关系 / 超范围拒答）
-与评价规则在运行前定稿，流程如下：
+测试集（50 题，覆盖疾病知识 / 症状关联 / 药品信息 / 检查信息 / 跨实体关系 / 超范围拒答）。
+评分规则文件在实验运行结束后、首轮评分开始前完成最后一次写入；由于缺少可验证的运行前版本快照，
+无法确认实验运行期间该文件的具体内容。流程如下：
 
 ```bash
 cd backend
@@ -168,7 +170,7 @@ python scripts/aggregate_metrics.py     # 汇总为 data/results/metrics.json
 python scripts/statistical_tests.py     # 配对 McNemar 检验 + 准确率 95% 置信区间
 python scripts/run_ablation.py          # 消融实验（去图谱事实 / 别名扩展 / 去意图过滤）
 python scripts/score_ablation.py && python scripts/aggregate_ablation.py  # 消融评分与汇总
-python scripts/run_citation_eval.py     # 引用可追溯性实验（图谱事实编号 + 逐句标注）
+python scripts/run_citation_eval.py     # 引用可追溯性实验（图谱事实编号 + 末尾引用 + 系统句子对齐）
 ```
 
 | 问答方式 | 回答准确率 | 幻觉率 | 忠实度 | 引用准确率 | 拒答合理率 | 平均耗时 |
@@ -273,7 +275,7 @@ document.cookie = "ha_session=5e1c9d2f7a4b4c8e9f0a1b2c3d4e5f60; path=/";
 
 ## 许可与致谢
 
-- 项目代码：课程作业用途。
+- 项目代码：MIT 许可（见 `LICENSE`），课程作业原型。
 - 前端界面基于 [Geeker Admin](https://github.com/HalseySpicy/Geeker-Admin)（MIT）精简改造，
   原始版权声明见 `frontend/LICENSE`。
 - 数据来源：MedlinePlus、默沙东诊疗手册（家庭版），仅以中文摘要形式引用，未再分发原始数据。
