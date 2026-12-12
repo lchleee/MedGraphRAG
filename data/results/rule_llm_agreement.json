@@ -1,0 +1,46 @@
+{
+  "experiment": {
+    "model": "deepseek-chat",
+    "temperature": 0.2,
+    "max_tokens": 64,
+    "cases": 20,
+    "valid": 20,
+    "design": "覆盖三项目分档边界；红旗类题目一律选否定，故不含红旗短路"
+  },
+  "agreement": {
+    "exact": 9,
+    "exact_rate": 0.45,
+    "adjacent": 19,
+    "adjacent_rate": 0.95,
+    "llm_higher": 3,
+    "llm_lower": 8
+  },
+  "per_project": {
+    "insomnia": {
+      "n": 8,
+      "exact": 4,
+      "adjacent": 8
+    },
+    "gerd": {
+      "n": 6,
+      "exact": 4,
+      "adjacent": 6
+    },
+    "migraine": {
+      "n": 6,
+      "exact": 1,
+      "adjacent": 5
+    }
+  },
+  "confusion": {
+    "low->low": 3,
+    "moderate->low": 3,
+    "moderate->high": 1,
+    "high->high": 4,
+    "very_high->high": 2,
+    "low->moderate": 2,
+    "moderate->moderate": 2,
+    "high->low": 1,
+    "high->moderate": 2
+  }
+}
