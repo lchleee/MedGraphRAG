@@ -18,12 +18,12 @@
   "per_project": {
     "insomnia": {
       "n": 8,
-      "exact": 4,
+      "exact": 5,
       "adjacent": 8
     },
     "gerd": {
       "n": 6,
-      "exact": 4,
+      "exact": 3,
       "adjacent": 6
     },
     "migraine": {
@@ -35,12 +35,13 @@
   "confusion": {
     "low->low": 3,
     "moderate->low": 3,
-    "moderate->high": 1,
-    "high->high": 4,
-    "very_high->high": 2,
+    "moderate->moderate": 3,
+    "high->high": 2,
+    "high->very_high": 1,
+    "very_high->high": 1,
+    "very_high->very_high": 1,
     "low->moderate": 2,
-    "moderate->moderate": 2,
-    "high->low": 1,
-    "high->moderate": 2
+    "high->moderate": 3,
+    "high->low": 1
   }
 }
